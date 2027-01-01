@@ -1,0 +1,72 @@
+{
+  "schema": "dl2-mishty-pose-quality/1.0",
+  "model_id": "mishty_01",
+  "status": "offline_channel_evidence_only",
+  "scope": "native Bind animation-channel evidence; no skinning render or weapon-contact claim",
+  "source": {
+    "grip_replay": "D:\\workplace2\\DL2\\shader_runtime\\report\\grip_replay_mishty.json",
+    "channel_report": "D:\\workplace2\\DL2\\shader_runtime\\report\\model_first_animation_channels_mishty.json",
+    "execution_contract": "D:\\workplace2\\DL2\\shader_runtime\\report\\model_first_execution_contract_mishty.json"
+  },
+  "coverage": {
+    "fpp_clips": 24,
+    "tpp_clips": 8,
+    "all_required_sample_channels_present": true,
+    "missing_by_sample": {
+      "fpp_sample": {
+        "joint": [],
+        "twist": [],
+        "finger_roots": []
+      },
+      "tpp_sample": {
+        "joint": [],
+        "twist": [],
+        "finger_roots": []
+      }
+    }
+  },
+  "grip_replay_summary": {
+    "clips": 32,
+    "samples": 5272,
+    "by_view": {
+      "FPP": 24,
+      "TPP": 8
+    },
+    "moving_holders_over_1mm": 37,
+    "moving_finger_tracks_over_1deg": 873,
+    "max_length_error_m": 2.0816681711721685e-17
+  },
+  "animgraph_audit": {
+    "census_path": "D:\\workplace2\\DL2\\work\\animgraph_census_dl2.txt",
+    "player_graphs_seen": [
+      "player",
+      "player_debug"
+    ],
+    "player_graph_parse_failures": 2,
+    "player_graph_parse_status": "incomplete_packed_value_relocation_support",
+    "evidence": [
+      "FAIL common_anims_pc.rpack/player: graph bank: 0x278 is not a relocation slot (word 0xFFFFFFFF00000000)",
+      "FAIL common_anims_pc.rpack/player_debug: graph bank: 0x298 is not a relocation slot (word 0x69665F7070665F6D)"
+    ],
+    "usable_for_runtime_layer_claim": false
+  },
+  "geometry_guard": {
+    "native_mesh_vertices_preserved": true,
+    "native_joint_lengths_preserved": true,
+    "geometry_warp_applied": false,
+    "handholder_scaled": false,
+    "weapon_scaled": false,
+    "weapon_geometry_modified": false
+  },
+  "validation_gates": {
+    "channel_coverage": true,
+    "wrist_local_length_error_below_1e-7m": true,
+    "skinned_fpp_preview": false,
+    "skinned_tpp_preview": false,
+    "finger_tip_weapon_distance": false,
+    "palm_thumb_penetration_check": false,
+    "in_game_fpp_tpp_check": false
+  },
+  "package_allowed": false,
+  "blocked_reason": "Blender skinned preview and in-game weapon-contact validation are not complete; AnimGraph player/player_debug packed-value relocation parsing is incomplete."
+}

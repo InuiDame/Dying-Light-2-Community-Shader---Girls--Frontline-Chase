@@ -1,0 +1,255 @@
+{
+  "schema": "dl2-animation-channel-report/1.0",
+  "model_id": "mishty_01",
+  "status": "channels_parsed_geometry_untouched",
+  "geometry_guard": {
+    "apply_animation_to_geometry": false,
+    "preserve_native_bind": true,
+    "fit_geometry_to_stock_skeleton": false,
+    "package_allowed": false
+  },
+  "required_channels": {
+    "joint_channels": [
+      "head",
+      "l_calf",
+      "l_clavicle",
+      "l_foot",
+      "l_forearm",
+      "l_hand",
+      "l_thigh",
+      "neck",
+      "pelvis",
+      "r_calf",
+      "r_clavicle",
+      "r_foot",
+      "r_forearm",
+      "r_hand",
+      "r_thigh",
+      "spine",
+      "spine2"
+    ],
+    "twist_channels": [
+      "l_foretwist",
+      "l_foretwist1",
+      "l_uparmtwist",
+      "r_foretwist",
+      "r_foretwist1",
+      "r_uparmtwist"
+    ],
+    "finger_roots": [
+      "finger01",
+      "finger10",
+      "finger20",
+      "finger30",
+      "finger40"
+    ]
+  },
+  "clips": {
+    "fpp_sample": {
+      "path": "D:\\workplace2\\DL2\\work\\animation_exports\\player_fpp\\m_fpp_1hs_balancing_run_f.glb",
+      "channel_count": 276,
+      "node_count": 92,
+      "paths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "joint_coverage": {
+        "required": [
+          "head",
+          "l_calf",
+          "l_clavicle",
+          "l_foot",
+          "l_forearm",
+          "l_hand",
+          "l_thigh",
+          "neck",
+          "pelvis",
+          "r_calf",
+          "r_clavicle",
+          "r_foot",
+          "r_forearm",
+          "r_hand",
+          "r_thigh",
+          "spine",
+          "spine2"
+        ],
+        "present": [
+          "head",
+          "l_calf",
+          "l_clavicle",
+          "l_foot",
+          "l_forearm",
+          "l_hand",
+          "l_thigh",
+          "neck",
+          "pelvis",
+          "r_calf",
+          "r_clavicle",
+          "r_foot",
+          "r_forearm",
+          "r_hand",
+          "r_thigh",
+          "spine",
+          "spine2"
+        ],
+        "missing": []
+      },
+      "twist_coverage": {
+        "required": [
+          "l_foretwist",
+          "l_foretwist1",
+          "l_uparmtwist",
+          "r_foretwist",
+          "r_foretwist1",
+          "r_uparmtwist"
+        ],
+        "present": [
+          "l_foretwist",
+          "l_foretwist1",
+          "l_uparmtwist",
+          "r_foretwist",
+          "r_foretwist1",
+          "r_uparmtwist"
+        ],
+        "missing": []
+      },
+      "finger_root_coverage": {
+        "required": [
+          "l_finger01",
+          "l_finger10",
+          "l_finger20",
+          "l_finger30",
+          "l_finger40",
+          "r_finger01",
+          "r_finger10",
+          "r_finger20",
+          "r_finger30",
+          "r_finger40"
+        ],
+        "present": [
+          "l_finger01",
+          "l_finger10",
+          "l_finger20",
+          "l_finger30",
+          "l_finger40",
+          "r_finger01",
+          "r_finger10",
+          "r_finger20",
+          "r_finger30",
+          "r_finger40"
+        ],
+        "missing": []
+      },
+      "hand_channels_present": [
+        "l_hand",
+        "r_hand",
+        "l_handholder",
+        "r_handholder"
+      ]
+    },
+    "tpp_sample": {
+      "path": "D:\\workplace2\\DL2\\work\\animation_exports\\player_tpp\\m_tpp_1h_crouch_idle.glb",
+      "channel_count": 276,
+      "node_count": 92,
+      "paths": [
+        "rotation",
+        "scale",
+        "translation"
+      ],
+      "joint_coverage": {
+        "required": [
+          "head",
+          "l_calf",
+          "l_clavicle",
+          "l_foot",
+          "l_forearm",
+          "l_hand",
+          "l_thigh",
+          "neck",
+          "pelvis",
+          "r_calf",
+          "r_clavicle",
+          "r_foot",
+          "r_forearm",
+          "r_hand",
+          "r_thigh",
+          "spine",
+          "spine2"
+        ],
+        "present": [
+          "head",
+          "l_calf",
+          "l_clavicle",
+          "l_foot",
+          "l_forearm",
+          "l_hand",
+          "l_thigh",
+          "neck",
+          "pelvis",
+          "r_calf",
+          "r_clavicle",
+          "r_foot",
+          "r_forearm",
+          "r_hand",
+          "r_thigh",
+          "spine",
+          "spine2"
+        ],
+        "missing": []
+      },
+      "twist_coverage": {
+        "required": [
+          "l_foretwist",
+          "l_foretwist1",
+          "l_uparmtwist",
+          "r_foretwist",
+          "r_foretwist1",
+          "r_uparmtwist"
+        ],
+        "present": [
+          "l_foretwist",
+          "l_foretwist1",
+          "l_uparmtwist",
+          "r_foretwist",
+          "r_foretwist1",
+          "r_uparmtwist"
+        ],
+        "missing": []
+      },
+      "finger_root_coverage": {
+        "required": [
+          "l_finger01",
+          "l_finger10",
+          "l_finger20",
+          "l_finger30",
+          "l_finger40",
+          "r_finger01",
+          "r_finger10",
+          "r_finger20",
+          "r_finger30",
+          "r_finger40"
+        ],
+        "present": [
+          "l_finger01",
+          "l_finger10",
+          "l_finger20",
+          "l_finger30",
+          "l_finger40",
+          "r_finger01",
+          "r_finger10",
+          "r_finger20",
+          "r_finger30",
+          "r_finger40"
+        ],
+        "missing": []
+      },
+      "hand_channels_present": [
+        "l_hand",
+        "r_hand",
+        "l_handholder",
+        "r_handholder"
+      ]
+    }
+  }
+}

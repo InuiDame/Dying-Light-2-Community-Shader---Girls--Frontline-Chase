@@ -1,0 +1,76 @@
+{
+  "schema": "dl2-native-bind-execution/1.0",
+  "model_id": "mishty_01",
+  "mode": "native_bind_animation_only",
+  "inputs": {
+    "adaptation": "D:\\workplace2\\DL2\\shader_runtime\\config\\model_adaptation_mishty.json",
+    "retarget_plan": "D:\\workplace2\\DL2\\shader_runtime\\report\\model_first_retarget_mishty.json",
+    "stable_blend": "D:\\workplace2\\DL2\\work\\output\\Mishty_styled.blend",
+    "source_role": "native_model_bind_and_animation_channels"
+  },
+  "outputs": {
+    "blend": "D:\\workplace2\\DL2\\work\\output\\model_first\\Mishty_native_bind_retarget.blend",
+    "pose_report": "D:\\workplace2\\DL2\\shader_runtime\\report\\model_first_pose_mishty.json",
+    "package_allowed": false
+  },
+  "geometry": {
+    "preserve_native_mesh_vertices": true,
+    "preserve_native_joint_lengths": true,
+    "fit_geometry_to_stock_skeleton": false,
+    "stock_mesh_as_shape_target": false,
+    "global_scale": false
+  },
+  "animation": {
+    "retarget_channels": true,
+    "required_finger_roots": [
+      "finger10",
+      "finger20",
+      "finger30",
+      "finger40",
+      "finger01"
+    ],
+    "twist_channels": {
+      "left_upperarm_twist": "l_uparmtwist",
+      "left_forearm_twist": "l_foretwist",
+      "left_forearm_twist_1": "l_foretwist1",
+      "right_upperarm_twist": "r_uparmtwist",
+      "right_forearm_twist": "r_foretwist",
+      "right_forearm_twist_1": "r_foretwist1"
+    },
+    "joint_channels": {
+      "pelvis": "pelvis",
+      "spine": "spine",
+      "spine2": "spine2",
+      "neck": "neck",
+      "head": "head",
+      "shoulder_left": "l_clavicle",
+      "elbow_left": "l_forearm",
+      "wrist_left": "l_hand",
+      "shoulder_right": "r_clavicle",
+      "elbow_right": "r_forearm",
+      "wrist_right": "r_hand",
+      "hip_left": "l_thigh",
+      "knee_left": "l_calf",
+      "ankle_left": "l_foot",
+      "hip_right": "r_thigh",
+      "knee_right": "r_calf",
+      "ankle_right": "r_foot"
+    },
+    "apply_segment_ratios_to_geometry": false,
+    "apply_segment_ratios_to": "local_joint_frames_and_animation_timing"
+  },
+  "weapon_attachment": {
+    "mode": "native_hand_pose_calibration",
+    "handholder_scale": false,
+    "weapon_scale": false,
+    "allow_translation_only": true
+  },
+  "safety": {
+    "preserve_stable_version": true,
+    "require_pose_report_before_package": true,
+    "do_not_modify_stock_mesh": true,
+    "do_not_modify_npc_animation": true,
+    "do_not_modify_weapon_geometry": true,
+    "no_geometry_warp_fallback": true
+  }
+}
