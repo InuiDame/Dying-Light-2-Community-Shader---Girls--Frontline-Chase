@@ -1,0 +1,25 @@
+
+
+[2026-12-31 04:42:24] Client version: 1797911874
+[2026-12-31 04:42:24] Failed to read store 'install' from 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf.tmp'
+[2026-12-31 04:42:24] Failed to read store 'install' from 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf.tmp'
+[2026-12-31 04:42:24] Failed to read store 'install' from 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf.tmp'
+[2026-12-31 04:42:24] Failed to read store 'install' from 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf.tmp'
+[2026-12-31 04:42:25] Flushed store 'install' to 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf'
+[2026-12-31 04:42:25] Loaded store 'install' from 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf' successfully
+[2026-12-31 04:42:26] Flushed store 'install' to 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf'
+[2026-12-31 04:42:30] Failed to read store 'userlocal' from 'D:\workplace2\DL2\tools\steamcmd\userdata\anonymous\config\localconfig.vdf.tmp'
+[2026-12-31 04:42:30] Flushed store 'install' to 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf'
+[2026-12-31 04:42:31] Flushed store 'userlocal' to 'D:\workplace2\DL2\tools\steamcmd\userdata\anonymous\config\localconfig.vdf'
+
+
+[2026-12-31 04:42:42] Client version: 1797911874
+[2026-12-31 04:42:42] Loaded store 'install' from 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf' successfully
+[2026-12-31 04:42:42] Loaded store 'install' from 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf' successfully
+[2026-12-31 04:42:42] Loaded store 'install' from 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf' successfully
+[2026-12-31 04:42:42] Loaded store 'install' from 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf' successfully
+[2026-12-31 04:42:43] Loaded store 'install' from 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf' successfully
+[2026-12-31 04:42:43] Loaded store 'userlocal' from 'D:\workplace2\DL2\tools\steamcmd\userdata\anonymous\config\localconfig.vdf' successfully
+[2026-12-31 04:42:44] Flushed store 'install' to 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf'
+[2026-12-31 04:42:44] Flushed store 'install' to 'D:\workplace2\DL2\tools\steamcmd\config\config.vdf'
+[2026-12-31 04:42:44] Flushed store 'userlocal' to 'D:\workplace2\DL2\tools\steamcmd\userdata\anonymous\config\localconfig.vdf'

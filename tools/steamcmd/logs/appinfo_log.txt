@@ -1,0 +1,39 @@
+
+
+[2026-12-31 04:42:24] Client version: 1797911874
+[2026-12-31 04:42:24] CPackageInfoCacheReadFromDiskThread loaded 0 packages in 0 milliseconds
+[2026-12-31 04:42:24] CAppInfoCacheReadFromDiskThread took 15 milliseconds to initialize
+[2026-12-31 04:42:30] RequestAppInfoUpdate: AppIDs 7
+[2026-12-31 04:42:30] Change number 0->42880380, apps: 0/0, packages: 0/0
+[2026-12-31 04:42:30] Requesting 1 apps, 1 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-12-31 04:42:30] Downloaded 1 apps via HTTP, 15 KB (3 KB compressed)
+[2026-12-31 04:42:30] Requesting 0 apps, 1 packages (full data, 1024 prev attempts, expected 17 KB)
+[2026-12-31 04:42:31] UpdatesJob: finished OK, apps updated 1 (15 KB), packages updated 1 (17 KB)
+[2026-12-31 04:42:31] Requesting 737 apps, 0 packages (meta data, 1024 prev attempts, expected 34 KB)
+[2026-12-31 04:42:31] Requested 90 app access tokens, 23 received, 67 denied
+[2026-12-31 04:42:31] Updated SHAs with 23 new access tokens
+[2026-12-31 04:42:32] Downloaded 662 apps via HTTP, 5020 KB (1350 KB compressed)
+[2026-12-31 04:42:32] Requesting 83 apps, 0 packages (full data, 1024 prev attempts, expected 67 KB)
+[2026-12-31 04:42:32] UpdatesJob: finished OK, apps updated 745 (5135 KB), packages updated 0 (0 KB)
+[2026-12-31 04:42:32] UpdatesJob: apps still needs updates, run again
+[2026-12-31 04:42:32] Requesting 51 apps, 0 packages (meta data, 1024 prev attempts, expected 2 KB)
+[2026-12-31 04:42:33] Requested 51 app access tokens, 0 received, 51 denied
+[2026-12-31 04:42:33] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-12-31 04:42:33] UpdatesJob: apps still needs updates, run again
+[2026-12-31 04:42:33] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-12-31 04:42:33] Downloaded 1 apps via HTTP, 21 KB (4 KB compressed)
+[2026-12-31 04:42:33] UpdatesJob: finished OK, apps updated 1 (21 KB), packages updated 0 (0 KB)
+[2026-12-31 04:42:33] App cache succeeded writing 245 shards (739 apps) in 1592 ms
+
+
+[2026-12-31 04:42:42] Client version: 1797911874
+[2026-12-31 04:42:42] CPackageInfoCacheReadFromDiskThread loaded 1 packages in 0 milliseconds
+[2026-12-31 04:42:42] ThreadedReadShards: read 256 shards, 739 apps
+[2026-12-31 04:42:42] CAppInfoCacheReadFromDiskThread took 61 milliseconds to initialize
+[2026-12-31 04:42:43] RequestAppInfoUpdate: AppIDs 7
+[2026-12-31 04:42:44] Change number 42880380->42880385, apps: 0/3, packages: 0/3
+[2026-12-31 04:42:44] Requesting 68 apps, 0 packages (meta data, 1024 prev attempts, expected 3 KB)
+[2026-12-31 04:42:44] Requested 67 app access tokens, 0 received, 67 denied
+[2026-12-31 04:42:44] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)
+[2026-12-31 04:42:44] Requesting 1 apps, 0 packages (meta data, 1024 prev attempts, expected 0 KB)
+[2026-12-31 04:42:44] UpdatesJob: finished OK, apps updated 0 (0 KB), packages updated 0 (0 KB)

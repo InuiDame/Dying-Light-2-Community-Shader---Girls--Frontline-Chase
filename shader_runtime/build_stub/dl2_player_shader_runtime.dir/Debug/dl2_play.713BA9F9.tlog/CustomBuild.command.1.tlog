@@ -1,0 +1,10 @@
+^D:\WORKPLACE2\DL2\SHADER_RUNTIME\CMAKELISTS.TXT
+setlocal
+"D:\Program Files\bin\cmake.exe" -SD:/workplace2/DL2/shader_runtime -BD:/workplace2/DL2/shader_runtime/build_stub --check-stamp-file D:/workplace2/DL2/shader_runtime/build_stub/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

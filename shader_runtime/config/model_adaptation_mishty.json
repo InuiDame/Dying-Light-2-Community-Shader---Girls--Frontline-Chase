@@ -1,0 +1,61 @@
+{
+  "schema": "dl2-model-first-adaptation/1.0",
+  "model_id": "mishty_01",
+  "geometry_policy": {
+    "preserve_native_proportions": true,
+    "fit_geometry_to_stock_skeleton": false,
+    "use_stock_mesh_as_shape_target": false,
+    "allow_global_model_scale": false,
+    "allow_handholder_scale": false,
+    "allow_weapon_scale": false
+  },
+  "animation_policy": {
+    "retarget_animation_to_native_bind": true,
+    "use_stock_skeleton_geometry": false,
+    "use_game_animation_channels": true,
+    "preserve_native_joint_lengths": true,
+    "finger_root_mapping": true,
+    "twist_channel_mapping": true,
+    "weapon_attachment": "calibrate_to_native_hand_pose"
+  },
+  "calibration": {
+    "bind_source": "mishty_native_pose",
+    "animation_source": "dl2_player_animation_channels",
+    "calibration_points": [
+      "pelvis",
+      "spine",
+      "neck",
+      "shoulder_left",
+      "elbow_left",
+      "wrist_left",
+      "handholder_left",
+      "shoulder_right",
+      "elbow_right",
+      "wrist_right",
+      "handholder_right",
+      "hip_left",
+      "knee_left",
+      "ankle_left",
+      "hip_right",
+      "knee_right",
+      "ankle_right"
+    ],
+    "fit_order": [
+      "native_bind_pose",
+      "joint_frame_calibration",
+      "animation_channel_retarget",
+      "finger_chain_retarget",
+      "weapon_handholder_calibration",
+      "seam_validation"
+    ],
+    "max_joint_translation_m": 0.05,
+    "max_joint_rotation_deg": 25.0,
+    "reject_if_geometry_warp_required": true
+  },
+  "safety": {
+    "do_not_modify_stock_mesh_geometry": true,
+    "do_not_modify_npc_animation": true,
+    "do_not_modify_weapon_geometry": true,
+    "require_pose_report_before_export": true
+  }
+}

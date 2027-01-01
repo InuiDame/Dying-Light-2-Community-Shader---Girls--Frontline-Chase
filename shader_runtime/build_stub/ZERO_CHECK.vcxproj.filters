@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\workplace2\DL2\shader_runtime\build_stub\CMakeFiles\06038ec9e9309ed1a460c21d2b6c7485\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{6A0A7E1B-AA6E-3EEB-9508-D37EB37CAB67}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

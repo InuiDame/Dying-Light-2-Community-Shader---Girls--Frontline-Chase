@@ -1,0 +1,8 @@
+
+
+[2026-12-31 04:42:24] Client version: 1797911874
+[2026-12-31 04:42:24] Shader manager disabled due to running as steamcmd
+
+
+[2026-12-31 04:42:42] Client version: 1797911874
+[2026-12-31 04:42:42] Shader manager disabled due to running as steamcmd

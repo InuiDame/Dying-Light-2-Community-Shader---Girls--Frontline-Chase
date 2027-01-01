@@ -1,0 +1,121 @@
+using System.Runtime.InteropServices;
+namespace RP6.Format;
+
+[StructLayout(LayoutKind.Sequential, Pack = 1)]
+public struct SPackTextureHeader
+{
+    public ushort Width;
+    public ushort Height;
+    public ushort Depth;
+    public ushort ArraySize;
+    public ushort MipLevels;
+    public ushort Flags;
+    public TextureFormatCE6 Format;
+
+    [MarshalAs(UnmanagedType.ByValArray, SizeConst = 16)]
+    public uint[] MipLevelOffsets;
+
+    //DL1 Texture Format
+    public enum TextureFormatCE6 : uint
+    {
+        R8G8B8 = 0,
+        B8G8R8,
+        A8R8G8B8,
+        X8R8G8B8,
+        B8G8R8X8,
+        B8G8R8A8,
+        A8B8G8R8,
+        X8B8G8R8,
+        R5G6B5,
+        X1R5G5B5,
+        A1R5G5B5,
+        A4R4G4B4,
+        X4R4G4B4,
+        A8,
+        L8,
+        A8L8,
+        A4L4,
+        DXT1,
+        DXT3,
+        DXT5,
+        V8U8,
+        L6V5U5,
+        X8L8V8U8,
+        Q8W8V8U8,
+        CxV8U8,
+        L16,
+        G16R16,
+        A16B16G16R16,
+        R16F,
+        G16R16F,
+        A16B16G16R16F,
+        R32F,
+        G32R32F,
+        A32B32G32R32F,
+        D16,
+        D24S8,
+        D16S8,
+        D24X8,
+        D32,
+        DF16,
+        DF24,
+        D24FS8,
+        D32FS8,
+        XENON_HDR_16FF,
+        XENON_HDR_16F,
+        XENON_HDR_16,
+        XENON_HDR_8,
+        DXT3A,
+        DXT5A,
+        DXN,
+        CTX1,
+        DXT3A_1111,
+        XENON_HDR_10,
+        XENON_HDR_11,
+        A2R10G10B10,
+        R11G11B10,
+        A8R8G8B8_GAMMA,
+        A8R8G8B8_GAMMA_AS16,
+        A2R10G10B10_GAMMA,
+        A2R10G10B10_GAMMA_AS16,
+        B32G32R32F,
+        R11G11B10F,
+        UNKNOWN,
+        R32G32B32A32_UINT,
+        R32G32B32A32_SINT,
+        R16G16B16A16_SNORM,
+        R16G16B16A16_UINT,
+        R16G16B16A16_SINT,
+        R32G32_UINT,
+        R32G32_SINT,
+        R10G10B10A2_UNORM,
+        R10G10B10A2_UINT,
+        R8G8B8A8_SNORM,
+        R8G8B8A8_UINT,
+        R8G8B8A8_SINT,
+        R16G16_SNORM,
+        R16G16_UINT,
+        R16G16_SINT,
+        R32_UINT,
+        R32_SINT,
+        R8G8_UNORM,
+        R8G8_SNORM,
+        R8G8_UINT,
+        R8G8_SINT,
+        R16_UNORM,
+        R16_SNORM,
+        R16_UINT,
+        R16_SINT,
+        R8_UNORM,
+        R8_UINT,
+        R8_SNORM,
+        R8_SINT,
+        BC5_SNORM,
+        R32_FLOAT_X8X24_TYPELESS,
+        X32_TYPELESS_G8X24_UINT,
+        X24_TYPELESS_G8_UINT,
+        BC6H_UF16,
+        BC6H_SF16,
+        BC7_UNORM
+    }
+}

@@ -1,0 +1,93 @@
+{
+  "schema": "dl2-mishty-pbr/1.0",
+  "profile": "mishty_r14_calibrated",
+  "mode": "offline_config_only",
+  "safety": {
+    "runtime_hook_enabled": false,
+    "allow_memory_write": false,
+    "modify_game_files": false,
+    "require_texdump_validation_before_deploy": true
+  },
+  "evidence": {
+    "audit": "work/agents/r14_pbr_calibration.md",
+    "texture_audit": "work/agents/r12_texture_audit.md",
+    "baseline": "R4 runtime texture baseline"
+  },
+  "channels": {
+    "base_color": {
+      "source_suffix": "_d",
+      "color_space": "sRGB",
+      "write_as": "dif",
+      "alpha_policy": "force_opaque_for_bc1",
+      "alpha_warning": "Transparency semantics require a separate alpha-capable DL2 material"
+    },
+    "normal": {
+      "source_suffix": "_n",
+      "source_convention": "OpenGL",
+      "target_convention": "DirectX",
+      "flip_green": true,
+      "color_space": "Non-Color",
+      "neutral_value": 127,
+      "write_as": "nrm"
+    },
+    "roughness": {
+      "source_suffix": "_rmo",
+      "source_channel": "R",
+      "color_space": "Non-Color",
+      "invert": false,
+      "write_as": "rgh",
+      "reference_values": {
+        "hair": 0.43,
+        "skin": 0.53,
+        "cloth_min": 0.71,
+        "cloth_max": 0.85,
+        "bag": 0.50
+      }
+    },
+    "metallic": {
+      "source_suffix": "_rmo",
+      "source_channel": "G",
+      "color_space": "Non-Color",
+      "write_as": "rmo_metallic",
+      "default_non_metallic": true
+    },
+    "ao": {
+      "source_suffix": "_rmo",
+      "source_channel": "B",
+      "color_space": "Non-Color",
+      "write_as": "ocl",
+      "floor": 0.59,
+      "bake_into_base_color": false,
+      "double_multiply": false
+    },
+    "fresnel": {
+      "source": "stock_dl2_grf",
+      "write_as": "grf",
+      "preserve_stock": true,
+      "allow_white_override": false
+    },
+    "detail": {
+      "source": "stock_shared_srf_wool_c_dtm",
+      "preserve_stock": true,
+      "global_shared_resource": true,
+      "enabled_mask": 0
+    }
+  },
+  "material_slots": {
+    "0": "player_default_torso_tpp.mat",
+    "1": "player_default_torso_detail_tpp.mat",
+    "2": "zipper_a.mat",
+    "3": "player_default_torso_sleeves_tpp.mat",
+    "known_semantic_mismatch": true,
+    "mismatch_note": "Current atlas bake is face-count based; eyes, tongue and transparency may share slots 2/3. Do not treat this config as a slot split."
+  },
+  "validation": {
+    "neutral_lighting_required": true,
+    "use_blender_screenshot_as_pbr_truth": false,
+    "texdump_required_channels": ["dif", "nrm", "rgh", "ocl", "grf"],
+    "ao_min_sample": 0.59,
+    "hair_diffuse_reference_rgb": [148, 136, 126],
+    "normal_green_flip_count": 1,
+    "deploy_only_with_unique_manifest": true
+  }
+}

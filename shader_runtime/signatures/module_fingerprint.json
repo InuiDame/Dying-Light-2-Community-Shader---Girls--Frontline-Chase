@@ -1,0 +1,29 @@
+{
+  "game_root": "E:/SteamLibrary/steamapps/common/Dying Light 2",
+  "captured_at": "2027-01-01T05:14:01+08:00",
+  "files": {
+    "ph/work/bin/x64/DyingLightGame_x64_rwdi.exe": {
+      "size": 1953344,
+      "sha256": "97a0fbd16dd7c38c267032e590f3b35df81ba4badcde079643de6595eb1678f6"
+    },
+    "ph/work/bin/x64/runtime_dx11.dll": {
+      "size": 5057536,
+      "sha256": "06374a159b2453d628bda26c1352f7ad60e4dd8347f01fd69aa3844747777ca0"
+    },
+    "ph/work/bin/x64/runtime_dx12.dll": {
+      "size": 5057024,
+      "sha256": "48b72d0bbee2c51394f6b2c3b9dc008053e025967e65d18f230f24c84b1fc326"
+    },
+    "ph/work/bin/x64/rd3d11_x64_rwdi.dll": {
+      "size": 2862656,
+      "sha256": "521c090f40ea0d1d01eb9334ddc2855567cfa6357d37c737b5c13ed2bef3b92f"
+    },
+    "ph/work/bin/x64/rd3d12_x64_rwdi.dll": {
+      "size": 1631296,
+      "sha256": "6be61f9591b8d16ab69eee8a4b9de7c1755a82bb1f6bc7441a5966b6fbcfa25b"
+    }
+  },
+  "status": "offline_fingerprint_only",
+  "runtime_backend": "not_confirmed",
+  "hook_signatures": []
+}

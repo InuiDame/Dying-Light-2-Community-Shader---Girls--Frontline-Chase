@@ -1,0 +1,33 @@
+# Build and local caches
+**/bin/
+**/obj/
+**/.vs/
+**/__pycache__/
+*.pyc
+
+# Large/generated game assets and Blender binaries
+work/output/*.blend
+work/output/*.blend1
+work/output/*.glb
+work/output/*.rpack
+work/output/*.pak
+work/output/previews/
+work/animation_exports/**/*.glb
+work/dl2_assets/
+work/*.zip
+work/**/*.bin
+
+# Local install paths, backups and generated dumps
+*.bak
+*.stock.bin
+*.mishty_bak
+work/output/*_audit.txt
+work/output/*_build_latest.txt
+work/agents/*_out.txt
+
+# Runtime reports generated from local game assets
+shader_runtime/report/*.json
+shader_runtime/report/*.stdout.json
+
+# WorkBuddy session memory and local metadata
+.workbuddy/memory/

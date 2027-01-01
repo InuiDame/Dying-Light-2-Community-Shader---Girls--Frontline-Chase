@@ -1,0 +1,141 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0/win-x64",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {},
+    ".NETCoreApp,Version=v9.0/win-x64": {
+      "RP6_UnpackCLI/1.0.0": {
+        "dependencies": {
+          "Mesh": "1.0.0",
+          "RP6": "1.0.0",
+          "SixLabors.ImageSharp": "1.0.4",
+          "SixLabors.ImageSharp.Textures": "0.0.0-alpha.0.132"
+        },
+        "runtime": {
+          "RP6_UnpackCLI.dll": {}
+        }
+      },
+      "Ecng.Lzma/1.0.63": {
+        "runtime": {
+          "lib/net6.0/Ecng.Lzma.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Iconic.Zlib.Netstandard/1.0.0": {
+        "runtime": {
+          "lib/netstandard1.3/Iconic.Zlib.Netstandard.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "SixLabors.ImageSharp/1.0.4": {
+        "runtime": {
+          "lib/netcoreapp3.1/SixLabors.ImageSharp.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.4.0"
+          }
+        }
+      },
+      "SixLabors.ImageSharp.Textures/0.0.0-alpha.0.132": {
+        "dependencies": {
+          "SixLabors.ImageSharp": "1.0.4"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/SixLabors.ImageSharp.Textures.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Mesh/1.0.0": {
+        "dependencies": {
+          "Utils": "1.0.0"
+        },
+        "runtime": {
+          "Mesh.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "RP6/1.0.0": {
+        "dependencies": {
+          "Ecng.Lzma": "1.0.63",
+          "Iconic.Zlib.Netstandard": "1.0.0",
+          "Mesh": "1.0.0",
+          "Utils": "1.0.0"
+        },
+        "runtime": {
+          "RP6.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Utils/1.0.0": {
+        "runtime": {
+          "Utils.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RP6_UnpackCLI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Ecng.Lzma/1.0.63": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dDMirXsf+cRf9ehq2ijy6dXPyMBIqx2/5e0lZ/plnM8kQwlIc63PeyBAX2zvLJ+lIfNJePwt8SvTVdtYPn9mSg==",
+      "path": "ecng.lzma/1.0.63",
+      "hashPath": "ecng.lzma.1.0.63.nupkg.sha512"
+    },
+    "Iconic.Zlib.Netstandard/1.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1CqyBU2WER/qDzatH4zRv25/YrUYn5dyJ0zMkk7J78yjQ9VSfwkLoF1VGn6kyXAtMVe2wxQp4AFjj7gbGeIDhg==",
+      "path": "iconic.zlib.netstandard/1.0.0",
+      "hashPath": "iconic.zlib.netstandard.1.0.0.nupkg.sha512"
+    },
+    "SixLabors.ImageSharp/1.0.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-H2rPiEr2ddBOltOuqRYhpLBAsQXDAhbzMMhhuksnBG2oefup1MXMchALe7yYkKJksNbtxbZHKeM6dn/68I75qw==",
+      "path": "sixlabors.imagesharp/1.0.4",
+      "hashPath": "sixlabors.imagesharp.1.0.4.nupkg.sha512"
+    },
+    "SixLabors.ImageSharp.Textures/0.0.0-alpha.0.132": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1K2VZIk4dtAXUj4D5jgjGSb2d1dJONjMFXAWNJ8ISCefV9YFUhmZw1VzyBTAvOmQad3Swva9JvPbnRzIqyiaUA==",
+      "path": "sixlabors.imagesharp.textures/0.0.0-alpha.0.132",
+      "hashPath": "sixlabors.imagesharp.textures.0.0.0-alpha.0.132.nupkg.sha512"
+    },
+    "Mesh/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RP6/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Utils/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

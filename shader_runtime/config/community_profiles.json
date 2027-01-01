@@ -1,0 +1,95 @@
+{
+  "schema": "dl2-community-model-shader/1.0",
+  "default_model": "mishty_01",
+  "active_model": "mishty_01",
+  "shader_profiles": {
+    "community_pbr": {
+      "id": "community_pbr",
+      "display_name": "Community Player PBR",
+      "renderer": "dl2_sdb_compatible",
+      "runtime_mode": "profile_only_until_hook_verified",
+      "channels": {
+        "base_color": "dif_srgb",
+        "normal": "nrm_dx",
+        "roughness": "rmo_r",
+        "metallic": "rmo_g",
+        "ao": "rmo_b",
+        "fresnel": "stock_grf"
+      },
+      "effects": {
+        "fresnel_strength": 1.0,
+        "roughness_multiplier": 1.0,
+        "ao_strength": 1.0,
+        "base_color_multiplier": [1.0, 1.0, 1.0],
+        "toon_ramp": false,
+        "outline": false
+      },
+      "safety": {
+        "affect_player_only": true,
+        "keep_npc_materials": true,
+        "keep_weapon_materials": true,
+        "require_unique_identity": true,
+        "log_only_until_runtime_contract": true
+      }
+    }
+  },
+  "model_profiles": {
+    "mishty_01": {
+      "id": "mishty_01",
+      "display_name": "Mishty 01",
+      "shader_profile": "community_pbr",
+      "mesh_targets": {
+        "tpp_torso": "player_default_torso_tpp.msh",
+        "fpp_forearms": ["player_forearm_left_long_fpp.msh", "player_forearm_right_long_fpp.msh"],
+        "fpp_hands": "player_hands_fpp_a.msh"
+      },
+      "identity": {
+        "assembly_paths": [
+          "models/player/player_tpp_skeleton.model",
+          "models/player/player_fpp_skeleton.model",
+          "models/player/player_outfit_pilgrim_a_tpp.model",
+          "models/player/player_outfit_pilgrim_a_fpp.model"
+        ],
+        "mesh_names": [
+          "player_default_torso_tpp.msh",
+          "player_forearm_left_long_fpp.msh",
+          "player_forearm_right_long_fpp.msh",
+          "player_hands_fpp_a.msh"
+        ],
+        "material_names": ["player_default_torso_tpp.mat", "player_hands_fpp_a.mat"]
+      },
+      "adaptation": {
+        "source_pose": "mishty_native_pose",
+        "target_animation_contract": "dl2_player_animation_interface",
+        "use_stock_mesh_geometry": false,
+        "use_stock_skeleton_geometry": false,
+        "preserve_model_proportions": true,
+        "fit_animation_to_model": true,
+        "finger_root_mapping": true,
+        "weapon_attachment": "model_handholder_calibration"
+      }
+    }
+  },
+  "menu": {
+    "id": "mishty_model_selector",
+    "title": "Player Model",
+    "config_file": "DL2CommunityModels.ini",
+    "live_reload": false,
+    "settings": [
+      {
+        "key": "Model",
+        "type": "choice",
+        "label": {"zh-Hans": "玩家模型", "en": "Player Model"},
+        "help": {"zh-Hans": "选择玩家模型配置。切换后需要重新加载资源或重启游戏。", "en": "Select the player model profile. Reload resources or restart the game after changing it."},
+        "options_from": "model_profiles"
+      },
+      {
+        "key": "Shader",
+        "type": "choice",
+        "label": {"zh-Hans": "玩家着色器", "en": "Player Shader"},
+        "help": {"zh-Hans": "选择独立的玩家材质配置。", "en": "Select the independent player material profile."},
+        "options_from": "shader_profiles"
+      }
+    ]
+  }
+}

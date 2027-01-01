@@ -1,0 +1,58 @@
+"win64"
+{
+	"version"		"1797911874"
+	"ostype"		"win10"
+	"steamcmd_public_all"
+	{
+		"file"		"steamcmd_public_all.zip.ccb216420028dee689e89677c4064ffda6b75439"
+		"size"		"60343"
+		"sha2"		"7edc08ee824a0a83a3758e06515cd2c4615796c54adddff7ee9167048d3a2f92"
+	}
+	"steamcmd_bins_win64"
+	{
+		"file"		"steamcmd_bins_win64.zip.60ac79d74310d7729f212c7400cfb76c3af829e6"
+		"size"		"26537839"
+		"sha2"		"69f30388ebe16427a1e6ee1df32c3a988fd4eda236a058f14d6c2fb1c042c7d8"
+		"zipvz"		"steamcmd_bins_win64.zip.vz.286a042e4c2d36f948a5bc5f9f1333402d5226ff_16637887"
+		"sha2vz"		"2785414ba405895ac7ebf86e61ec07c376707717265800aa7c28069f166a7b46"
+	}
+	"steamcmd_steamservice_win64"
+	{
+		"file"		"steamcmd_steamservice_win64.zip.f9fbe9c79bfcfa30b741289ab3b16b18c7b4c8ae"
+		"size"		"5079943"
+		"sha2"		"95346d94fc50f23f8a4eac88896da4de2156b43414c6f9a23cdabdcb5b1b3adc"
+		"zipvz"		"steamcmd_steamservice_win64.zip.vz.47b0cf2f293a1f72ff14196c95590ae9a5b93547_2719875"
+		"sha2vz"		"7036cce3ec9462816ef6c4d741aff9cf790bdea1d8c009b9cd46722637b7fe22"
+	}
+	"steamcmd_steamerrorreporter_win64"
+	{
+		"file"		"steamcmd_steamerrorreporter_win64.zip.f8111a1a9950efdae0c1ea15acf6e0babf217580"
+		"size"		"250501"
+		"sha2"		"34adacbeda6e447f7ba4dee86bfae868b2a1c219cffe5f277d96aa39d1960fad"
+	}
+	"steamcmd_siteserverui_win64"
+	{
+		"file"		"steamcmd_siteserverui_win64.zip.4995186d2aef447641168258b22b7d00b09f661f"
+		"size"		"16262292"
+		"sha2"		"75e57d2d421fb71b69566f555de36987208c3fa7c9b1e78ee1ce724509d80b3e"
+		"zipvz"		"steamcmd_siteserverui_win64.zip.vz.94ae7ef868981f692114685b90375f6386286a3d_11247923"
+		"sha2vz"		"25773dd5dfc65f1d3e1be1e9afaed4cc2cfeaf120a36a8a8bb7bf581b24be825"
+	}
+	"steamcmd_win64"
+	{
+		"file"		"steamcmd_win64.zip.a07e0acae79623fbdd10a1cf03882f707b27ef2d"
+		"size"		"3249919"
+		"sha2"		"ebdb9bf3468701125d45dc685778d2dc8fd8b5ed72703ebaf8ac15db59e68e41"
+		"zipvz"		"steamcmd_win64.zip.vz.b21abe7c44594589c845af940318e47bda65ea90_2555246"
+		"sha2vz"		"9f1b173a10ceb106f47a17be22d17b18b259edcf73164f3ed702870b78cedafc"
+		"IsBootstrapperPackage"		"1"
+	}
+}
+"kvsign2"
+{
+	"win64"		"213a6ce468a2aec881318c544f80b382ad553e5207a5a734e8d410fc95444e6bb7d08e0a86e5ba18be3e193968203a3e1379444ccaaca1f939b196c1fbc82f06"
+}
+"kvsignatures"
+{
+	"win64"		"2df8fc48d2826567710b3a313a58dd3da39a14a87d88100b0d70542652a07e93504c6a92545a1d0c1342d8b8c273a340a9bdd356bc3db6b293d4f3ea0823152e1eb0b88846117c46ab6f5b6e103657f81b097db4970cc671b74810ff100ad99e00e73d699d53ad09b421bcdd5587a8d679f6077b732528146660777cf426c837"
+}

@@ -1,0 +1,10 @@
+^D:\WORKPLACE2\DL2\SHADER_RUNTIME\BUILD\CMAKEFILES\0E9E3FFE01C40AF7BF9A9D8295A43082\GENERATE.STAMP.RULE
+setlocal
+"D:\Program Files\bin\cmake.exe" -SD:/workplace2/DL2/shader_runtime -BD:/workplace2/DL2/shader_runtime/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/workplace2/DL2/shader_runtime/build/dl2_player_shader_runtime.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
