@@ -1,0 +1,31 @@
+{
+  "schema": "dl2-grip-retarget-inputs/1.0",
+  "model_id": "mishty_01",
+  "mode": "native_bind_animation_only",
+  "source_pack": "player_anims_pc.rpack",
+  "source_format": "Anim2 -> GLB",
+  "clips": {
+    "grip_layer": "../work/animation_exports/weapon/*.glb",
+    "reload_layer": "../work/animation_exports/reload/*.glb",
+    "fpp_validation": "../work/animation_exports/player_fpp/*.glb",
+    "tpp_validation": "../work/animation_exports/player_tpp/*.glb"
+  },
+  "channels": {
+    "hands": ["l_hand", "r_hand"],
+    "handholders": ["l_handholder", "r_handholder"],
+    "finger_roots": ["l_finger01", "l_finger10", "l_finger20", "l_finger30", "l_finger40", "r_finger01", "r_finger10", "r_finger20", "r_finger30", "r_finger40"],
+    "finger_chain_policy": "thumb 01-02-03; index/middle/ring/little 10-11-12, 20-21-22, 30-31-32, 40-41-42"
+  },
+  "guards": {
+    "preserve_native_bind": true,
+    "preserve_native_mesh_vertices": true,
+    "fit_geometry_to_stock_skeleton": false,
+    "scale_handholder": false,
+    "scale_weapon": false,
+    "modify_weapon_geometry": false,
+    "modify_npc_animation": false,
+    "package_allowed": false,
+    "require_pose_report": true
+  },
+  "validation_report": "../report/grip_replay_mishty.json"
+}

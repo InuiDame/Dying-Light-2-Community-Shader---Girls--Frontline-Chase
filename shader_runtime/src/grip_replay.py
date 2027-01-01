@@ -73,13 +73,18 @@ def main():
     plan=load(REPORT/'model_first_retarget_mishty.json'); cal=load(REPORT/'model_first_calibration_mishty.json')
     bones={b['name']:b for b in load(ROOT/'work/dl2_assets/mmd_bones.json')}
     clips=[]
-    for folder in ('weapon','reload'):
+    # Weapon/reload clips are the authoritative grip layer. The player_fpp and
+    # player_tpp folders provide locomotion/action controls for cross-view
+    # validation; none of them are written back to Anim2 in this stage.
+    for folder in ('weapon','reload','player_fpp','player_tpp'):
         for row in load(EXPORT/folder/'export_report.json'):
             x=replay(EXPORT/folder/(row['name']+'.glb'),bones,cal['native_unit_to_m'],plan)
             if x['samples']!=row['frames']: raise ValueError(row['name'])
+            x['view'] = 'FPP' if folder in ('weapon','reload','player_fpp') else 'TPP'
+            x['source_category'] = folder
             clips.append(x)
     hands=[h for c in clips for h in c['hands'].values()]
-    summary={'clips':len(clips),'samples':sum(c['samples'] for c in clips),'moving_holders_over_1mm':sum(h['holder_shift_from_start_mm']>1 for h in hands),'moving_finger_tracks_over_1deg':sum(a>1 for h in hands for a in h['rotation_from_first_deg'].values()),'max_length_error_m':max(t['max_length_error_m'] for h in hands for m in h['chains'].values() for t in m.values())}
+    summary={'clips':len(clips),'samples':sum(c['samples'] for c in clips),'by_view':{'FPP':sum(c['view']=='FPP' for c in clips),'TPP':sum(c['view']=='TPP' for c in clips)},'moving_holders_over_1mm':sum(h['holder_shift_from_start_mm']>1 for h in hands),'moving_finger_tracks_over_1deg':sum(a>1 for h in hands for a in h['rotation_from_first_deg'].values()),'max_length_error_m':max(t['max_length_error_m'] for h in hands for m in h['chains'].values() for t in m.values())}
     if not np.isfinite(summary['max_length_error_m']) or summary['max_length_error_m']>1e-7: raise ValueError(summary)
     out={'model':plan['model_id'],'scope':'FPP wrist-local bone endpoints, zero-based sample indices. Not skinning or weapon contact.','package_allowed':False,'summary':summary,'clips':clips}
     (REPORT/'grip_replay_mishty.json').write_text(json.dumps(out,indent=2,allow_nan=False),encoding='utf8'); print(summary)
