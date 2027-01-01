@@ -18,13 +18,16 @@ if (args.Length > 0 && (args[0] == "--inject" || args[0] == "--inject-multi"))
     string outPack = @"D:\workplace2\DL2\work\output\common_meshes_pc_mishty.rpack";
     var jobs = args[0] == "--inject"
         ? new[] { (target: args.Length > 1 ? args[1] : "player_default_torso_tpp",
-                   inter: args.Length > 2 ? args[2] : @"D:\workplace2\DL2\work\dl2_assets\mishty_dl2_interchange.bin") }
-        : args.Skip(1).Select(s => { var p = s.Split('|'); return (p[0], p[1]); }).ToArray();
+                   inter: args.Length > 2 ? args[2] : @"D:\workplace2\DL2\work\dl2_assets\mishty_dl2_interchange.bin",
+                   clone: (string?)null) }
+        : args.Skip(1).Select(s => { var p = s.Split('|'); return (target: p[0], inter: p[1], clone: p.Length > 2 && p[2].Length > 0 ? p[2] : null); }).ToArray();
     using var pack = RpackFile.Open(packPath);
     var allOverrides = new Dictionary<int, Dictionary<int, byte[]>>();
-    foreach (var (targetName, inter) in jobs)
+    var clonedResources = new List<ResourceSpec>();
+    foreach (var (targetName, inter, cloneName) in jobs)
     {
     int idx = pack.IndicesOf(RpackFile.EngineFold(Encoding.UTF8.GetBytes(targetName))).Single();
+    string outputName = string.IsNullOrEmpty(cloneName) ? targetName : cloneName;
     var parts = MeshDecoder.ReadParts(pack, idx);
     var model = MeshDecoder.Decode(parts);
     Console.WriteLine($"target idx={idx} layout={model.Layout} entities={model.Entities.Length} entries={model.GeometryEntries.Length} mats={model.Materials.Length}");
@@ -90,8 +93,8 @@ if (args.Length > 0 && (args[0] == "--inject" || args[0] == "--inject-multi"))
         BoneChanges = [], NewMaterials = [], Warnings = [],
     };
 
-    var result = MeshRebuild.Rebuild(model, imp, targetName, padIndexPart: true, ignoreBoneChanges: true);
-    var problems = MeshRebuild.Verify(result, model, targetName);
+    var result = MeshRebuild.Rebuild(model, imp, outputName, padIndexPart: true, ignoreBoneChanges: true);
+    var problems = MeshRebuild.Verify(result, model, outputName);
     Console.WriteLine("verify problems: " + problems.Count + (problems.Count > 0 ? " -> " + string.Join("; ", problems.Take(5)) : ""));
     Console.WriteLine("report: " + result.Report.ToJsonString());
 
@@ -117,10 +120,26 @@ if (args.Length > 0 && (args[0] == "--inject" || args[0] == "--inject-multi"))
         Console.WriteLine($"  phys {pi} type=0x{t:X2} orig={pack.ReadPart(pi).Length} new={repl?.Length.ToString() ?? "keep"}");
     }
 
-        allOverrides[idx] = overrides;
+        if (!string.IsNullOrEmpty(cloneName))
+        {
+            var cloneSource = ResourceSpec.FromPack(pack, idx);
+            var clonedParts = new List<PartSpec>();
+            for (int k = 0; k < cloneSource.Parts.Count; k++)
+            {
+                int pi = (int)pack.Logicals[idx].FirstPart + k;
+                clonedParts.Add(overrides.TryGetValue(pi, out var data)
+                    ? cloneSource.Parts[k] with { Data = data }
+                    : cloneSource.Parts[k]);
+            }
+            clonedResources.Add(new ResourceSpec(Encoding.UTF8.GetBytes(cloneName), cloneSource.Type, cloneSource.Flags, clonedParts));
+            Console.WriteLine($"cloned rebuilt resource {cloneName} from {targetName}");
+        }
+        else allOverrides[idx] = overrides;
     }
     var resources = Enumerable.Range(0, pack.Count).Select(i => ResourceSpec.FromPack(pack, i, allOverrides.TryGetValue(i, out var ov) ? ov : null)).ToList();
+    resources.AddRange(clonedResources);
     var opts = RpackWriteOptions.FromPack(pack);
+    if (clonedResources.Count > 0) opts = opts with { NameBlobOrder = null };
     Console.WriteLine("writing rebuilt pack to " + outPack);
     var rep = RpackWriter.Write(outPack, resources, opts);
     Console.WriteLine("WROTE " + rep.Summary);

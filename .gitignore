@@ -30,4 +30,13 @@ shader_runtime/report/*.json
 shader_runtime/report/*.stdout.json
 
 # WorkBuddy session memory and local metadata
-.workbuddy/memory/
+.workbuddy/
+
+# Source-only 少前2 render project files (do not publish)
+work/blend/GF2_PBR_source.blend
+work/blend/*少前2*渲染*.blend
+work/*少前2渲染*/
+work/*少前2渲染*.zip
+
+# Third-party source model and textures; keep local only
+work/Mishty_米什缇01皮肤/

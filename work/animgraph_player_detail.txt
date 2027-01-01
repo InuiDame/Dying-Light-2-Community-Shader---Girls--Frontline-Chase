@@ -1,0 +1,81 @@
+Dying Light 2 — E:\SteamLibrary\steamapps\common\Dying Light 2
+85 packs
+
+pack                                  0x42 recs     events   neg | 0x47 graphs  nodes  clips  const   var | 0x49
+FAIL common_anims_pc.rpack/ai_debug: graph bank: 0x2A8 is not a relocation slot (word 0x6D696E615F6F6E)
+FAIL common_anims_pc.rpack/audio_steps_test: graph bank: 0x288 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/banshee_main: graph bank: 0x278 is not a relocation slot (word 0xFFFFFFFF00000001)
+FAIL common_anims_pc.rpack/biter_main: graph bank: 0x278 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/bolter_main: graph bank: 0x278 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/charger_main: graph bank: 0x278 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/corruptor_main: graph bank: 0x280 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/demolisher_main: graph bank: 0x280 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/editor_anim_preview: graph bank: 0x288 is not a relocation slot (word 0xFFFFFFFF00000001)
+FAIL common_anims_pc.rpack/fall_recovery_measurement_default: graph bank: 0x2B0 is not a relocation slot (word 0xFFFFFFFF00000002)
+FAIL common_anims_pc.rpack/goon_main: graph bank: 0x278 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/hmf_main: graph bank: 0x278 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/hubert_tutorial_01_simple_gesture: graph bank: 0x2A0 is not a relocation slot (word 0xFFFFFFFF3F800000)
+FAIL common_anims_pc.rpack/hubert_tutorial_02_simple_gesture_layered: graph bank: 0x2A8 is not a relocation slot (word 0xFFFFFFFF00000003)
+FAIL common_anims_pc.rpack/hubert_tutorial_03_simple_parametric_lookat: graph bank: 0x2A8 is not a relocation slot (word 0xFFFFFFFF00000002)
+FAIL common_anims_pc.rpack/hubert_tutorial_04_simple_parametric_lookat_with_gesture: graph bank: 0x2B8 is not a relocation slot (word 0xFFFFFFFF00000001)
+FAIL common_anims_pc.rpack/hubert_tutorial_05_simple_parametric_lookat_with_gesture_ik: graph bank: 0x2B8 is not a relocation slot (word 0xFFFFFFFF00000002)
+FAIL common_anims_pc.rpack/humanai_no_anim: graph bank: 0x2A8 is not a relocation slot (word 0x6D696E615F6F6E)
+FAIL common_anims_pc.rpack/juggernaut_main: graph bank: 0x280 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/loco_test_driver: graph bank: 0x290 is not a relocation slot (word 0xFFFFFFFF00000001)
+FAIL common_anims_pc.rpack/locomotion: graph bank: 0x290 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/newanimdemo: graph bank: 0x288 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/npc: graph bank: 0x270 is not a relocation slot (word 0xFFFFFFFF00000002)
+FAIL common_anims_pc.rpack/npc_bp_robust: graph bank: 0x280 is not a relocation slot (word 0xFFFFFFFF00000001)
+FAIL common_anims_pc.rpack/npc_bp_robust_multiactivity: graph bank: 0x290 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/npc_generic_dialog_custom: graph bank: 0x298 is not a relocation slot (word 0xFFFFFFFF00000022)
+FAIL common_anims_pc.rpack/npc_injured_01: graph bank: 0x280 is not a relocation slot (word 0xFFFFFFFF00000001)
+FAIL common_anims_pc.rpack/npc_looting_body_normal_attractor: graph bank: 0x2A0 is not a relocation slot (word 0xFFFFFFFF00000002)
+FAIL common_anims_pc.rpack/obstructor_main: graph bank: 0x280 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/player: graph bank: 0x278 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/player_debug: graph bank: 0x298 is not a relocation slot (word 0x69665F7070665F6D)
+FAIL common_anims_pc.rpack/screamer_main: graph bank: 0x280 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/spitter_main: graph bank: 0x278 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/suicider_main: graph bank: 0x280 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_pc.rpack/viral_main: graph bank: 0x278 is not a relocation slot (word 0xFFFFFFFF3F333333)
+FAIL common_anims_pc.rpack/volatile_main: graph bank: 0x280 is not a relocation slot (word 0xFFFFFFFF00000001)
+FAIL common_anims_pc.rpack/waltz: graph bank: 0x270 is not a relocation slot (word 0xFFFFFFFF00000000)
+common_anims_pc.rpack                   39   48,049    150,805    85 |   60      0      0      0      0     0 | 1,872
+FAIL common_anims_stream_pc.rpack/ai_debug: graph bank: 0x2A8 is not a relocation slot (word 0x6D696E615F6F6E)
+FAIL common_anims_stream_pc.rpack/audio_steps_test: graph bank: 0x288 is not a relocation slot (word 0xFFFFFFFF00000000)
+FAIL common_anims_stream_pc.rpack/banshee_main: graph bank: 0x278 is not a relocation slot (word 0xFFFFFFFF00000001)
+common_anims_stream_pc.rpack            39   48,049    150,805    85 |   60      0      0      0      0     0 | 1,872
+lang_speech_cn_pc.rpack                  1   41,224          0     0 |    0      0      0      0      0     0 |     0
+lang_speech_en_pc.rpack                  1   45,118          0     0 |    0      0      0      0      0     0 |     0
+player_anims_pc.rpack                    2   12,838     24,213    17 |    0      0      0      0      0     0 |     0
+player_anims_static_pc.rpack            46    3,992      2,580     3 |    0      0      0      0      0     0 |     0
+player_anims_stream_pc.rpack            46    3,992      2,580     3 |    0      0      0      0      0     0 |     0
+total                                  174  203,262    330,983   193 |  120                                   | 3,744
+census 1895 ms
+
+AnimationScr: 126,591 action lists, 159,706 actions, args f:54,788 i:229,210 s:194,073 v:18,602; 2,861 placeholder anm2 names
+defaultMode 0: 7,557, 1: 195,701, 3: 4
+anm2 names by fps: 30: 51,757, 60: 2,859, 120: 19; 337 of 55,237 names played at more than one fps
+fps 30: 131,100, 60: 52,640, 55: 3,063, -1: 2,861, 50: 2,248, 35: 1,074, 58: 915, 45: 692
+
+AnimCustomResource bakers (common_anims_pc):
+   1,825  CBehaviorPlaceDefinitionBaker (engine, v17)
+      28  CLocomotionGatherBaker (AnimDriver, v76)
+      12  CRecoveryPoseSetBaker (engine, v4)
+       4  CSequenceBankBaker (engine, v21)
+       1  CCompiledSequencePrecacheListBaker (engine, v1)
+       1  CExampleGatherBaker (AnimDriver, v3)
+       1  CIKTriggersBaker (engine, v1)
+   1,872  total; CSequenceBankBaker banks: gameplay_anims, gameplay_anims_player, narrative_anims_attractors, narrative_anims_dialogs
+
+stream copies:
+  0x42 common_anims_pc.rpack vs common_anims_stream_pc.rpack: 39 / 39, byte-identical 0, only-first 0, only-second 0
+    NOT identical; differing: part 0: 39
+    with junk words zeroed: identical 39 of 39
+  0x47 common_anims_pc.rpack vs common_anims_stream_pc.rpack: 60 / 60, byte-identical 60, only-first 0, only-second 0
+  0x49 common_anims_pc.rpack vs common_anims_stream_pc.rpack: 1872 / 1872, byte-identical 1844, only-first 0, only-second 0
+    NOT identical; differing: part 2+part 3: 28
+  0x42 player_anims_static_pc.rpack vs player_anims_stream_pc.rpack: 46 / 46, byte-identical 0, only-first 0, only-second 0
+    NOT identical; differing: part 0: 46
+    with junk words zeroed: identical 46 of 46
+
+74 failure(s)

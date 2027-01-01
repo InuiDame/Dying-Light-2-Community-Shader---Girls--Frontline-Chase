@@ -1,0 +1,7 @@
+target=player_default_torso_tpp matches=1
+  idx=10623 name=player_default_torso_tpp
+  part types: 0x10:19488, 0x12:80, 0x11:1776, 0xF0:112640, 0xF1:23728
+  layout=dl2 name=player_default_torso_tpp entities=85 geomEntries=1 materials=4
+    geom format=6 vertexCount=2813 submeshes=4
+  materials: player_default_torso_tpp.mat | player_default_torso_detail_tpp.mat | zipper_a.mat | player_default_torso_sleeves_tpp.mat
+  wrote D:\workplace2\DL2\work\dl2_assets\nightrunner\player_default_torso_tpp.cast and .mesh.json; report=Nightrunner.Core.Cast.CastExportReport

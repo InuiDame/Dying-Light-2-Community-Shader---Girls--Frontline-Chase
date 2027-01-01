@@ -1,0 +1,43 @@
+{
+  "schema": "dl2-model-switch-policy/1.0",
+  "status": "design_only_no_runtime_hook",
+  "default_mode": "native_equipment",
+  "modes": {
+    "mishty": {
+      "enabled": true,
+      "assembly_scope": "base_player_skeleton_only",
+      "fpp_torso": "player_mishty_headless_torso_fpp.msh",
+      "tpp_torso": "player_default_torso_tpp.msh",
+      "fpp_arms": ["player_forearm_left_long_fpp.msh", "player_forearm_right_long_fpp.msh"],
+      "fpp_hands": "player_hands_fpp_a.msh",
+      "equipment_policy": "hide_equipment_overlays_for_mishty_only",
+      "native_outfit_models": false
+    },
+    "native_equipment": {
+      "enabled": true,
+      "assembly_scope": "game_native_equipment_assembly",
+      "equipment_policy": "restore_native_outfit_and_limb_slots",
+      "native_outfit_models": true,
+      "disable_mishty_base_override": true
+    }
+  },
+  "transition_rules": [
+    {
+      "when": "selected_model == mishty_01 && outfit_override == none",
+      "enter": "mishty",
+      "leave": "native_equipment"
+    },
+    {
+      "when": "selected_model != mishty_01 || outfit_override != none",
+      "enter": "native_equipment",
+      "leave": "mishty"
+    }
+  ],
+  "safety": {
+    "never_patch_all_player_outfit_models": true,
+    "never_hide_global_stock_meshes_in_native_equipment_mode": true,
+    "require_runtime_state_source": true,
+    "require_restore_on_transition": true,
+    "package_allowed": false
+  }
+}

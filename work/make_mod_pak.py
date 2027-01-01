@@ -3,7 +3,8 @@ import os, json, zipfile, copy
 
 GAME = r'E:\SteamLibrary\steamapps\common\Dying Light 2'
 BASE_PAK = os.path.join(GAME, 'ph', 'source', 'data0.pak')
-OUT = r'D:\workplace2\DL2\work\output\data2.pak'
+OUT = r'D:\workplace2\DL2\work\output\data2_fpp_headless_four_slot_candidate.pak'
+FPP_TORSO_MESH = 'player_mishty_headless_torso_fpp.msh'
 
 def keep_slots(raw, keep):
     d = json.loads(raw.decode('utf-8'))
@@ -53,7 +54,7 @@ new_tpp = keep_slots(tpp, {'TORSO'})
 # PLAYER_GLOVES provides the hand/finger geometry.
 new_fpp = redirect_slot(
     keep_slots(fpp, {'TORSO', 'ARMS', 'ARMS_PART_1', 'PLAYER_GLOVES'}),
-    'TORSO', 'player_default_torso_tpp.msh', filter_materials=False)
+    'TORSO', FPP_TORSO_MESH, filter_materials=False)
 new_fpp = redirect_slot(
     new_fpp,
     'PLAYER_GLOVES', 'player_hands_fpp_a.msh')
@@ -63,7 +64,7 @@ new_fpp = redirect_slot(
 new_pilgrim_tpp = keep_slots(pilgrim_tpp, {'TORSO'})
 new_pilgrim_fpp = redirect_slot(
     keep_slots(pilgrim_fpp, {'TORSO', 'ARMS', 'ARMS_PART_1', 'PLAYER_GLOVES'}),
-    'TORSO', 'player_default_torso_tpp.msh', filter_materials=False)
+    'TORSO', FPP_TORSO_MESH, filter_materials=False)
 new_pilgrim_fpp = redirect_slot(
     new_pilgrim_fpp,
     'PLAYER_GLOVES', 'player_hands_fpp_a.msh')
@@ -79,30 +80,10 @@ with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED) as z:
     z.writestr('models/player/player_tpp_skeleton.model', new_tpp)
     z.writestr('models/player/player_fpp_skeleton.model', new_fpp)
 
-    # Equipment isolation: every player outfit model must use the Mishty body,
-    # not the mesh selected by an equipped armor/clothing item. We keep the
-    # player's functional FPP arm/hand slots, but clear all outfit-specific
-    # head, torso overlays, legs, gloves, belts, backpacks and accessories.
-    # This changes only player outfit assembly models; item icons/stats and
-    # weapon resources are not touched.
-    with zipfile.ZipFile(BASE_PAK) as base:
-        outfit_paths = sorted(
-            n for n in base.namelist()
-            if n.startswith('models/player/') and n.endswith('.model')
-            and '/player_outfit_' in n
-        )
-        for path in outfit_paths:
-            raw = base.read(path)
-            if path.endswith('_fpp.model'):
-                patched = redirect_slot(
-                    keep_slots(raw, {'TORSO', 'ARMS', 'ARMS_PART_1', 'PLAYER_GLOVES'}),
-                    'TORSO', 'player_default_torso_tpp.msh', filter_materials=False)
-                patched = redirect_slot(patched, 'PLAYER_GLOVES', 'player_hands_fpp_a.msh')
-            else:
-                patched = redirect_slot(
-                    keep_slots(raw, {'TORSO'}),
-                    'TORSO', 'player_default_torso_tpp.msh', filter_materials=False)
-            z.writestr(path, patched)
+    # Do not rewrite player_outfit_* models. Equipment and outfit presentation
+    # must keep their native assemblies; only the base player skeleton models
+    # above are replaced. This ensures selecting another outfit does not keep
+    # displaying Mishty through a patched outfit model.
 
     z.writestr('Mishty_README.txt', readme)
 

@@ -1,0 +1,35 @@
+{
+  "schema": "dl2-runtime-model-switch-hook/1.0",
+  "status": "contract_only_unverified_addresses",
+  "caller": "verified_runtime_adapter_only",
+  "input": {
+    "selected_model": "string|null",
+    "outfit_override": "string|null",
+    "player_context": "bool",
+    "frame_or_reload_serial": "integer"
+  },
+  "output": {
+    "mode": "mishty|native_equipment",
+    "restore_native_outfit": "bool",
+    "enable_mishty_base": "bool",
+    "resource_selection": "opaque_runtime_result"
+  },
+  "required_callbacks": [
+    "read_selected_model",
+    "read_active_outfit_override",
+    "rebuild_player_assembly",
+    "restore_native_assembly",
+    "invalidate_player_mesh_cache"
+  ],
+  "transition_rules": {
+    "mishty": "selected_model == mishty_01 && outfit_override == null",
+    "native_equipment": "selected_model != mishty_01 || outfit_override != null || player_context == false"
+  },
+  "safety": {
+    "never_patch_all_player_outfit_models": true,
+    "never_global_hide_stock_limbs": true,
+    "restore_on_unload": true,
+    "fail_closed_to_native_equipment": true,
+    "no_addresses_in_contract": true
+  }
+}
