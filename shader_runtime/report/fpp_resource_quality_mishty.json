@@ -1,0 +1,94 @@
+{
+  "schema": "dl2-fpp-resource-quality/1.0",
+  "mode": "read_only_resource_audit",
+  "source_audit": "D:\\workplace2\\DL2\\work\\output\\fpp_limb_audit_latest.json",
+  "policy": {
+    "torso_body_source": "player_default_torso_tpp.msh via TORSO",
+    "forearms_source": "ARMS and ARMS_PART_1 only",
+    "hands_source": "PLAYER_GLOVES only",
+    "stock_hand_slots_cleared": true,
+    "weapon_geometry_modified": false,
+    "package_generated": false
+  },
+  "models": {
+    "player_tpp_skeleton.model": {
+      "populated_slots": {},
+      "empty_hand_slots": [
+        "HANDS_PART_1",
+        "HANDS_PART_3",
+        "HANDS_PART_4",
+        "HANDS_PART_5",
+        "HANDS_PART_6"
+      ],
+      "stock_mesh_hits": [],
+      "stock_material_hits": []
+    },
+    "player_fpp_skeleton.model": {
+      "populated_slots": {
+        "ARMS": [
+          "player_forearm_left_long_fpp.msh"
+        ],
+        "ARMS_PART_1": [
+          "player_forearm_right_long_fpp.msh"
+        ],
+        "PLAYER_GLOVES": [
+          "player_hands_fpp_a.msh"
+        ]
+      },
+      "empty_hand_slots": [
+        "HANDS_PART_4",
+        "HANDS_PART_5",
+        "HANDS_PART_6",
+        "HANDS_PART_1",
+        "HANDS_PART_3"
+      ],
+      "stock_mesh_hits": [],
+      "stock_material_hits": []
+    },
+    "player_outfit_pilgrim_a_tpp.model": {
+      "populated_slots": {},
+      "empty_hand_slots": [
+        "HANDS",
+        "HANDS_PART_1",
+        "HANDS_PART_3",
+        "HANDS_PART_4",
+        "HANDS_PART_6"
+      ],
+      "stock_mesh_hits": [],
+      "stock_material_hits": []
+    },
+    "player_outfit_pilgrim_a_fpp.model": {
+      "populated_slots": {
+        "ARMS": [
+          "player_forearm_left_long_fpp.msh"
+        ],
+        "ARMS_PART_1": [
+          "player_forearm_right_long_fpp.msh"
+        ],
+        "PLAYER_GLOVES": [
+          "player_hands_fpp_a.msh"
+        ]
+      },
+      "empty_hand_slots": [
+        "HANDS",
+        "HANDS_PART_1",
+        "HANDS_PART_3",
+        "HANDS_PART_4"
+      ],
+      "stock_mesh_hits": [],
+      "stock_material_hits": []
+    }
+  },
+  "stock_hits": {
+    "mesh": 0,
+    "material": 0
+  },
+  "pass": true,
+  "failures": [],
+  "limitations": [
+    "This is resource-level assembly evidence, not a skinned render.",
+    "It does not prove FPP kick/slide visibility in game.",
+    "It does not prove weapon contact or finger penetration safety."
+  ],
+  "package_allowed": false
+}
