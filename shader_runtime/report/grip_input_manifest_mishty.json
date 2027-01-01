@@ -1,0 +1,288 @@
+{
+  "schema": "dl2-grip-input-manifest/1.0",
+  "source": "player_anims_pc.rpack Anim2 -> GLB",
+  "categories": {
+    "weapon": [
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\weapon\\m_fpp_ball_weapon_hide.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\weapon\\m_fpp_ball_weapon_show.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\weapon\\m_fpp_ball_weapon_throw.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\weapon\\m_fpp_shotgun_volkan_weapon_switchmode.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\weapon\\m_fpp_stick_attack_broke_weapon.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\weapon\\m_fpp_syncaction_finisher_weapon_attacker_02.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\weapon\\m_fpp_syncaction_finisher_weapon_attacker_02_alt.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\weapon\\m_fpp_syncaction_finisher_weapon_attacker_03.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      }
+    ],
+    "reload": [
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\reload\\m_fpp_flamethower_blaze_reload.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\reload\\m_fpp_flamethrower_reload.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\reload\\m_fpp_revolver_reload_begin.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\reload\\m_fpp_revolver_reload_finish.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\reload\\m_fpp_revolver_reload_loop.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\reload\\m_fpp_rifle_blaze_reload.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\reload\\m_fpp_rifle_blaze_reload_empty.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\reload\\m_fpp_rifle_empty_reload1.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      }
+    ],
+    "player_fpp": [
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_fpp\\m_fpp_1hs_balancing_run_f.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_fpp\\m_fpp_alt_dodgeback_01_ret.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_fpp\\m_fpp_assassin_jumpattack_begin_ret.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_fpp\\m_fpp_ball_360_new.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_fpp\\m_fpp_ball_balancing_idle.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_fpp\\m_fpp_ball_balancing_sprint.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_fpp\\m_fpp_ball_block_begin.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_fpp\\m_fpp_ball_block_impact.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      }
+    ],
+    "player_tpp": [
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_tpp\\m_tpp_1h_crouch_b.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_tpp\\m_tpp_1h_crouch_f.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_tpp\\m_tpp_1h_crouch_idle.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_tpp\\m_tpp_1h_crouch_l.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_tpp\\m_tpp_1h_crouch_r.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_tpp\\m_tpp_ball_360_new.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_tpp\\m_tpp_ball_block.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      },
+      {
+        "file": "D:\\workplace2\\DL2\\work\\animation_exports\\player_tpp\\m_tpp_ball_cut_power_attack_ch_lr.glb",
+        "nodes": 272,
+        "meshes": 0,
+        "skins": 1,
+        "animations": 1,
+        "has_weapon_geometry": false
+      }
+    ]
+  },
+  "summary": {
+    "clips": 32,
+    "by_category": {
+      "weapon": 8,
+      "reload": 8,
+      "player_fpp": 8,
+      "player_tpp": 8
+    },
+    "clips_with_meshes": 0,
+    "weapon_geometry_available": false
+  },
+  "contact_audit": {
+    "status": "blocked_missing_weapon_geometry",
+    "can_measure_finger_tip_distance": false,
+    "can_measure_palm_thumb_penetration": false,
+    "handholder_is_animation_channel_only": true
+  },
+  "package_allowed": false
+}
