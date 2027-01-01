@@ -88,7 +88,7 @@ def build_channel_report(plan: dict[str, Any], clips: dict[str, Path]) -> dict[s
             "paths": sorted({c["path"] for c in channels}),
             "joint_coverage": _coverage(channels, required_joints),
             "twist_coverage": _coverage(channels, required_twist),
-            "finger_root_coverage": _coverage(channels, required_finger),
+            "finger_root_coverage": _coverage([c for c in channels if c['path']=='rotation'], [s + f for s in ('l_', 'r_') for f in required_finger]),
             "hand_channels_present": [
                 b for b in ("l_hand", "r_hand", "l_handholder", "r_handholder")
                 if b in {c["node"] for c in channels}

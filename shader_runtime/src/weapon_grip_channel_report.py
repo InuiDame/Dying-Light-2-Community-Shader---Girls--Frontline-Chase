@@ -43,12 +43,19 @@ def accessor_values(doc: dict[str, Any], blob: bytes, index: int) -> list[tuple[
     return out
 
 
+def angle(a,b):
+    import math
+    cosine=abs(math.sumprod(a,b))/(math.hypot(*a)*math.hypot(*b))
+    return math.degrees(2*math.acos(min(1,cosine)))
+
+
 def clip_report(path: Path) -> dict[str, Any]:
     doc, blob = glb_doc(path)
     nodes = doc.get("nodes", [])
     anim = doc.get("animations", [{}])[0]
     channels = []
     motion = {}
+    times = set()
     for c in anim.get("channels", []):
         target = c.get("target", {})
         ni = target.get("node")
@@ -58,6 +65,7 @@ def clip_report(path: Path) -> dict[str, Any]:
         path_name = target.get("path", "")
         channels.append((name, path_name))
         s = anim.get("samplers", [])[c.get("sampler", 0)]
+        times.update(t[0] for t in accessor_values(doc, blob, s['input']))
         vals = accessor_values(doc, blob, s["output"])
         if name not in motion:
             motion[name] = {}
@@ -68,11 +76,11 @@ def clip_report(path: Path) -> dict[str, Any]:
     fingers = sorted(n for n in names if "finger" in n.lower())
     return {
         "file": str(path),
-        "frames": len(doc.get("animations", [{}])[0].get("samplers", [])),
+        "frames": len(times),
         "channel_count": len(channels),
         "finger_channels": fingers,
-        "handholder_channels": sorted(n for n in names if "hand" in n.lower()),
-        "finger_root_channels": [n for n in fingers if any(n.endswith(x) for x in ("finger10", "finger20", "finger30", "finger40"))],
+        "handholder_channels": sorted(names & {'l_handholder','r_handholder'}),
+        "finger_root_channels": [n for n in fingers if any(n.endswith(x) for x in ("finger01", "finger10", "finger20", "finger30", "finger40"))],
         "motion": {k: v for k, v in motion.items() if "finger" in k.lower() or "handholder" in k.lower() or k.endswith("_hand")},
     }
 
