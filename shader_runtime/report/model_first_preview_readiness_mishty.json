@@ -1,0 +1,26 @@
+{
+  "schema": "dl2-preview-readiness/1.0",
+  "status": "blocked_no_skinned_preview_runtime",
+  "blender_executable": null,
+  "inputs_ready": {
+    "native_bind_contract": true,
+    "fpp_resource_audit": true,
+    "animation_channel_coverage": true,
+    "grip_replay": true
+  },
+  "offline_fallback": {
+    "fk_channel_replay": true,
+    "fpp_tpp_skinned_render": false,
+    "weapon_geometry_contact": false,
+    "finger_tip_distance": false,
+    "penetration_check": false
+  },
+  "required_before_package": [
+    "Run the guarded executor in Blender against the stable blend.",
+    "Apply animation channels only; preserve native mesh vertices and joint lengths.",
+    "Render FPP and TPP samples and inspect hand/arm/leg seams.",
+    "Use actual weapon geometry for fingertip/palm/thumb contact checks.",
+    "Perform in-game FPP/TPP verification before enabling package_allowed."
+  ],
+  "package_allowed": false
+}
