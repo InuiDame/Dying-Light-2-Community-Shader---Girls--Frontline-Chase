@@ -1,0 +1,4702 @@
+{
+  "modules": [
+    {
+      "mode": "offline_export_address_index",
+      "path": "E:\\SteamLibrary\\steamapps\\common\\Dying Light 2\\ph\\work\\bin\\x64\\engine_x64_rwdi.dll",
+      "size": 42361920,
+      "sha256": "a76d86c954ecd81fd6907f98f0c9448dbf35af243a62187f1f805c0e1ec4f00d",
+      "architecture": "PE32+",
+      "export_directory": {
+        "ordinal_base": 1,
+        "function_count": 39329,
+        "named_count": 39329
+      },
+      "pattern_filter": [
+        "CoSkinnedMesh",
+        "CModelOutfitManager",
+        "CModelObject",
+        "CModelSlot",
+        "GetAllPlayerEntities"
+      ],
+      "exports": [
+        {
+          "name": "?$TSS0@?1??GetAllPlayerEntities@IGame@@UEBAAEBV?$vector@PEAVCEntity@cbs@@V?$heap_allocator@PEAVCEntity@cbs@@@vector_allocators@ttl@@$00@ttl@@XZ@4HA",
+          "ordinal": 1,
+          "rva": "0x265D4E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@QEAA@XZ",
+          "ordinal": 23,
+          "rva": "0x4C3980",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0?$CComponentSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@QEAA@XZ",
+          "ordinal": 379,
+          "rva": "0x4C3C20",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0?$CSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@QEAA@XZ",
+          "ordinal": 1111,
+          "rva": "0x4C4120",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CMeshResource@MED@@QEAA@PEAVCModelSlot@1@AEBV01@@Z",
+          "ordinal": 2698,
+          "rva": "0xB78050",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CMeshResource@MED@@QEAA@PEAVCModelSlot@1@AEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 2699,
+          "rva": "0xB780E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CModelObject@@IEAA@PEAVIModelObject@@@Z",
+          "ordinal": 2731,
+          "rva": "0x6794B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CModelOutfitManager@MED@@QEAA@$$QEAV01@@Z",
+          "ordinal": 2732,
+          "rva": "0xB79950",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CModelOutfitManager@MED@@QEAA@AEBV01@@Z",
+          "ordinal": 2733,
+          "rva": "0xB799A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CModelOutfitManager@MED@@QEAA@XZ",
+          "ordinal": 2734,
+          "rva": "0xB799F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CModelSlot@MED@@AEAA@HUSCode@SlotName@1@I@Z",
+          "ordinal": 2751,
+          "rva": "0xBF4490",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CModelSlot@MED@@QEAA@$$QEAV01@@Z",
+          "ordinal": 2752,
+          "rva": "0xBF4520",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CModelSlot@MED@@QEAA@AEBUEnumItemType@1@@Z",
+          "ordinal": 2753,
+          "rva": "0xBF45E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CModelSlot@MED@@QEAA@AEBV01@@Z",
+          "ordinal": 2754,
+          "rva": "0xBF46A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CModelSlot@MED@@QEAA@XZ",
+          "ordinal": 2755,
+          "rva": "0xBF4790",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CoSkinnedMesh@@IEAA@XZ",
+          "ordinal": 3560,
+          "rva": "0x4C68B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??0CoSkinnedMeshSystem@@QEAA@XZ",
+          "ordinal": 3561,
+          "rva": "0x4C6C10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??1?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAA@XZ",
+          "ordinal": 5255,
+          "rva": "0x3D3FA0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??1?$CComponentSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAA@XZ",
+          "ordinal": 5411,
+          "rva": "0x4C89C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??1?$CSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAA@XZ",
+          "ordinal": 5640,
+          "rva": "0x4C91F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??1CModelObject@@MEAA@XZ",
+          "ordinal": 6181,
+          "rva": "0x67B9F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??1CModelOutfitManager@MED@@QEAA@XZ",
+          "ordinal": 6182,
+          "rva": "0xB7E210",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??1CModelSlot@MED@@UEAA@XZ",
+          "ordinal": 6189,
+          "rva": "0xBF74B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??1CoSkinnedMesh@@UEAA@XZ",
+          "ordinal": 6470,
+          "rva": "0x108A40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??1CoSkinnedMeshSystem@@UEAA@XZ",
+          "ordinal": 6471,
+          "rva": "0x4CA3E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??4CModelOutfitManager@MED@@QEAAAEAV01@$$QEAV01@@Z",
+          "ordinal": 8771,
+          "rva": "0xB801C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??4CModelOutfitManager@MED@@QEAAAEAV01@AEBV01@@Z",
+          "ordinal": 8772,
+          "rva": "0xB80260",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??4CModelSlot@MED@@QEAAAEAV01@$$QEAV01@@Z",
+          "ordinal": 8781,
+          "rva": "0xBF7C60",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??4CModelSlot@MED@@QEAAAEAV01@AEAV01@@Z",
+          "ordinal": 8782,
+          "rva": "0xBF7D40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@6B@",
+          "ordinal": 10494,
+          "rva": "0x1AD3C58",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7?$CComponentSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@6B@",
+          "ordinal": 10666,
+          "rva": "0x1AD3D40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7?$CSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@6B@",
+          "ordinal": 10915,
+          "rva": "0x1AD3CC8",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7CModelObject@@6BCControlObject@@@",
+          "ordinal": 11465,
+          "rva": "0x1B1DFA0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7CModelObject@@6BCSerializableObject@@@",
+          "ordinal": 11466,
+          "rva": "0x1B1D7C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7CModelObject@@6BIAnimBindOwner@@@",
+          "ordinal": 11467,
+          "rva": "0x1B1E0C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7CModelObject@@6BIGameObject@Repl@Net@@@",
+          "ordinal": 11468,
+          "rva": "0x1B1DF00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7CModelSlot@MED@@6BIDataHashable@1@@",
+          "ordinal": 11477,
+          "rva": "0x1BA8268",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7CModelSlot@MED@@6BIMemory@1@@",
+          "ordinal": 11478,
+          "rva": "0x1BA8280",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7CModelSlot@MED@@6BIModelSerialization@1@@",
+          "ordinal": 11479,
+          "rva": "0x1BA8238",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7CoSkinnedMesh@@6BCComponent@cbs@@@",
+          "ordinal": 11814,
+          "rva": "0x1AD05A8",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7CoSkinnedMesh@@6BCEntity@@@",
+          "ordinal": 11815,
+          "rva": "0x1AD0C38",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7CoSkinnedMesh@@6BIExtents@@@",
+          "ordinal": 11816,
+          "rva": "0x1AD0A98",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7CoSkinnedMesh@@6BIModelAPI@MED@@@",
+          "ordinal": 11817,
+          "rva": "0x1AD0AF8",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??_7CoSkinnedMeshSystem@@6B@",
+          "ordinal": 11818,
+          "rva": "0x1AD3DB8",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "??A?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@QEAA?AVCWorldProxy@01@UWorldIndex@1@@Z",
+          "ordinal": 10362,
+          "rva": "0x3D7200",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?__INTERNAL_crtti_factory@CModelObject@@CAPEAVCRTTI@@XZ",
+          "ordinal": 34388,
+          "rva": "0x6CFE30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?__INTERNAL_crtti_factory@CoSkinnedMesh@@CAPEAVCRTTI@@XZ",
+          "ordinal": 34486,
+          "rva": "0x51B120",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?__INTERNAL_crtti_fields_initialized_field@CModelObject@@2_NA",
+          "ordinal": 34762,
+          "rva": "0x298E535",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?__INTERNAL_crtti_fields_initialized_field@CoSkinnedMesh@@2_NA",
+          "ordinal": 34860,
+          "rva": "0x297D5AE",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?__INTERNAL_crtti_fields_initialized_function@CModelObject@@CA_NXZ",
+          "ordinal": 35136,
+          "rva": "0x6D04C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?__INTERNAL_crtti_fields_initialized_function@CoSkinnedMesh@@CA_NXZ",
+          "ordinal": 35234,
+          "rva": "0x51C180",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?__INTERNAL_type_factory@CModelObject@@CAAEAVType@rtti@@XZ",
+          "ordinal": 35510,
+          "rva": "0x6D07D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?__INTERNAL_type_factory@CoSkinnedMesh@@CAAEAVType@rtti@@XZ",
+          "ordinal": 35608,
+          "rva": "0x51CDD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AbortAsyncLoadingTask@CoSkinnedMesh@@AEAAIAEAUSAsyncMeshLoadingTask@@@Z",
+          "ordinal": 12475,
+          "rva": "0x4D1980",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AbortModelLoading@CoSkinnedMesh@@QEAAXXZ",
+          "ordinal": 12476,
+          "rva": "0x4D19D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AddMesh@CMemStatsGroup@@UEAAXPEAVCModelObject@@_N@Z",
+          "ordinal": 12687,
+          "rva": "0xB22850",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AddMeshFrameRenderData@CoSkinnedMesh@@QEAA_NI@Z",
+          "ordinal": 12690,
+          "rva": "0x4D1EA0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AddSlotMaterialReplacement@CoSkinnedMesh@@QEAAXPEAVCModelSlot@MED@@V?$string_const@D@ttl@@1@Z",
+          "ordinal": 12764,
+          "rva": "0x4D21F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AdjustExtentsToAllElements@CModelObject@@UEAAX_N0@Z",
+          "ordinal": 12808,
+          "rva": "0x6801E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AdjustVBlendElementsToExtents@CModelObject@@QEAAXXZ",
+          "ordinal": 12811,
+          "rva": "0x680440",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimAddMorphsToPose@CoSkinnedMesh@@QEAAXAEAVIPose@Anim@@@Z",
+          "ordinal": 12853,
+          "rva": "0x4D29D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimCalculateLod@CModelObject@@QEAAEPEAVCBaseCamera@@@Z",
+          "ordinal": 12854,
+          "rva": "0x680850",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimCalculateLod@CModelObject@@QEAAXXZ",
+          "ordinal": 12855,
+          "rva": "0x680B00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimEnableDirectMatrixDump@CoSkinnedMesh@@QEAAXXZ",
+          "ordinal": 12858,
+          "rva": "0x4D2CD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimGetAnimNames@CModelObject@@UEBAXAEAV?$map@V?$string_base@D@ttl@@UTAnimId@@U?$less@V?$string_base@D@ttl@@@2@Vallocator@2@@ttl@@@Z",
+          "ordinal": 12861,
+          "rva": "0x680B90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimGetAnimNames@CModelObject@@UEBAXAEAV?$vector@V?$string_base@D@ttl@@V?$heap_allocator@V?$string_base@D@ttl@@@vector_allocators@2@$00@ttl@@@Z",
+          "ordinal": 12862,
+          "rva": "0x680BD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimGetFileName@CModelObject@@QEAA?AV?$string_base@D@ttl@@AEBV23@@Z",
+          "ordinal": 12869,
+          "rva": "0x680CF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimGetLod@CModelObject@@QEBAEXZ",
+          "ordinal": 12878,
+          "rva": "0x130620",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimGetModelObjectMorphPoseElement@CModelObject@@QEAAPEAVIPoseElement@Anim@@XZ",
+          "ordinal": 12882,
+          "rva": "0x130630",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimGetModelObjectMorphPoseElement@CModelObject@@QEBAPEBVIPoseElement@Anim@@XZ",
+          "ordinal": 12883,
+          "rva": "0x130630",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimGetModelObjectPoseElement@CModelObject@@QEAAPEAVIPoseElement@Anim@@XZ",
+          "ordinal": 12886,
+          "rva": "0x130640",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimGetModelObjectPoseElement@CModelObject@@QEBAPEBVIPoseElement@Anim@@XZ",
+          "ordinal": 12887,
+          "rva": "0x130640",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimGetTimeDelta@CModelObject@@QEBAMXZ",
+          "ordinal": 12901,
+          "rva": "0x130780",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimInit@CModelObject@@UEAA_NPEBD0@Z",
+          "ordinal": 12902,
+          "rva": "0x681250",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimLoadState@CModelObject@@QEAA_NPEAVCSGChunk@@@Z",
+          "ordinal": 12903,
+          "rva": "0x6813B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimRegisterUpdate@CModelObject@@QEAAXXZ",
+          "ordinal": 12915,
+          "rva": "0x6816C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimReInit@CModelObject@@UEAA_NAEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 12910,
+          "rva": "0x681570",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimRemoveMorphsFromPose@CoSkinnedMesh@@QEAAXAEAVIPose@Anim@@@Z",
+          "ordinal": 12916,
+          "rva": "0x4D30E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimSaveState@CModelObject@@QEAA_NPEAVCSGChunk@@@Z",
+          "ordinal": 12920,
+          "rva": "0x681740",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimSeqData@CModelObject@@UEAAPEBVAnimSeq@@PEBD@Z",
+          "ordinal": 12921,
+          "rva": "0x681790",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimSeqData@CModelObject@@UEAAPEBVAnimSeq@@UTAnimId@@@Z",
+          "ordinal": 12922,
+          "rva": "0x6817D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimSeqDataWrite@CModelObject@@UEAAPEAVAnimSeq@@PEBD@Z",
+          "ordinal": 12923,
+          "rva": "0x681790",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimSeqDataWrite@CModelObject@@UEAAPEAVAnimSeq@@UTAnimId@@@Z",
+          "ordinal": 12924,
+          "rva": "0x6817D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimSetLod@CModelObject@@QEAAXE@Z",
+          "ordinal": 12929,
+          "rva": "0x130840",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimSetTimeDelta@CModelObject@@QEAAXM@Z",
+          "ordinal": 12932,
+          "rva": "0x130850",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimShutdown@CModelObject@@UEAAXXZ",
+          "ordinal": 12933,
+          "rva": "0x681800",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimUnregisterUpdate@CModelObject@@UEAAXXZ",
+          "ordinal": 12934,
+          "rva": "0x6818C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimUpdate@CModelObject@@UEAAXI@Z",
+          "ordinal": 12935,
+          "rva": "0x6819B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimUpdate@CModelObject@@UEAAXPEAVCMeshElement@@@Z",
+          "ordinal": 12936,
+          "rva": "0x681A20",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimUpdate_PostUpdateAnimPhase1_msafe@CModelObject@@UEAAXXZ",
+          "ordinal": 12938,
+          "rva": "0x107030",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimUpdate_PostUpdateAnimPhase2_msync@CModelObject@@UEAAXXZ",
+          "ordinal": 12941,
+          "rva": "0x681E90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimUpdate_PreUpdateAnim@CModelObject@@UEAAXXZ",
+          "ordinal": 12944,
+          "rva": "0x681EA0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AnimUpdate_UpdateHierarchyLegacy@CModelObject@@UEAAXXZ",
+          "ordinal": 12947,
+          "rva": "0x681EB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ApplyLoadedMesh@CoSkinnedMesh@@AEAA_NPEAVIMeshFile@@I@Z",
+          "ordinal": 12991,
+          "rva": "0x4D3430",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ApplyModel@CoSkinnedMesh@@AEAA?AW4MeshLoadStatus@MED@@_N@Z",
+          "ordinal": 12992,
+          "rva": "0x4D3870",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ApplyModelSkeleton@CoSkinnedMesh@@AEAA_NXZ",
+          "ordinal": 12993,
+          "rva": "0x4D3F20",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ApplyModelSlotMesh@CoSkinnedMesh@@AEAA?AW4MeshLoadStatus@MED@@PEAVCModelSlot@3@_N@Z",
+          "ordinal": 12994,
+          "rva": "0x4D4010",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ApplyModelSlotMeshMaterials@CoSkinnedMesh@@UEAAXPEAVCModelSlot@MED@@@Z",
+          "ordinal": 12995,
+          "rva": "0x4D41D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ApplyModelSlotShadowMapFlags@CoSkinnedMesh@@UEAAXPEAVCModelSlot@MED@@PEBI@Z",
+          "ordinal": 12996,
+          "rva": "0x4D4600",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ApplyModelSlotUserData@CoSkinnedMesh@@UEAAXPEAVCModelSlot@MED@@PEBUuint4@@@Z",
+          "ordinal": 12997,
+          "rva": "0x4D46D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ApplyStoredPose@CoSkinnedMesh@@QEAAXPEAVCModel@MED@@@Z",
+          "ordinal": 13011,
+          "rva": "0x4D4880",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AreMeshResourceMaterialsInitialized@CModelSlot@MED@@QEBA_NXZ",
+          "ordinal": 13021,
+          "rva": "0xBFA790",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AreSomeElemsVisible@IMpcScriptManager@@SA_NPEBVCoSkinnedMesh@@AEBV?$vector@V?$string_base@D@ttl@@V?$heap_allocator@V?$string_base@D@ttl@@@vector_allocators@2@$00@ttl@@AEAV?$map@V?$frame_string_base@D@ttl@@_NU?$less@V?$frame_string_base@D@ttl@@@2@Vframe_allocator@2@@4@@Z",
+          "ordinal": 13030,
+          "rva": "0xD48510",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AttachAudioEvent@CModelObject@@QEAAIHAEBV?$string_base@D@ttl@@PEBUSAudioEventExtraData@Audio@@AEBVvec3@@@Z",
+          "ordinal": 13058,
+          "rva": "0x682210",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?AttachChildToMeshElement@CModelObject@@UEAAXPEAVCControlObject@@PEAVCHierarchyElement@@_N@Z",
+          "ordinal": 13064,
+          "rva": "0x6825A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?BlockAnimLoad@CModelObject@@SAX_N@Z",
+          "ordinal": 13410,
+          "rva": "0x132E10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CalcBoneRemap@CoSkinnedMeshSystem@@CA_NAEBVIMeshFile@@0V?$span@G$0PPPPPPPP@@ttl@@@Z",
+          "ordinal": 13516,
+          "rva": "0x4D50D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CalcMemoryUsage@CModelObject@@UEBAXAEAUSObjectMemoryUsage@@@Z",
+          "ordinal": 13533,
+          "rva": "0x6837C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CalculateSkinningMatrices@CoSkinnedMesh@@AEAAXPEIAVm34@simd@@PEIBV23@1I@Z",
+          "ordinal": 13598,
+          "rva": "0x4D5850",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CallSystemMethods@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@MEAAXUWorldIndex@2@W4TYPE@Call@2@@Z",
+          "ordinal": 13649,
+          "rva": "0x4D6340",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CallUpdateSkinningXformPreviousFrame@CoSkinnedMesh@@CAXAEAV1@@Z",
+          "ordinal": 13652,
+          "rva": "0x4D6760",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ChangeModel@CoSkinnedMesh@@UEAAXAEBV?$string_base@D@ttl@@_N@Z",
+          "ordinal": 13803,
+          "rva": "0x4D6A70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CharacterPresetExists@CModelObject@@QEBA_NAEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 13809,
+          "rva": "0x686F30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CheckIfMeshSlotExists@CoSkinnedMesh@@QEBA_NI@Z",
+          "ordinal": 13823,
+          "rva": "0x4D6AE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CheckModelStatus@CoSkinnedMesh@@AEBAXW4ModelStatus@MED@@PEBD1@Z",
+          "ordinal": 13824,
+          "rva": "0x107030",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CheckSurfaceFlagsEditor@CModelObject@@QEBA_NI@Z",
+          "ordinal": 13832,
+          "rva": "0x686FE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CleanMessageBufferContent@CModelObject@@SAXXZ",
+          "ordinal": 13971,
+          "rva": "0x13A2D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Cleanup@CoSkinnedMeshSystem@@QEAAXXZ",
+          "ordinal": 13973,
+          "rva": "0x4D6CB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ClearMaterialReplacements@CoSkinnedMesh@@QEAAXXZ",
+          "ordinal": 14107,
+          "rva": "0x4D6F60",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ClearMeshFlags@CModelObject@@QEAAXI@Z",
+          "ordinal": 14109,
+          "rva": "0x696170",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ClearMeshFlagsEditor@CModelObject@@QEAAXI@Z",
+          "ordinal": 14110,
+          "rva": "0x696170",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ClearSlotMaterialReplacements@CoSkinnedMesh@@QEAAXPEAVCModelSlot@MED@@@Z",
+          "ordinal": 14124,
+          "rva": "0x4D6FB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?cloneModelSlots@CModel@MED@@AEBA?AV?$map@USCode@SlotName@MED@@PEAVCModelSlot@3@U?$less@USCode@SlotName@MED@@@ttl@@Vallocator@6@@ttl@@AEBUSCodeList@SlotName@2@@Z",
+          "ordinal": 35962,
+          "rva": "0xBA1D30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?cloneModelSlots@CModel@MED@@AEBA?AV?$map@USCode@SlotName@MED@@PEAVCModelSlot@3@U?$less@USCode@SlotName@MED@@@ttl@@Vallocator@6@@ttl@@XZ",
+          "ordinal": 35963,
+          "rva": "0xBA1F10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?componentWithEntityGuid@ModelsCollection@DebugPanel@MED@@AEBA?AV?$CPointer@VCoSkinnedMesh@@@cbs@@AEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 35997,
+          "rva": "0xBA2820",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ConstructObject@CModelObject@@UEAAXPEAVCGSObject@@@Z",
+          "ordinal": 14381,
+          "rva": "0x699E10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CopyElementsPosition@CModelObject@@QEAAXPEAV1@@Z",
+          "ordinal": 14569,
+          "rva": "0x69A050",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Create@?$CSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAAPEAVCoSkinnedMesh@@UWorldIndex@2@@Z",
+          "ordinal": 14653,
+          "rva": "0x4D7E00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Create@CoSkinnedMesh@@SAPEAV1@UWorldIndex@cbs@@@Z",
+          "ordinal": 14743,
+          "rva": "0x4D8110",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CreateComponent@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAAPEAVCComponent@2@UWorldIndex@2@@Z",
+          "ordinal": 14802,
+          "rva": "0x12DCD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CreateComponent@?$CComponentSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAAPEAVCComponent@2@UWorldIndex@2@@Z",
+          "ordinal": 14813,
+          "rva": "0x4D7E00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CreateComponent@?$CSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAAPEAVCComponent@2@UWorldIndex@2@@Z",
+          "ordinal": 14823,
+          "rva": "0x12DCD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CreateComponentBase@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAAPEAVCComponentBase@2@UWorldIndex@2@@Z",
+          "ordinal": 14840,
+          "rva": "0x12DCD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CreateObject@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAAPEAVCBaseObject@2@UWorldIndex@2@@Z",
+          "ordinal": 14979,
+          "rva": "0x12DCD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?CreateObject@?$CSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAAPEAVCBaseObject@2@UWorldIndex@2@@Z",
+          "ordinal": 14990,
+          "rva": "0x4D7E00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?DATA_FILENAME@CModelOutfitManager@MED@@0PEBDEB",
+          "ordinal": 15162,
+          "rva": "0x23C9140",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?dataFileName@CModelOutfitManager@MED@@SA?AV?$string_base@D@ttl@@XZ",
+          "ordinal": 36035,
+          "rva": "0xBA52F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Debug_GetName@CModelObject@@UEBA?AV?$string_const@D@ttl@@XZ",
+          "ordinal": 15274,
+          "rva": "0x69AF40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?DebugRender@CoSkinnedMesh@@UEBAXI@Z",
+          "ordinal": 15241,
+          "rva": "0x4DE3F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?DebugRenderElementBoxes@CModelObject@@UEAAXXZ",
+          "ordinal": 15250,
+          "rva": "0x69AE70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?deselectMesh@CModelSlot@MED@@QEAAXXZ",
+          "ordinal": 36084,
+          "rva": "0xC09EE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Destroy@CoSkinnedMeshSystem@@QEAAXXZ",
+          "ordinal": 15411,
+          "rva": "0x4DF1F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?DestroyNewlyAddedRemaps@CoSkinnedMeshSystem@@AEAAXXZ",
+          "ordinal": 15444,
+          "rva": "0x4DF430",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?DestroyObject@CModelObject@@UEAAXXZ",
+          "ordinal": 15446,
+          "rva": "0x69B9B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?DisableAnimUpdate@CModelObject@@QEAAXI@Z",
+          "ordinal": 15492,
+          "rva": "0x69CDA0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?duplicateItem@CModelOutfitManager@MED@@QEAAPEAUSModelOutfitItem@2@PEBU32@AEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 36097,
+          "rva": "0xBA7090",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?DXRT_Activate@CoSkinnedMesh@@CAXPEAV1@@Z",
+          "ordinal": 15187,
+          "rva": "0x4DBF80",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?DXRT_CommitSkinnedMeshInstance@CoSkinnedMesh@@CAXPEAV1@@Z",
+          "ordinal": 15191,
+          "rva": "0x4DC130",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?DXRT_Deactivate@CoSkinnedMesh@@CAXPEAV1@@Z",
+          "ordinal": 15192,
+          "rva": "0x4DC5A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?DXRT_SetupSkinnedMeshEntity@CoSkinnedMesh@@CAXPEAV1@IIIIPEAUSBridgeBuffer@@I@Z",
+          "ordinal": 15196,
+          "rva": "0x4DC5C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?DXRT_SetupSubsets@CoSkinnedMesh@@CAXPEAV1@II@Z",
+          "ordinal": 15198,
+          "rva": "0x4DC680",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?DXRT_UpdateSkinnedMeshInstance@CoSkinnedMesh@@CAXPEAV1@@Z",
+          "ordinal": 15202,
+          "rva": "0x4DD220",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?EditorWorldCreated@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@QEAAXAEAVCWorldBase@2@@Z",
+          "ordinal": 15673,
+          "rva": "0x3DCD30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Element@CModelObject@@QEAAAEAVCMeshElement@@I@Z",
+          "ordinal": 15679,
+          "rva": "0x69CFE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?empty@?1??GetAllPlayerEntities@IGame@@UEBAAEBV?$vector@PEAVCEntity@cbs@@V?$heap_allocator@PEAVCEntity@cbs@@@vector_allocators@ttl@@$00@ttl@@XZ@4V34@A",
+          "ordinal": 36105,
+          "rva": "0x265D4D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?EnableAnimUpdate@CModelObject@@QEAAXI@Z",
+          "ordinal": 15698,
+          "rva": "0x69D170",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?EnableCollisionHullRendering@CModelObject@@UEAAX_N@Z",
+          "ordinal": 15705,
+          "rva": "0x69D1F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?EnableHierarchySerialization@CModelObject@@UEAAX_N@Z",
+          "ordinal": 15741,
+          "rva": "0x14F200",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ExecuteAnimActions@CModelObject@@QEAAXHHUTAnimId@@PEBXI@Z",
+          "ordinal": 15981,
+          "rva": "0x69DAC0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ExtractAllFaces@CModelObject@@QEBAXAEAV?$vectorm@$0GE@Vvec3@@V?$heap_allocator@Vvec3@@@vector_allocators@ttl@@$0A@@ttl@@AEAV?$vectorm@$0GE@HV?$heap_allocator@H@vector_allocators@ttl@@$01@3@11W4TYPE@ECollTree@@@Z",
+          "ordinal": 15994,
+          "rva": "0x69DC10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ExtractAllFacesEditor@CModelObject@@QEBAXAEAV?$vectorm@$0GE@Vvec3@@V?$heap_allocator@Vvec3@@@vector_allocators@ttl@@$0A@@ttl@@AEAV?$vectorm@$0GE@HV?$heap_allocator@H@vector_allocators@ttl@@$01@3@11W4TYPE@ECollTree@@@Z",
+          "ordinal": 15995,
+          "rva": "0x69DC10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ExtractAllPrimitives@CModelObject@@QEBAXAEAV?$vectorm@$0GE@PEBUICollTreePrimitiveGeom@@V?$heap_allocator@PEBUICollTreePrimitiveGeom@@@vector_allocators@ttl@@$00@ttl@@AEAV?$vectorm@$0GE@HV?$heap_allocator@H@vector_allocators@ttl@@$01@3@W4TYPE@ECollTree@@@Z",
+          "ordinal": 15997,
+          "rva": "0x69DC80",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ExtractAllPrimitivesEditor@CModelObject@@QEBAXAEAV?$vectorm@$0GE@PEBUICollTreePrimitiveGeom@@V?$heap_allocator@PEBUICollTreePrimitiveGeom@@@vector_allocators@ttl@@$00@ttl@@AEAV?$vectorm@$0GE@HV?$heap_allocator@H@vector_allocators@ttl@@$01@3@W4TYPE@ECollTree@@@Z",
+          "ordinal": 15998,
+          "rva": "0x69DC80",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ExtractFaces@CModelObject@@UEAAXAEBUextract_faces_params@@PEAV?$vector@Vcoll_tri@@V?$heap_allocator@Vcoll_tri@@@vector_allocators@ttl@@$0A@@ttl@@PEAV?$vector@Ucoll_primitive@@V?$heap_allocator@Ucoll_primitive@@@vector_allocators@ttl@@$0A@@4@PEAUextract_faces_info@@@Z",
+          "ordinal": 16003,
+          "rva": "0x69DCF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?FinalizeModelUpdate@CoSkinnedMesh@@AEAAX_N@Z",
+          "ordinal": 16126,
+          "rva": "0x4E13C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?FindBoneElement@CModelObject@@UEAAHPEBD@Z",
+          "ordinal": 16160,
+          "rva": "0x69EC40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?FindElement@CModelObject@@QEAAHI@Z",
+          "ordinal": 16205,
+          "rva": "0x69ED90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?FindElement@CModelObject@@QEAAHPEBD@Z",
+          "ordinal": 16206,
+          "rva": "0x69EE00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?FindElementAnim@CModelObject@@UEAAHPEBD@Z",
+          "ordinal": 16212,
+          "rva": "0x69EE70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?FindElementByLowercaseName@CModelObject@@QEAAHPEBD@Z",
+          "ordinal": 16215,
+          "rva": "0x69EE80",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?FindElementEditor@CModelObject@@QEAAHPEBD@Z",
+          "ordinal": 16219,
+          "rva": "0x69EEF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?FindElementOrBoneElement@CModelObject@@QEAAHPEBD@Z",
+          "ordinal": 16220,
+          "rva": "0x69EF40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?FindMaterial@CModelObject@@QEBAPEAVIMaterial@@AEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 16276,
+          "rva": "0x69F0A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?FindMeshElement@CModelObject@@QEAAPEAVCMeshElement@@PEBD@Z",
+          "ordinal": 16278,
+          "rva": "0x1537A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?FindMeshElementEditor@CModelObject@@QEAAPEAVCMeshElement@@PEBD@Z",
+          "ordinal": 16279,
+          "rva": "0x69F850",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?FindSkin@CoSkinnedMesh@@AEBAPEBUSSkin@Skins@@IPEBD@Z",
+          "ordinal": 16388,
+          "rva": "0x4E2110",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ForceAlwaysVisible@CoSkinnedMesh@@QEAAX_N@Z",
+          "ordinal": 16453,
+          "rva": "0x154B40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ForceUpdateAnimations@CModelObject@@QEAAXXZ",
+          "ordinal": 16483,
+          "rva": "0x6A0B10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetAABBExtents@CModelObject@@UEAAAEBVaabb@@XZ",
+          "ordinal": 17277,
+          "rva": "0x6A8780",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetAllPlayerEntities@IGame@@UEBAAEBV?$vector@PEAVCEntity@cbs@@V?$heap_allocator@PEAVCEntity@cbs@@@vector_allocators@ttl@@$00@ttl@@XZ",
+          "ordinal": 17389,
+          "rva": "0x156600",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetAnimBind@CModelObject@@UEAAPEAVIAnimBind@@XZ",
+          "ordinal": 17468,
+          "rva": "0x15DFB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetAnimBind@CModelObject@@UEBAPEBVIAnimBind@@XZ",
+          "ordinal": 17469,
+          "rva": "0x15DFB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetAnimBindInternal@CModelObject@@UEAAPEAVIAnimBindInternal@@XZ",
+          "ordinal": 17476,
+          "rva": "0x15DFB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetAnimBindInternal@CModelObject@@UEBAPEBVIAnimBindInternal@@XZ",
+          "ordinal": 17477,
+          "rva": "0x15DFB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetAnimLocalMatricesConteiner@CModelObject@@UEAAPEAVmtx34@@XZ",
+          "ordinal": 17496,
+          "rva": "0x6A88C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetAnimLod@CModelObject@@UEBAHI@Z",
+          "ordinal": 17500,
+          "rva": "0x6A8920",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetAnimLod@CModelObject@@UEBAHXZ",
+          "ordinal": 17501,
+          "rva": "0x6A8980",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetAsyncModelSlotLoadTaskMemoryPool@CoSkinnedMeshSystem@@QEBA?AV?$allocator_proxy@PEAUpool_descriptor@impl@kernel@@@ttl@@XZ",
+          "ordinal": 17559,
+          "rva": "0x4E37F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetBoneDirVector@CModelObject@@QEAA?AVvec3@@W4TYPE@EBones@@@Z",
+          "ordinal": 17640,
+          "rva": "0x6A8B50",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetBoneIDFromMeshElem@CModelObject@@QEAA?AW4TYPE@EBones@@H@Z",
+          "ordinal": 17643,
+          "rva": "0x6A8C30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetBoneJointPos@CModelObject@@QEAA?AVvec3@@W4TYPE@EBones@@@Z",
+          "ordinal": 17646,
+          "rva": "0x6A8D30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetBonePerpVector@CModelObject@@QEAA?AVvec3@@W4TYPE@EBones@@@Z",
+          "ordinal": 17648,
+          "rva": "0x6A8E10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetBonesNamesForMeshIndex@CoSkinnedMesh@@AEAAXIAEAV?$set@V?$string_base@D@ttl@@U?$less@V?$string_base@D@ttl@@@2@Vallocator@2@@ttl@@@Z",
+          "ordinal": 17650,
+          "rva": "0x4E3B50",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetBonesNamesForModelSlot@CoSkinnedMesh@@UEAAXPEAVCModelSlot@MED@@AEAV?$set@V?$string_base@D@ttl@@U?$less@V?$string_base@D@ttl@@@2@Vallocator@2@@ttl@@@Z",
+          "ordinal": 17651,
+          "rva": "0x4E3F20",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetCallableRTTI@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEBAPEBVCRTTI@@XZ",
+          "ordinal": 17852,
+          "rva": "0x4E41B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetCharacterPreset@CModelObject@@QEBAPEBDI@Z",
+          "ordinal": 17884,
+          "rva": "0x6A90C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetChildrenNumElements@CModelObject@@QEBAHI@Z",
+          "ordinal": 17908,
+          "rva": "0x6A95A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetChildrenNumElementsEditor@CModelObject@@QEBAHI@Z",
+          "ordinal": 17909,
+          "rva": "0x6A95A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetClassDefaultFlags@CModelObject@@UEBA?AW4TYPE@COFlags@@XZ",
+          "ordinal": 17916,
+          "rva": "0x6A9610",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetDebugDescription@CoSkinnedMesh@@UEBA?AV?$string_base@D@ttl@@XZ",
+          "ordinal": 18398,
+          "rva": "0x4E58F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetDebugModelMeshName@CoSkinnedMesh@@AEBAPEBDXZ",
+          "ordinal": 18417,
+          "rva": "0x4E5D20",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetDebugRenderGeometryHullType@CModelObject@@SA?AW4TYPE@ECollTree@@XZ",
+          "ordinal": 18425,
+          "rva": "0x6AA4B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetDefaultModelLodVisibilityArray@CoSkinnedMesh@@SAAEBV?$enum_indexed_array@W4LodVisibilityPreset@MED@@UScreenSize@2@@ttl@@XZ",
+          "ordinal": 18453,
+          "rva": "0x4E5E60",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetDissolveState@CModelObject@@QEBA?ATSState@LodDissolves@@XZ",
+          "ordinal": 18576,
+          "rva": "0x6AA880",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetDumpInfo@CoSkinnedMesh@@EEBAXPEADIPEBUSRenderItemSort@@@Z",
+          "ordinal": 18595,
+          "rva": "0x4E5F10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetElement@CModelObject@@QEBAPEAVCMeshElement@@I@Z",
+          "ordinal": 18674,
+          "rva": "0x69CFE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetElementEditor@CModelObject@@QEBAPEAVCMeshElement@@I@Z",
+          "ordinal": 18691,
+          "rva": "0x69CFE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetElementName@CModelObject@@QEBAPEBDI@Z",
+          "ordinal": 18707,
+          "rva": "0x6AB370",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetElementReferenceExtents@CModelObject@@QEAA?AVextents@@H@Z",
+          "ordinal": 18716,
+          "rva": "0x6AB850",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetElements@CModelObject@@QEAAPEAVCMeshElement@@XZ",
+          "ordinal": 18728,
+          "rva": "0x6ABD00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetElementsEditor@CModelObject@@QEAAPEAVCMeshElement@@XZ",
+          "ordinal": 18732,
+          "rva": "0x6ABD00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetElementTypeEditor@CModelObject@@QEBA?AW4EntityID@@I@Z",
+          "ordinal": 18724,
+          "rva": "0x6ABB30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetEmbeddedMesh@CModelObject@@QEAAPEAVCMesh@@XZ",
+          "ordinal": 18736,
+          "rva": "0x159230",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetEmbeddedMesh@CModelObject@@QEBAPEBVCMesh@@XZ",
+          "ordinal": 18737,
+          "rva": "0x159230",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetEngineRTTI@CModelObject@@UEBAPEBVCRTTI@@XZ",
+          "ordinal": 18796,
+          "rva": "0x6ABDC0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetEngineRTTI@CoSkinnedMesh@@UEBAPEBVCRTTI@@XZ",
+          "ordinal": 18893,
+          "rva": "0x4E6780",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetExtents@CModelObject@@UEAAAEBVextents@@XZ",
+          "ordinal": 19232,
+          "rva": "0x6ABFD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetExtentsIn@CoSkinnedMesh@@UEBA?AVaabb@@AEBVmtx34@@@Z",
+          "ordinal": 19247,
+          "rva": "0x4E7040",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetExtentsInWorld@CModelObject@@UEAAAEBVextents@@XZ",
+          "ordinal": 19254,
+          "rva": "0x6AC230",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?getFilterText@CModelSlot@MED@@QEAA?AV?$string_base@D@ttl@@XZ",
+          "ordinal": 36237,
+          "rva": "0x7576E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetForcedAnimLod@CModelObject@@QEBADXZ",
+          "ordinal": 19455,
+          "rva": "0x1599B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetHeadMeshFile@CoSkinnedMesh@@QEAAPEAVIMeshFile@@PEAVCModel@MED@@PEAI@Z",
+          "ordinal": 19613,
+          "rva": "0x4E7450",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetHElement@CModelObject@@QEBAPEAVCHierarchyElement@@I@Z",
+          "ordinal": 19599,
+          "rva": "0x6AC390",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetHElementEditor@CModelObject@@QEBAPEAVCHierarchyElement@@I@Z",
+          "ordinal": 19601,
+          "rva": "0x6AC390",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetHElements@CModelObject@@QEAAPEAVCHierarchyElement@@XZ",
+          "ordinal": 19602,
+          "rva": "0x6AC460",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetHElementsEditor@CModelObject@@QEAAPEAVCHierarchyElement@@XZ",
+          "ordinal": 19603,
+          "rva": "0x6AC460",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetImplementationId@CoSkinnedMesh@@EEBA?AW4TYPE@EEntityImplementationIDs@@XZ",
+          "ordinal": 19758,
+          "rva": "0x15A040",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetInvWorldMatrix@CModelObject@@QEAAXIAEAVmtx34@@@Z",
+          "ordinal": 20093,
+          "rva": "0x6AC600",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetInvWorldMatrixEditor@CModelObject@@QEAAXIAEAVmtx34@@@Z",
+          "ordinal": 20094,
+          "rva": "0x6AC600",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?getLoadFlags@CModelSlot@MED@@QEBAIXZ",
+          "ordinal": 36253,
+          "rva": "0x157B30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetLocalExtents@CoSkinnedMesh@@UEBA?AVaabb@@XZ",
+          "ordinal": 20299,
+          "rva": "0x4E7AF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetLocalMatrix@CModelObject@@QEAAAEBVmtx34@@I@Z",
+          "ordinal": 20331,
+          "rva": "0x6AC740",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetLocalMatrixEditor@CModelObject@@QEAAAEBVmtx34@@I@Z",
+          "ordinal": 20334,
+          "rva": "0x6AC740",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetLocalXform@CoSkinnedMesh@@UEBAAEBVmtx34@@XZ",
+          "ordinal": 20361,
+          "rva": "0x42C630",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetLodDissolveStep@CModelObject@@QEBAMXZ",
+          "ordinal": 20385,
+          "rva": "0x6ACA00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMaterial@CModelObject@@QEBAPEAVIMaterial@@I@Z",
+          "ordinal": 20449,
+          "rva": "0x6ACA90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMaterialEditor@CModelObject@@QEBAPEAVIMaterial@@I@Z",
+          "ordinal": 20455,
+          "rva": "0x6ACB00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMaterials@CoSkinnedMesh@@UEBAXPEAV?$vector@PEAVIMaterial@@V?$heap_allocator@PEAVIMaterial@@@vector_allocators@ttl@@$0BA@@ttl@@@Z",
+          "ordinal": 20462,
+          "rva": "0x4E8630",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMaterialsEditor@CModelObject@@QEBAXPEAV?$vector@PEAVIMaterial@@V?$heap_allocator@PEAVIMaterial@@@vector_allocators@ttl@@$0BA@@ttl@@W4EMaterialsList@1@@Z",
+          "ordinal": 20465,
+          "rva": "0x6ACBE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMaterialsEditor@CModelObject@@QEBAXPEBVCMeshElement@@AEAV?$set@PEAVIMaterial@@U?$less@PEAVIMaterial@@@ttl@@Vallocator@3@@ttl@@@Z",
+          "ordinal": 20466,
+          "rva": "0x6ACC40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMaterialSlotNamesEditor@CModelObject@@QEBAXIAEAPEBD0@Z",
+          "ordinal": 20457,
+          "rva": "0x6ACB10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshAttribute@CModelObject@@QEBAAEBVvec4@@I@Z",
+          "ordinal": 20513,
+          "rva": "0x6ACCA0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshAttribute@CoSkinnedMesh@@QEBAAEBVvec4@@I@Z",
+          "ordinal": 20514,
+          "rva": "0x4E88C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshAttributeMtx@CModelObject@@QEBAAEBVmtx34@@I@Z",
+          "ordinal": 20517,
+          "rva": "0x6ACD70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshAttributeMtx@CoSkinnedMesh@@QEBAAEBVmtx34@@I@Z",
+          "ordinal": 20518,
+          "rva": "0x4E8930",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshAttributes@CoSkinnedMesh@@QEBAPEBVvec4@@I@Z",
+          "ordinal": 20520,
+          "rva": "0x4E89A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshAttributesCount@CModelObject@@QEBAIXZ",
+          "ordinal": 20522,
+          "rva": "0x6ACE40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshAttributesCount@CoSkinnedMesh@@QEBAIXZ",
+          "ordinal": 20523,
+          "rva": "0x4E8A10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshColor@CModelObject@@QEBAAEBVvec4@@I@Z",
+          "ordinal": 20527,
+          "rva": "0x6ACEF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshCount@CoSkinnedMesh@@UEBAIXZ",
+          "ordinal": 20530,
+          "rva": "0x4E8A50",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshElementsMatrices@CModelObject@@QEBAXAEAV?$vector@Vmtx34@@V?$heap_allocator@Vmtx34@@@vector_allocators@ttl@@$0A@@ttl@@@Z",
+          "ordinal": 20539,
+          "rva": "0x6AD240",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshElementsMatricesCount@CModelObject@@QEBAIXZ",
+          "ordinal": 20541,
+          "rva": "0x6AD400",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshElementsState@CModelObject@@QEAAXPEAEPEBII@Z",
+          "ordinal": 20543,
+          "rva": "0x6AD490",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshElementsStateSize@CModelObject@@QEAAII@Z",
+          "ordinal": 20546,
+          "rva": "0x15AB30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshElemFromBoneID@CModelObject@@UEAAHW4TYPE@EBones@@@Z",
+          "ordinal": 20537,
+          "rva": "0x6AD140",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshFacesCount@CoSkinnedMesh@@QEAAII@Z",
+          "ordinal": 20549,
+          "rva": "0x4E8B10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshFile@CModelObject@@QEBAPEBVIMeshFile@@XZ",
+          "ordinal": 20551,
+          "rva": "0x6AD990",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshFile@CoSkinnedMesh@@UEBAPEAVIMeshFile@@I@Z",
+          "ordinal": 20555,
+          "rva": "0x4E8CC0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshFileEditor@CModelObject@@QEBAPEBVIMeshFile@@XZ",
+          "ordinal": 20557,
+          "rva": "0x6AD990",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshFlags@CModelObject@@QEBAII@Z",
+          "ordinal": 20560,
+          "rva": "0x6AD9E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshFlagsAll@CModelObject@@QEBAIXZ",
+          "ordinal": 20562,
+          "rva": "0x6ADA30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshFlagsEditor@CModelObject@@QEBAII@Z",
+          "ordinal": 20563,
+          "rva": "0x6AD9E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshFrameRenderData@CoSkinnedMesh@@AEBA?AV?$PtrView@$$CBUSMeshFrameRenderData@CoSkinnedMesh@@@1@I@Z",
+          "ordinal": 20564,
+          "rva": "0x4E8D50",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshFrameRenderDataHolder@CoSkinnedMesh@@AEBA?AV?$PtrView@$$CBUSMeshFrameRenderDataHolder@CoSkinnedMesh@@@1@XZ",
+          "ordinal": 20565,
+          "rva": "0x4E8DD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshFrameRenderDataHolderWrite@CoSkinnedMesh@@AEAA?AV?$PtrView@USMeshFrameRenderDataHolder@CoSkinnedMesh@@@1@XZ",
+          "ordinal": 20566,
+          "rva": "0x4E8E20",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshFrameRenderDataWrite@CoSkinnedMesh@@AEAA?AV?$PtrView@USMeshFrameRenderData@CoSkinnedMesh@@@1@I@Z",
+          "ordinal": 20567,
+          "rva": "0x4E8E60",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshName@CModelObject@@QEBAPEBDXZ",
+          "ordinal": 20569,
+          "rva": "0x15AB70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshNameConst@CModelObject@@QEBA?AV?$string_const@D@ttl@@XZ",
+          "ordinal": 20576,
+          "rva": "0x15ABA0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshNameOnModelSlot@CoSkinnedMesh@@UEAA?AV?$string_base@D@ttl@@PEAVCModelSlot@MED@@@Z",
+          "ordinal": 20577,
+          "rva": "0x4E8F00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshSkeletonRemap@CoSkinnedMeshSystem@@QEAA_NVMeshSkeletonRemapId@mesh@@W4GetMeshSkeletonRemapFallback@1@AEAV?$span@$$CBG$0PPPPPPPP@@ttl@@@Z",
+          "ordinal": 20587,
+          "rva": "0x4E90C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshTexture@CModelObject@@QEBAPEAVCTexture@@I@Z",
+          "ordinal": 20590,
+          "rva": "0x6ADB30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMeshTexture@CoSkinnedMesh@@QEBAPEBVCTexture@@I@Z",
+          "ordinal": 20591,
+          "rva": "0x4E9700",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMethodToCallImpl@CoSkinnedMesh@@SAAEAP6AXPEAVCComponentBase@cbs@@@ZW4TYPE@Call@3@@Z",
+          "ordinal": 20735,
+          "rva": "0x4EA0C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModel@CoSkinnedMesh@@UEBAPEAVCModel@MED@@XZ",
+          "ordinal": 20792,
+          "rva": "0x4EA150",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelLodVisibility@CoSkinnedMesh@@UEBAAEBVLodVisibility@MED@@XZ",
+          "ordinal": 20793,
+          "rva": "0x4EA160",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelLodVisibilityWrite@CoSkinnedMesh@@UEAAAEAVLodVisibility@MED@@XZ",
+          "ordinal": 20794,
+          "rva": "0x4EA1A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelName@CoSkinnedMesh@@UEBAAEBV?$string_base@D@ttl@@XZ",
+          "ordinal": 20795,
+          "rva": "0x159290",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelPropertyValue@CoSkinnedMesh@@QEBA?AV?$string_const@D@ttl@@V23@@Z",
+          "ordinal": 20802,
+          "rva": "0x4EA1C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?getModelSlot@CMeshResource@MED@@QEAAPEAVCModelSlot@2@XZ",
+          "ordinal": 36277,
+          "rva": "0x158980",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelSlotByCode@CoSkinnedMesh@@UEAAPEAVCModelSlot@MED@@USCode@SlotName@3@@Z",
+          "ordinal": 20803,
+          "rva": "0x4EA250",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelSlotBySkeletonBoneNameForArmorTesting@CoSkinnedMesh@@UEBAPEAVCModelSlot@MED@@V?$string_const@D@ttl@@@Z",
+          "ordinal": 20804,
+          "rva": "0x4EA2A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?getModelSlots@CModel@MED@@QEAAXAEAV?$vector@PEAVCModelSlot@MED@@V?$heap_allocator@PEAVCModelSlot@MED@@@vector_allocators@ttl@@$0CA@@ttl@@_N@Z",
+          "ordinal": 36278,
+          "rva": "0xBB4570",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?getModelSlots@CSystemSlots@MED@@QEAAXAEAV?$vector@PEAVCModelSlot@MED@@V?$heap_allocator@PEAVCModelSlot@MED@@@vector_allocators@ttl@@$0CA@@ttl@@@Z",
+          "ordinal": 36279,
+          "rva": "0xC0BCA0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelSlotsBySkeletonBonesNames@CoSkinnedMesh@@UEBA?AUSCodeList@SlotName@MED@@AEBV?$vector@Vpstring@ttl@@V?$heap_allocator@Vpstring@ttl@@@vector_allocators@2@$0A@@ttl@@@Z",
+          "ordinal": 20805,
+          "rva": "0x4EA5A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelSlotsTags@CoSkinnedMesh@@UEAA?AVCModelTags@MED@@XZ",
+          "ordinal": 20806,
+          "rva": "0x4EA740",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?getModelSlotsWithMaterialName@CModel@MED@@QEAAIAEBV?$string_base@D@ttl@@AEAV?$vector@PEAVCModelSlot@MED@@V?$heap_allocator@PEAVCModelSlot@MED@@@vector_allocators@ttl@@$0CA@@4@@Z",
+          "ordinal": 36280,
+          "rva": "0xBB4700",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelSlotsWithMaterialName@CoSkinnedMesh@@UEAA?AV?$vector@PEAVCModelSlot@MED@@V?$heap_allocator@PEAVCModelSlot@MED@@@vector_allocators@ttl@@$0CA@@ttl@@AEBV?$string_base@D@3@@Z",
+          "ordinal": 20807,
+          "rva": "0x4EA790",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?getModelSlotsWithMeshName@CModel@MED@@QEAAIAEBV?$string_base@D@ttl@@AEAV?$vector@PEAVCModelSlot@MED@@V?$heap_allocator@PEAVCModelSlot@MED@@@vector_allocators@ttl@@$0CA@@4@@Z",
+          "ordinal": 36281,
+          "rva": "0xBB49E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelSlotsWithMeshName@CoSkinnedMesh@@UEAA?AV?$vector@PEAVCModelSlot@MED@@V?$heap_allocator@PEAVCModelSlot@MED@@@vector_allocators@ttl@@$0CA@@ttl@@AEBV?$string_base@D@3@@Z",
+          "ordinal": 20808,
+          "rva": "0x4EA7F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?getModelSlotsWithTags@CModel@MED@@QEAAI_KAEAV?$vector@PEAVCModelSlot@MED@@V?$heap_allocator@PEAVCModelSlot@MED@@@vector_allocators@ttl@@$0CA@@ttl@@@Z",
+          "ordinal": 36282,
+          "rva": "0xBB4C70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelSlotsWithTags@CoSkinnedMesh@@UEAA?AV?$vector@PEAVCModelSlot@MED@@V?$heap_allocator@PEAVCModelSlot@MED@@@vector_allocators@ttl@@$0CA@@ttl@@_K@Z",
+          "ordinal": 20809,
+          "rva": "0x4EA850",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelStatus@CoSkinnedMesh@@UEAA?AW4ModelStatus@MED@@XZ",
+          "ordinal": 20810,
+          "rva": "0x4EA8B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetModelStatusText@CoSkinnedMesh@@QEBA?AV?$string_const@D@ttl@@XZ",
+          "ordinal": 20811,
+          "rva": "0x4EA8C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMOFlag@CModelObject@@QEBA_NE@Z",
+          "ordinal": 20413,
+          "rva": "0x15AA20",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMustHaveTags@CModelObject@@QEBA_JXZ",
+          "ordinal": 20850,
+          "rva": "0x15D260",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetMustNotHaveTags@CModelObject@@QEBA_JXZ",
+          "ordinal": 20854,
+          "rva": "0x15D290",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetNumElements@CModelObject@@QEBAHXZ",
+          "ordinal": 21264,
+          "rva": "0x6ADE90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetNumElementsEditor@CModelObject@@QEBAHXZ",
+          "ordinal": 21271,
+          "rva": "0x6ADE90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetNumFaces@CModelObject@@QEBAIW4TYPE@ECollTree@@@Z",
+          "ordinal": 21273,
+          "rva": "0x6ADED0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetNumFacesEditor@CModelObject@@QEBAIW4TYPE@ECollTree@@@Z",
+          "ordinal": 21288,
+          "rva": "0x15D780",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetNumMaterialSlotsEditor@CModelObject@@QEBAIXZ",
+          "ordinal": 21298,
+          "rva": "0x6ADF20",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetNumPrimitives@CModelObject@@QEBAIW4TYPE@ECollTree@@@Z",
+          "ordinal": 21308,
+          "rva": "0x6ADF80",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetNumPrimitivesEditor@CModelObject@@QEBAIW4TYPE@ECollTree@@@Z",
+          "ordinal": 21323,
+          "rva": "0x15D7B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetNumSurfaceParams@CModelObject@@QEBAIXZ",
+          "ordinal": 21331,
+          "rva": "0x6ADFD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetNumSurfaceParamsEditor@CModelObject@@QEBAIXZ",
+          "ordinal": 21346,
+          "rva": "0x15D800",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetNumVertices@CModelObject@@QEBAIW4TYPE@ECollTree@@@Z",
+          "ordinal": 21357,
+          "rva": "0x6AE150",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetNumVerticesEditor@CModelObject@@QEBAIW4TYPE@ECollTree@@@Z",
+          "ordinal": 21360,
+          "rva": "0x15D840",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetObservedData@CModelObject@@QEAA?AUObservedData@1@XZ",
+          "ordinal": 21391,
+          "rva": "0x6AE5B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetObservedData@CoSkinnedMesh@@QEAA?AUObservedData@1@XZ",
+          "ordinal": 21393,
+          "rva": "0x4EC160",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetPathName@CModelObject@@QEBAPEBDXZ",
+          "ordinal": 21553,
+          "rva": "0x6AE980",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetPathNameEditor@CModelObject@@QEBAPEBDXZ",
+          "ordinal": 21554,
+          "rva": "0x6AE980",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?getPresetType@CModelSlot@MED@@QEBA?AW4ModelSlotPresetType@2@XZ",
+          "ordinal": 36298,
+          "rva": "0x15A020",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetPrevSkinningXformMemoryPool@CoSkinnedMeshSystem@@QEBA?AV?$allocator_proxy@PEAUpool_descriptor@impl@kernel@@@ttl@@XZ",
+          "ordinal": 21821,
+          "rva": "0x4ECCF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetRTTI@CModelObject@@UEBAPEBVCRTTI@@XZ",
+          "ordinal": 22062,
+          "rva": "0x42D600",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetRTTI@CoSkinnedMesh@@UEBAPEBVCRTTI@@XZ",
+          "ordinal": 22160,
+          "rva": "0x4E6780",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSeed@CModelObject@@QEBAHXZ",
+          "ordinal": 23200,
+          "rva": "0x15E580",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetShadowMapFlags@CoSkinnedMesh@@QEBAII@Z",
+          "ordinal": 23267,
+          "rva": "0x4ED110",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSkeleton@CoSkinnedMesh@@QEBA?AV?$CPointer@VCoSkeleton@@@cbs@@XZ",
+          "ordinal": 23338,
+          "rva": "0x4ED180",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSkeletonBonesCount@CoSkinnedMesh@@QEAAIXZ",
+          "ordinal": 23341,
+          "rva": "0x4ED1F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSkin@CModelObject@@QEBAPEBDXZ",
+          "ordinal": 23347,
+          "rva": "0x6AEC40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSkinModificationType@CoSkinnedMesh@@UEBA?AW4FUserDataFlags@mesh@@XZ",
+          "ordinal": 23352,
+          "rva": "0x4ED800",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSkinName@CModelObject@@QEBAPEBDXZ",
+          "ordinal": 23357,
+          "rva": "0x15F5E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSkinNameConst@CModelObject@@QEBA?AV?$string_const@D@ttl@@XZ",
+          "ordinal": 23364,
+          "rva": "0x15F600",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSkinningXformsCurrentFrame@CoSkinnedMesh@@AEBA?BV?$span@$$CBVm34@simd@@$0PPPPPPPP@@ttl@@XZ",
+          "ordinal": 23372,
+          "rva": "0x4ED930",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSTTI@CModelObject@@SAPEAVCRTTI@@XZ",
+          "ordinal": 22838,
+          "rva": "0x6ADD60",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSTTI@CoSkinnedMesh@@SAPEAVCRTTI@@XZ",
+          "ordinal": 22936,
+          "rva": "0x4E41B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSurfaceParams@CModelObject@@QEBAPEAUSSurfParams@@XZ",
+          "ordinal": 23612,
+          "rva": "0x6AF380",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSurfaceParamsEditor@CModelObject@@QEBAPEAUSSurfParams@@XZ",
+          "ordinal": 23627,
+          "rva": "0x160090",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSystem@CoSkinnedMesh@@UEBAAEAVCSystemBase@cbs@@XZ",
+          "ordinal": 23755,
+          "rva": "0x4EE2F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetSystemInstance@CoSkinnedMesh@@SAAEAVCoSkinnedMeshSystem@@XZ",
+          "ordinal": 23880,
+          "rva": "0x4EEBF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetTexturesCount@CoSkinnedMesh@@QEBAIXZ",
+          "ordinal": 23978,
+          "rva": "0x4EF220",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetTotalFacesCount@CoSkinnedMesh@@QEAAIXZ",
+          "ordinal": 24027,
+          "rva": "0x4EF310",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetTraceCollisionType@CModelObject@@QEBAEXZ",
+          "ordinal": 24030,
+          "rva": "0x1606A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetUpdateRevision@CoSkinnedMesh@@UEBAIXZ",
+          "ordinal": 24126,
+          "rva": "0x4EF480",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetUpdateSkinningXformPrefetchOffset@CoSkinnedMesh@@CAIXZ",
+          "ordinal": 24130,
+          "rva": "0x1607D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetUsedBones@CoSkinnedMesh@@QEAA_NAEAV?$vector@_NV?$heap_allocator@_N@vector_allocators@ttl@@$07@ttl@@@Z",
+          "ordinal": 24143,
+          "rva": "0x4EF5B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetUserData@CoSkinnedMesh@@UEBAAEBUuint4@@I@Z",
+          "ordinal": 24149,
+          "rva": "0x4EFA90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetUserDataFlags@CoSkinnedMesh@@MEBA?AV?$UserDataFlagsView@$$CBW4FUserDataFlags@mesh@@@mesh@@XZ",
+          "ordinal": 24153,
+          "rva": "0x1607E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetUserDataFlagsWrite@CoSkinnedMesh@@MEAA?AV?$UserDataFlagsView@W4FUserDataFlags@mesh@@@mesh@@XZ",
+          "ordinal": 24157,
+          "rva": "0x1607E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetUserDataIfLoaded@CoSkinnedMesh@@QEBA?AV?$optional@Uuint4@@@std@@I@Z",
+          "ordinal": 24159,
+          "rva": "0x4EFB10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetUserDataLayouts@CoSkinnedMesh@@UEBAXAEAV?$vector@EV?$heap_allocator@E@vector_allocators@ttl@@$07@ttl@@@Z",
+          "ordinal": 24165,
+          "rva": "0x4EFD70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetValidSkinsEditor@CModelObject@@QEBA_NAEAV?$vector@V?$string_base@D@ttl@@V?$heap_allocator@V?$string_base@D@ttl@@@vector_allocators@2@$00@ttl@@0@Z",
+          "ordinal": 24198,
+          "rva": "0x6AFAF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetWorldData@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@QEBAPEAV?$CSystemWorldData@VCoSkinnedMesh@@@2@UWorldIndex@2@@Z",
+          "ordinal": 24592,
+          "rva": "0x3E1080",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetWorldDataInstance@CoSkinnedMesh@@QEAAAEAV?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@XZ",
+          "ordinal": 24755,
+          "rva": "0x4F05A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetWorldDataInstance@CoSkinnedMesh@@SAAEAV?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@UWorldIndex@3@@Z",
+          "ordinal": 24756,
+          "rva": "0x4F05D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetWorldExtents@CoSkinnedMesh@@UEBA?AVaabb@@XZ",
+          "ordinal": 24859,
+          "rva": "0x4F0A10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetWorldMatrix@CModelObject@@QEAAAEBVmtx34@@I@Z",
+          "ordinal": 24876,
+          "rva": "0x6B0160",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetWorldMatrixEditor@CModelObject@@QEAAAEBVmtx34@@I@Z",
+          "ordinal": 24880,
+          "rva": "0x6B0160",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetWorldXform@CoSkinnedMesh@@UEBAAEBVmtx34@@XZ",
+          "ordinal": 24895,
+          "rva": "0x430BE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetXformComponent@CoSkinnedMesh@@UEAAPEAVICoWorldXform@@XZ",
+          "ordinal": 24955,
+          "rva": "0x4F1080",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?GetXformComponent@CoSkinnedMesh@@UEBAPEBVICoWorldXform@@XZ",
+          "ordinal": 24956,
+          "rva": "0x4F1080",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?groupByName@CModelOutfitManager@MED@@QEBAPEBUSModelOutfitGroup@2@AEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 36353,
+          "rva": "0xBB5FD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?groupExists@CModelOutfitManager@MED@@QEBA_NAEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 36354,
+          "rva": "0xBB6010",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?groupsCount@CModelOutfitManager@MED@@QEBAIXZ",
+          "ordinal": 36361,
+          "rva": "0x3143D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?groupsRefs@CModelOutfitManager@MED@@QEBA?BV?$vector@PEBUSModelOutfitGroup@MED@@V?$heap_allocator@PEBUSModelOutfitGroup@MED@@@vector_allocators@ttl@@$00@ttl@@XZ",
+          "ordinal": 36362,
+          "rva": "0xBB6570",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?groupUnassigned@CModelOutfitManager@MED@@QEBAPEBUSModelOutfitGroup@2@XZ",
+          "ordinal": 36358,
+          "rva": "0x1564E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?hashCode@CModelSlot@MED@@UEAA?AV?$string_base@D@ttl@@XZ",
+          "ordinal": 36392,
+          "rva": "0xC0C0C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?HasMeshElement@CModelObject@@QEBA_NPEBVCMeshElement@@@Z",
+          "ordinal": 25053,
+          "rva": "0x6B0700",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?HElement@CModelObject@@QEAAAEAVCHierarchyElement@@I@Z",
+          "ordinal": 25008,
+          "rva": "0x6AC390",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?HideElement@CModelObject@@QEAA_NI@Z",
+          "ordinal": 25091,
+          "rva": "0x6B0890",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?HideInHierarchy@CModelObject@@QEAAXPEAVCHierarchyElement@@_N1@Z",
+          "ordinal": 25095,
+          "rva": "0x6B0AC0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Initialize@CoSkinnedMesh@@UEAA_NXZ",
+          "ordinal": 25289,
+          "rva": "0x4F22A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Initialize@CoSkinnedMeshSystem@@QEAAXXZ",
+          "ordinal": 25290,
+          "rva": "0x4F2390",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Initialize@CSolidHeadController@@QEAA_NV?$CPointer@VCoSkinnedMesh@@@cbs@@V?$CPointer@VICoSkeleton@@@3@V?$CPointer@VCEntity@cbs@@@3@@Z",
+          "ordinal": 25279,
+          "rva": "0x4F14A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?InitializeInternal@CoSkinnedMesh@@AEAA?AW4MeshLoadStatus@MED@@XZ",
+          "ordinal": 25313,
+          "rva": "0x4F2690",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?InitializeMesh@CModelObject@@QEAAXXZ",
+          "ordinal": 25314,
+          "rva": "0x6B1920",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?InitializeModel@CoSkinnedMesh@@AEAAX_N@Z",
+          "ordinal": 25315,
+          "rva": "0x4F2B10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?InitializeObject@CModelObject@@UEAAXPEAVCGSObject@@@Z",
+          "ordinal": 25318,
+          "rva": "0x6B1AC0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?initializePreset@CModelSlot@MED@@QEAAXXZ",
+          "ordinal": 36434,
+          "rva": "0xC0CC90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?InitMesh@CModelObject@@QEAA_NPEBDH@Z",
+          "ordinal": 25243,
+          "rva": "0x6B0CF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?INVALID_MESH_DATA_IDX@CoSkinnedMesh@@2EB",
+          "ordinal": 25175,
+          "rva": "0x1A1E685",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsAnimatorValid@CModelObject@@UEBA_NPEBVIPoseAnimator@Anim@@@Z",
+          "ordinal": 25448,
+          "rva": "0x6B1DD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsAnimUpdateEnabled@CModelObject@@UEBA_NI@Z",
+          "ordinal": 25445,
+          "rva": "0x6B1D50",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsBiped@CModelObject@@QEBA_NXZ",
+          "ordinal": 25484,
+          "rva": "0x6B1E00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsBipedEditor@CModelObject@@UEBA_NXZ",
+          "ordinal": 25486,
+          "rva": "0x165F80",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsCollisionHullRenderingEnabled@CModelObject@@UEAA_NXZ",
+          "ordinal": 25517,
+          "rva": "0x182150",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsElementVisible@CoSkinnedMesh@@QEBA_NAEBV?$string_base@D@ttl@@I@Z",
+          "ordinal": 25615,
+          "rva": "0x4F3030",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsHierarchySerializationEnabled@CModelObject@@UEAA_NXZ",
+          "ordinal": 25763,
+          "rva": "0x166520",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsMeshAlreadyLoaded@CoSkinnedMesh@@QEAA_NPEBDI@Z",
+          "ordinal": 25885,
+          "rva": "0x4F3410",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsMeshSetOnModelSlot@CoSkinnedMesh@@UEAA_NPEAVCModelSlot@MED@@@Z",
+          "ordinal": 25887,
+          "rva": "0x4F3520",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsMeshSkinedWithBoneName@CoSkinnedMesh@@AEBA_NIV?$string_const@D@ttl@@@Z",
+          "ordinal": 25888,
+          "rva": "0x4F3550",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsMeshVisibleOnModelSlot@CoSkinnedMesh@@UEAA_NPEAVCModelSlot@MED@@@Z",
+          "ordinal": 25890,
+          "rva": "0x4F3770",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsModelAssetsMissing@CoSkinnedMesh@@UEBA_NXZ",
+          "ordinal": 25898,
+          "rva": "0x4F37A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsModelHuman@CoSkinnedMesh@@UEBA_NXZ",
+          "ordinal": 25899,
+          "rva": "0x4F37B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsModelInitialized@CoSkinnedMesh@@UEBA_NXZ",
+          "ordinal": 25900,
+          "rva": "0x4F37F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsModelLoadingFinished@CoSkinnedMesh@@QEBA_NXZ",
+          "ordinal": 25901,
+          "rva": "0x4F3800",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsModelSet@CoSkinnedMesh@@UEAA_NXZ",
+          "ordinal": 25903,
+          "rva": "0x4F3820",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsModelSlotLoaded@CoSkinnedMesh@@QEBA_NI@Z",
+          "ordinal": 25904,
+          "rva": "0x4F3830",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsModelSlotSkinedWithBoneName@CoSkinnedMesh@@UEAA_NPEAVCModelSlot@MED@@AEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 25905,
+          "rva": "0x4F3850",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsSpecialMesh@CoSkinnedMesh@@UEBA_NI@Z",
+          "ordinal": 26109,
+          "rva": "0x4F3FB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?IsStatic@CoSkinnedMesh@@UEBA_NXZ",
+          "ordinal": 26118,
+          "rva": "0x1305C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?itemByName@CModelOutfitManager@MED@@QEBAPEBUSModelOutfitItem@2@AEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 36576,
+          "rva": "0xBBE010",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?itemExists@CModelOutfitManager@MED@@QEBA_NAEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 36577,
+          "rva": "0xBBE050",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?itemsCount@CModelOutfitManager@MED@@QEBAIXZ",
+          "ordinal": 36592,
+          "rva": "0x234690",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?itemsCountByGroup@CModelOutfitManager@MED@@QEBAIAEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 36594,
+          "rva": "0xBBE5C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?itemsRefs@CModelOutfitManager@MED@@QEBA?BV?$vector@PEBUSModelOutfitItem@MED@@V?$heap_allocator@PEBUSModelOutfitItem@MED@@@vector_allocators@ttl@@$00@ttl@@XZ",
+          "ordinal": 36595,
+          "rva": "0xBBE630",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?itemsRefsByGroup@CModelOutfitManager@MED@@QEBA?BV?$vector@PEBUSModelOutfitItem@MED@@V?$heap_allocator@PEBUSModelOutfitItem@MED@@@vector_allocators@ttl@@$00@ttl@@AEBV?$string_base@D@4@@Z",
+          "ordinal": 36596,
+          "rva": "0xBBE650",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?iterate@CSystemSlots@MED@@QEBAXV?$function@$$A6AXAEBVCModelSlot@MED@@@Z@std@@@Z",
+          "ordinal": 36602,
+          "rva": "0xC0DD40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Load@CModelObject@@UEAAXAEAVifile@fs@@H@Z",
+          "ordinal": 26401,
+          "rva": "0x6B27F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?LoadChunk@CModelObject@@UEAA_NAEAVifile@fs@@GH@Z",
+          "ordinal": 26519,
+          "rva": "0x6B2E50",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?loadedMaterialsCount@CModelSlot@MED@@QEAAIXZ",
+          "ordinal": 36661,
+          "rva": "0xC0F330",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?loadFirstMesh@CModelSlot@MED@@AEAA_NPEBVValue@IReader@dom@@@Z",
+          "ordinal": 36644,
+          "rva": "0xC0E050",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?loadFromFile@CModelOutfitManager@MED@@QEAA_NV?$string_const@D@ttl@@@Z",
+          "ordinal": 36647,
+          "rva": "0xBC0AE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?loadMaterials@CModelSlot@MED@@QEAAXXZ",
+          "ordinal": 36652,
+          "rva": "0xC0E200",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?LoadMesh@CModelObject@@UEAAX_N@Z",
+          "ordinal": 26559,
+          "rva": "0x6B3B20",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?LoadMesh@CModelObject@@UEAAXV?$string_const@D@ttl@@@Z",
+          "ordinal": 26558,
+          "rva": "0x6B37D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?LoadMesh@CoSkinnedMesh@@QEAA_NPEBDIPEAVCModelSlot@MED@@@Z",
+          "ordinal": 26564,
+          "rva": "0x4F52C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?LoadMeshAsync@CoSkinnedMesh@@QEAA?AW4MeshLoadStatus@MED@@PEBDIPEAVCModelSlot@3@@Z",
+          "ordinal": 26566,
+          "rva": "0x4F5400",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?LoadObject@CModelSlot@MED@@UEAA_NAEBVValue@IReader@dom@@@Z",
+          "ordinal": 26583,
+          "rva": "0xC006B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?LoadObjectProperties@CModelSlot@MED@@MEAAXAEBVMember@IReader@dom@@@Z",
+          "ordinal": 26603,
+          "rva": "0xC01860",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?logMaterialParameters@CModelSlot@MED@@QEAAXXZ",
+          "ordinal": 36672,
+          "rva": "0xC0F590",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?m_RTTI@CModelObject@@2AEAVType@rtti@@EA",
+          "ordinal": 36988,
+          "rva": "0x298FA88",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?m_RTTI@CoSkinnedMesh@@2AEAVType@rtti@@EA",
+          "ordinal": 37086,
+          "rva": "0x297D688",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?makeSlot@CModel@MED@@AEAAPEAVCModelSlot@2@AEBVCModelPresetSlot@2@@Z",
+          "ordinal": 37365,
+          "rva": "0xBC2640",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?materialsLoadingTime@CModelSlot@MED@@QEAAMXZ",
+          "ordinal": 37400,
+          "rva": "0xC10110",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?materialSlots@CModelSlot@MED@@QEAA?AV?$vector@PEAVCMaterialSlot@MED@@V?$heap_allocator@PEAVCMaterialSlot@MED@@@vector_allocators@ttl@@$00@ttl@@XZ",
+          "ordinal": 37390,
+          "rva": "0xC0FF70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MAX_SLOTS_COUNT@CModelSlot@MED@@2IB",
+          "ordinal": 26713,
+          "rva": "0x1A1ED14",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?mesh@CModelSlot@MED@@QEBAPEAVCMeshResource@2@XZ",
+          "ordinal": 37428,
+          "rva": "0x15D2A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?meshShadowMaps@CModelSlot@MED@@QEAAAEAVCMeshShadowMaps@2@XZ",
+          "ordinal": 37434,
+          "rva": "0x157EF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?model@ModelItem@DebugPanel@MED@@QEBA?AV?$CPointer@VCoSkinnedMesh@@@cbs@@XZ",
+          "ordinal": 37461,
+          "rva": "0x158880",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ModelHasTagsSet@CoSkinnedMesh@@UEAA_N_K@Z",
+          "ordinal": 26856,
+          "rva": "0x4F5AB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ModelMemoryLoad@CoSkinnedMesh@@UEBAIXZ",
+          "ordinal": 26857,
+          "rva": "0x4F5AD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ModelMeshesCount@CoSkinnedMesh@@UEBAIXZ",
+          "ordinal": 26858,
+          "rva": "0x4F5AF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ModelProperties@CoSkinnedMesh@@UEAAPEAVCModelProperties@MED@@XZ",
+          "ordinal": 26859,
+          "rva": "0x4F5B10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ModelProperties@CoSkinnedMesh@@UEBAPEBVCModelProperties@MED@@XZ",
+          "ordinal": 26860,
+          "rva": "0x4F5B10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotByCode@CModel@MED@@UEAAPEAVCModelSlot@2@USCode@SlotName@2@@Z",
+          "ordinal": 37476,
+          "rva": "0xBC49A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotByCode@CModel@MED@@UEBAPEBVCModelSlot@2@USCode@SlotName@2@@Z",
+          "ordinal": 37477,
+          "rva": "0xBC49E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotByIndex@CModel@MED@@UEAAPEAVCModelSlot@2@I@Z",
+          "ordinal": 37478,
+          "rva": "0x927D70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotByIndex@CModel@MED@@UEBAPEBVCModelSlot@2@I@Z",
+          "ordinal": 37479,
+          "rva": "0xBC4A80",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotByUid@CModel@MED@@UEAAPEAVCModelSlot@2@H@Z",
+          "ordinal": 37480,
+          "rva": "0x754380",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotByUid@CModel@MED@@UEBAPEBVCModelSlot@2@H@Z",
+          "ordinal": 37481,
+          "rva": "0xBC4B00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotCutPatch@CModel@MED@@QEAAAEAVCModelSlot@2@AEBUEnumItemType@2@@Z",
+          "ordinal": 37482,
+          "rva": "0xBC4B80",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotCutPatch@CModel@MED@@QEAAAEAVCModelSlot@2@I@Z",
+          "ordinal": 37483,
+          "rva": "0xBC4B90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotLODSS@CModel@MED@@QEAAAEAVCModelSlot@2@XZ",
+          "ordinal": 37484,
+          "rva": "0xBC4BC0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlots@CModel@MED@@QEAA?BV?$vector@PEAVCModelSlot@MED@@V?$heap_allocator@PEAVCModelSlot@MED@@@vector_allocators@ttl@@$0CA@@ttl@@XZ",
+          "ordinal": 37488,
+          "rva": "0xBC4DD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotsByUID@CModel@MED@@QEAA?BV?$vector@PEAVCModelSlot@MED@@V?$heap_allocator@PEAVCModelSlot@MED@@@vector_allocators@ttl@@$0CA@@ttl@@XZ",
+          "ordinal": 37489,
+          "rva": "0xBC4E20",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotsForDisplay@CModel@MED@@QEAA?BV?$vector@PEAVCModelSlot@MED@@V?$heap_allocator@PEAVCModelSlot@MED@@@vector_allocators@ttl@@$0CA@@ttl@@W4LODGroupDisplay@12@@Z",
+          "ordinal": 37490,
+          "rva": "0xBC4EB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotShadowcaster@CModel@MED@@QEAAAEAVCModelSlot@2@XZ",
+          "ordinal": 37486,
+          "rva": "0xBC4C40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?modelSlotWithEntityGuid@ModelsCollection@DebugPanel@MED@@QEBAPEAVCModelSlot@3@AEBV?$string_base@D@ttl@@0@Z",
+          "ordinal": 37487,
+          "rva": "0xBC4C70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?mostRecentItem@CModelOutfitManager@MED@@QEBAPEBUSModelOutfitItem@2@XZ",
+          "ordinal": 37508,
+          "rva": "0xBC5960",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?moveContentFrom@CModelSlot@MED@@QEAA_NPEAV12@@Z",
+          "ordinal": 37509,
+          "rva": "0xC10940",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MoveElementBoxSide@CModelObject@@QEAAXHHM@Z",
+          "ordinal": 26877,
+          "rva": "0x6B5150",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MoveElementBoxSides@CModelObject@@QEAAXHMMMMMM@Z",
+          "ordinal": 26879,
+          "rva": "0x6B52B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_GetAllWeights@CModelObject@@QEAAXAEAV?$vector@MV?$heap_allocator@M@vector_allocators@ttl@@$01@ttl@@@Z",
+          "ordinal": 26733,
+          "rva": "0x6B4160",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_GetAllWeights@CoSkinnedMesh@@QEBAXIAEAV?$vector@MV?$heap_allocator@M@vector_allocators@ttl@@$01@ttl@@@Z",
+          "ordinal": 26734,
+          "rva": "0x4F54C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_GetCount@CModelObject@@QEBAIXZ",
+          "ordinal": 26736,
+          "rva": "0x6B41B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_GetCount@CoSkinnedMesh@@QEBAII@Z",
+          "ordinal": 26737,
+          "rva": "0x4F5680",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_GetWeights@CoSkinnedMesh@@QEBAPEBMI@Z",
+          "ordinal": 26741,
+          "rva": "0x4F5710",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_GetWeightsWrite@CoSkinnedMesh@@QEAAPEAMI@Z",
+          "ordinal": 26743,
+          "rva": "0x4F5790",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_ResetWeights@CModelObject@@QEAAXXZ",
+          "ordinal": 26745,
+          "rva": "0x6B42D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_ResetWeights@CoSkinnedMesh@@QEAAXI@Z",
+          "ordinal": 26746,
+          "rva": "0x4F57F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_SetAllWeights@CModelObject@@QEAAXAEBV?$vector@MV?$heap_allocator@M@vector_allocators@ttl@@$01@ttl@@@Z",
+          "ordinal": 26748,
+          "rva": "0x6B4360",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_SetAllWeights@CoSkinnedMesh@@QEAAXIAEBV?$vector@MV?$heap_allocator@M@vector_allocators@ttl@@$01@ttl@@@Z",
+          "ordinal": 26749,
+          "rva": "0x4F5880",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_WeightGet@CModelObject@@QEAAMI@Z",
+          "ordinal": 26751,
+          "rva": "0x6B43B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_WeightGet@CoSkinnedMesh@@QEAAMII@Z",
+          "ordinal": 26752,
+          "rva": "0x4F5960",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_WeightGetEditor@CModelObject@@QEAAMI@Z",
+          "ordinal": 26754,
+          "rva": "0x6B4450",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_WeightSet@CModelObject@@QEAAXIM@Z",
+          "ordinal": 26756,
+          "rva": "0x6B4460",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_WeightSet@CoSkinnedMesh@@QEAAXIIM@Z",
+          "ordinal": 26757,
+          "rva": "0x4F5A10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?MT_WeightSetEditor@CModelObject@@QEAAXIM@Z",
+          "ordinal": 26758,
+          "rva": "0x6B44F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?nameCode@CModelSlot@MED@@QEBA?AUSCode@SlotName@2@XZ",
+          "ordinal": 37515,
+          "rva": "0xC10AE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?newGroup@CModelOutfitManager@MED@@QEAAPEAUSModelOutfitGroup@2@AEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 37518,
+          "rva": "0xBC5C30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?newItem@CModelOutfitManager@MED@@QEAAPEAUSModelOutfitItem@2@AEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 37519,
+          "rva": "0xBC5D10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?newUniquePresetSlot@CModelPreset@MED@@AEAA?AVCModelPresetSlot@2@PEAVCModelSlot@2@@Z",
+          "ordinal": 37522,
+          "rva": "0xBC64B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?NUM_SYNC_TASKS@CoSkinnedMeshSystem@@0IB",
+          "ordinal": 26957,
+          "rva": "0x1AD0354",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?objectTotalSize@CModelSlot@MED@@UEAAIXZ",
+          "ordinal": 37561,
+          "rva": "0xC10D90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnActivate@CoSkinnedMesh@@MEAAXVApiComponentOnActivate@contracts@cbs@@@Z",
+          "ordinal": 27072,
+          "rva": "0x4F6770",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnAnimationPlayed@CModelObject@@UEAAXXZ",
+          "ordinal": 27096,
+          "rva": "0x6B5700",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnAsyncJobScheduled@CoSkinnedMesh@@CAXPEAX@Z",
+          "ordinal": 27100,
+          "rva": "0x4F68B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnCreate@CoSkinnedMesh@@UEAAXVApiComponentOnCreate@contracts@cbs@@@Z",
+          "ordinal": 27167,
+          "rva": "0x4F6A90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnDeactivate@CoSkinnedMesh@@MEAAXVApiComponentOnDeactivate@contracts@cbs@@@Z",
+          "ordinal": 27216,
+          "rva": "0x4DC5A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnDestroy@CoSkinnedMesh@@MEAAXVApiComponentOnDestroy@contracts@cbs@@@Z",
+          "ordinal": 27308,
+          "rva": "0x4F6F90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnModelSlotLoadingFinished@CoSkinnedMesh@@AEAAXPEAVCModelSlot@MED@@W4MeshLoadStatus@3@@Z",
+          "ordinal": 27550,
+          "rva": "0x4F8C70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnPreCreate@CoSkinnedMesh@@UEAAXVApiComponentOnPreCreate@contracts@cbs@@@Z",
+          "ordinal": 27695,
+          "rva": "0x4F8ED0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnRegister@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAAXXZ",
+          "ordinal": 27739,
+          "rva": "0x3E4DD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnSkinnedMeshPartAsyncLoaded@CoSkinnedMesh@@CAXPEAUSAsyncMeshLoadingTask@@PEAVIMeshFile@@PEAX@Z",
+          "ordinal": 27841,
+          "rva": "0x4F9360",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnSyncCalcRemap@CoSkinnedMeshSystem@@AEAAXAEBUCalcRemapTaskInput@1@@Z",
+          "ordinal": 27865,
+          "rva": "0x4F9A10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnSyncCalcRemapTask@CoSkinnedMeshSystem@@CAXAEBVCTaskParams@CJobManager@@@Z",
+          "ordinal": 27866,
+          "rva": "0x4F9BD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnWorldCreated@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAAXUWorldIndex@2@@Z",
+          "ordinal": 27892,
+          "rva": "0x107030",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnWorldCreated@CoSkinnedMeshSystem@@MEAAXUWorldIndex@cbs@@@Z",
+          "ordinal": 27900,
+          "rva": "0x4F9F00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?OnWorldDestroyed@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAAXUWorldIndex@2@@Z",
+          "ordinal": 27909,
+          "rva": "0x107030",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?outfitPartSlots@CModelOutfitManager@MED@@QEAAAEAUSModelOutfitPartSlots@2@XZ",
+          "ordinal": 37608,
+          "rva": "0x157310",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?PlayAudioEvent@CModelObject@@QEAAIAEBV?$string_base@D@ttl@@PEBUSAudioEventExtraData@Audio@@AEBVvec3@@2@Z",
+          "ordinal": 28191,
+          "rva": "0x6BB590",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?PlayAudioEvent@CModelObject@@QEAAIIPEBUSAudioEventExtraDataID@Audio@@AEBVvec3@@1@Z",
+          "ordinal": 28192,
+          "rva": "0x6BB620",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?PostUpdate@CAnimTest@@AEAAXPEAVCModelObject@@@Z",
+          "ordinal": 28270,
+          "rva": "0x107030",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?PostUpdateAnim@CModelObject@@QEAAXXZ",
+          "ordinal": 28272,
+          "rva": "0x6BB970",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?PreRender@CoSkinnedMesh@@UEAAXPEAUSFrameRendering@@@Z",
+          "ordinal": 28308,
+          "rva": "0x4FB080",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?PreRenderObject@CModelObject@@UEAAXPEAUSPreRender@@@Z",
+          "ordinal": 28312,
+          "rva": "0x6BBCF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?PreRenderShadowMap@CModelObject@@UEAAXPEAUSPreRender@@@Z",
+          "ordinal": 28314,
+          "rva": "0x6BC230",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?PreUpdateAnim@CModelObject@@QEAAXXZ",
+          "ordinal": 28315,
+          "rva": "0x6BC510",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Raytest@CModelObject@@UEAA_NAEBVvec3@@0PEBUSExtCollInfo@@@Z",
+          "ordinal": 28538,
+          "rva": "0x6C0120",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Raytrace@CModelObject@@UEAA_NAEBVvec3@@AEAV2@PEAUSExtCollInfo@@@Z",
+          "ordinal": 28574,
+          "rva": "0x6C07B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RaytraceEditor@CModelObject@@QEAA_NAEBVmtx34@@0AEBVvec3@@AEAV3@PEAUSExtCollInfo@@@Z",
+          "ordinal": 28587,
+          "rva": "0x6C0AD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RaytraceElementExtents@CModelObject@@QEAA_NAEBVvec3@@AEAV2@PEAUSExtCollInfo@@_N@Z",
+          "ordinal": 28590,
+          "rva": "0x6C0B90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ReadSlotUid@CModelSlot@MED@@CAHAEBVValue@IReader@dom@@@Z",
+          "ordinal": 28688,
+          "rva": "0xC02FA0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RecalculateBoundVolume@CModelObject@@QEAAXXZ",
+          "ordinal": 28699,
+          "rva": "0x6C1810",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RecreateMeshFrameRenderData@CoSkinnedMesh@@QEAA_NI@Z",
+          "ordinal": 28711,
+          "rva": "0x500DE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RegisterSTTI@CModelObject@@SAXPEAVCRTTI@@@Z",
+          "ordinal": 29133,
+          "rva": "0x6C3810",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RegisterSTTI@CoSkinnedMesh@@SAXPEAVCRTTI@@@Z",
+          "ordinal": 29229,
+          "rva": "0x5075D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ReinitializeEditor@CoSkinnedMesh@@UEAAXXZ",
+          "ordinal": 29496,
+          "rva": "0x509310",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ReleaseMesh@CoSkinnedMesh@@QEAAXI@Z",
+          "ordinal": 29573,
+          "rva": "0x5097E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ReleaseMeshData@CoSkinnedMesh@@CAXV?$PtrView@USMeshFrameRenderData@CoSkinnedMesh@@@1@@Z",
+          "ordinal": 29574,
+          "rva": "0x509970",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ReleaseMeshSkeletonRemap@CoSkinnedMeshSystem@@QEAAXVMeshSkeletonRemapId@mesh@@@Z",
+          "ordinal": 29575,
+          "rva": "0x509A50",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ReleaseModel@CoSkinnedMesh@@AEAAXXZ",
+          "ordinal": 29578,
+          "rva": "0x509CB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ReleaseNotReferencedSynced@CoSkinnedMeshSystem@@AEAAX_N@Z",
+          "ordinal": 29582,
+          "rva": "0x509E30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?removeGroup@CModelOutfitManager@MED@@QEAA_NAEBUSModelOutfitGroup@2@@Z",
+          "ordinal": 37716,
+          "rva": "0xBD0830",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?removeItem@CModelOutfitManager@MED@@QEAA_NAEBUSModelOutfitItem@2@@Z",
+          "ordinal": 37717,
+          "rva": "0xBD0A00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?removeMesh@CModelSlot@MED@@QEAAXXZ",
+          "ordinal": 37721,
+          "rva": "0xC12A50",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RemoveMeshOnModelSlot@CoSkinnedMesh@@UEAA_NPEAVCModelSlot@MED@@@Z",
+          "ordinal": 29744,
+          "rva": "0x50A790",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RenderElementBoxes@CModelObject@@QEAAXXZ",
+          "ordinal": 29841,
+          "rva": "0x6C4700",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ReplaceMaterial@CModelObject@@QEAAXPEBVIMeshFile@@PEBD1_N@Z",
+          "ordinal": 30041,
+          "rva": "0x6C4980",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RequestMeshSkeletonBoneRemap@CoSkinnedMesh@@AEAA_NI@Z",
+          "ordinal": 30080,
+          "rva": "0x50AB70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RequestMeshSkeletonRemap@CoSkinnedMeshSystem@@QEAAXVMeshSkeletonRemapId@mesh@@@Z",
+          "ordinal": 30081,
+          "rva": "0x50ACD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RequestPrefetchTexturesAsync@CoSkinnedMesh@@UEAAXXZ",
+          "ordinal": 30089,
+          "rva": "0x50AFD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ResetBoneAndDescendantsToReferenceFrame@CModelObject@@UEAAXH@Z",
+          "ordinal": 30111,
+          "rva": "0x6C4AD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ResetBonesExtentsToReferenceFrame@CModelObject@@UEAAXIPEBI@Z",
+          "ordinal": 30113,
+          "rva": "0x6C4C70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ResetBonesExtentsToReferenceFrame@CModelObject@@UEAAXXZ",
+          "ordinal": 30114,
+          "rva": "0x6C4E40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ResetBonesToReferenceFrame@CModelObject@@UEAAX_N@Z",
+          "ordinal": 30118,
+          "rva": "0x6C5150",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ResetBonesToReferenceFrame@CModelObject@@UEAAXIPEBI@Z",
+          "ordinal": 30117,
+          "rva": "0x6C5040",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ResetElementsDescendantsToReferenceFrame@CModelObject@@UEAAXH@Z",
+          "ordinal": 30124,
+          "rva": "0x6C5590",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ResetModelSlotsFilter@CoSkinnedMesh@@UEAAXXZ",
+          "ordinal": 30130,
+          "rva": "0x50B390",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RestoreAnimationUpdateAbility@CModelObject@@QEAAXAEB_NAEBV?$vector@_NV?$heap_allocator@_N@vector_allocators@ttl@@$07@ttl@@@Z",
+          "ordinal": 30213,
+          "rva": "0x6C5750",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RestoreElementsLayout@CModelObject@@UEAA_NPEBUmultielement_model_layout@@@Z",
+          "ordinal": 30223,
+          "rva": "0x6C58E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?RestoreElementsLayoutModelSpace@CModelObject@@UEAA_NPEBUmultielement_model_layout@@@Z",
+          "ordinal": 30225,
+          "rva": "0x6C5C50",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?restoreUserData@CModelSlot@MED@@QEAA_NEAEBUuint4@@@Z",
+          "ordinal": 37770,
+          "rva": "0xC13090",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?s_BoxColor@CModelObject@@2Vvec4@@A",
+          "ordinal": 37791,
+          "rva": "0x23B98A8",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?s_DefaultUserData@CoSkinnedMesh@@2Uuint4@@B",
+          "ordinal": 37841,
+          "rva": "0x1AD0220",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?s_HighlightedColor@CModelObject@@2Vvec4@@A",
+          "ordinal": 37890,
+          "rva": "0x23B98C8",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?s_LockedBoxColor@CModelObject@@2Vvec4@@A",
+          "ordinal": 37995,
+          "rva": "0x23B98B8",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?s_RenderCollisionHulls@CModelObject@@2_NA",
+          "ordinal": 38036,
+          "rva": "0x298CC22",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?s_RenderFaces@CModelObject@@2_NA",
+          "ordinal": 38038,
+          "rva": "0x298CC21",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?s_RenderHullEdgesDistance2@CModelObject@@2MA",
+          "ordinal": 38039,
+          "rva": "0x23B98D8",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?s_RenderHullsDistance2@CModelObject@@2MA",
+          "ordinal": 38040,
+          "rva": "0x23B98A4",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?s_RenderTraceHulls@CModelObject@@2_NA",
+          "ordinal": 38041,
+          "rva": "0x298CC23",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?s_System@CoSkinnedMesh@@2AEAVCoSkinnedMeshSystem@@EA",
+          "ordinal": 38162,
+          "rva": "0x297C4E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SaveObject@CModelSlot@MED@@UEAAXAEAVIWriter@dom@@@Z",
+          "ordinal": 30390,
+          "rva": "0xB96200",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SaveObjectProperties@CModelSlot@MED@@MEAAXAEAVIWriter@dom@@@Z",
+          "ordinal": 30404,
+          "rva": "0xC03E40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?saveToFile@CModelOutfitManager@MED@@QEAAXV?$string_const@D@ttl@@@Z",
+          "ordinal": 38248,
+          "rva": "0xBD5220",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?saveUserData@CModelSlot@MED@@QEAA?AUuint4@@XZ",
+          "ordinal": 38249,
+          "rva": "0xC143A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?selectedMesh@CModelSlot@MED@@QEBAPEAVCMeshResource@2@XZ",
+          "ordinal": 38269,
+          "rva": "0xC15390",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SendAnimEvents@CModelObject@@UEAAXV?$span@$$CBUAnimEventInfo@@$0PPPPPPPP@@ttl@@@Z",
+          "ordinal": 30466,
+          "rva": "0x6C71B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetActiveOnLevel@CModelObject@@UEAAX_N@Z",
+          "ordinal": 30874,
+          "rva": "0x6C7BC0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetAudioEventSwitch@CModelObject@@QEAAXIAEBV?$string_base@D@ttl@@0@Z",
+          "ordinal": 30929,
+          "rva": "0x6C7C30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetBoneOrientation@CModelObject@@QEAAXHAEBVvec3@@0@Z",
+          "ordinal": 30952,
+          "rva": "0x107030",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetCharacter@CModelObject@@QEAA_NPEBD0@Z",
+          "ordinal": 31002,
+          "rva": "0x6C7D80",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetCharacterEditor@CModelObject@@QEAA_NPEBD0@Z",
+          "ordinal": 31003,
+          "rva": "0x186050",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetDefaultCutMeshAttributes@CoSkinnedMesh@@QEAAXXZ",
+          "ordinal": 31177,
+          "rva": "0x50C550",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetDefaultFaceConfig@CoSkinnedMesh@@AEAAXXZ",
+          "ordinal": 31178,
+          "rva": "0x50C760",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetDefaultHeadDeformMeshAttributes@CoSkinnedMesh@@QEAAXXZ",
+          "ordinal": 31181,
+          "rva": "0x50C800",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetDissolve@CoSkinnedMesh@@UEAAXUDissolveValue@@@Z",
+          "ordinal": 31223,
+          "rva": "0x50C9F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetDissolveState@CModelObject@@QEAAXTSState@LodDissolves@@_N@Z",
+          "ordinal": 31230,
+          "rva": "0x6C8520",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetDontApplyAnim@CModelObject@@QEAAX_N@Z",
+          "ordinal": 31234,
+          "rva": "0x6C8560",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetDxrtOwnerModelObject@CMesh@@QEAAXPEBVCModelObject@@@Z",
+          "ordinal": 31239,
+          "rva": "0x293930",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetElementExtents@CModelObject@@QEAAXHAEBVvec3@@0@Z",
+          "ordinal": 31273,
+          "rva": "0x6C85C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetElementVisible@CoSkinnedMesh@@QEAA_NAEBV?$string_base@D@ttl@@_NI@Z",
+          "ordinal": 31293,
+          "rva": "0x50CBB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetEmptyModel@CoSkinnedMesh@@UEAAXXZ",
+          "ordinal": 31299,
+          "rva": "0x50CD70",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetExtents@CModelObject@@UEAAXAEBVextents@@@Z",
+          "ordinal": 31369,
+          "rva": "0x6C8E30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetEyesOpened@CoSkinnedMesh@@QEAAXPEAVCModel@MED@@_N@Z",
+          "ordinal": 31386,
+          "rva": "0x50D530",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?setFilterText@CModelSlot@MED@@QEAAXAEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 38302,
+          "rva": "0x356010",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetForcedAnimLod@CModelObject@@QEAAXD@Z",
+          "ordinal": 31536,
+          "rva": "0x187A00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetForcedLOD@CModelObject@@QEAAXH@Z",
+          "ordinal": 31540,
+          "rva": "0x6C90E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetGameScriptObject@CModelObject@@MEAAXPEAVIGSObject@@@Z",
+          "ordinal": 31584,
+          "rva": "0x6C9270",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetInitializeMesh@CModelObject@@QEAAX_N@Z",
+          "ordinal": 31656,
+          "rva": "0x6C9340",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetLoadFlags@CModelSlot@MED@@QEAAXI@Z",
+          "ordinal": 31731,
+          "rva": "0x189740",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetLodDissolveStep@CModelObject@@QEAAXM@Z",
+          "ordinal": 31777,
+          "rva": "0x6C9C30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?setLODSSTextureIndex@CModelSlot@MED@@QEAAXI@Z",
+          "ordinal": 38323,
+          "rva": "0xC047A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?setLODSSTextureName@CModelSlot@MED@@QEAA_NV?$string_base@D@ttl@@@Z",
+          "ordinal": 38324,
+          "rva": "0xC16090",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?setMesh@CModelSlot@MED@@QEAAXPEAVCMeshResource@2@@Z",
+          "ordinal": 38340,
+          "rva": "0xC16470",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshAttribute@CModelObject@@QEAAXIAEBVvec4@@@Z",
+          "ordinal": 31858,
+          "rva": "0x6C9D10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshAttribute@CoSkinnedMesh@@QEAAXIAEBVvec4@@@Z",
+          "ordinal": 31859,
+          "rva": "0x50DB00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshAttributeMtx@CModelObject@@QEAAXIAEBVmtx34@@@Z",
+          "ordinal": 31862,
+          "rva": "0x6C9DE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshAttributeMtx@CoSkinnedMesh@@QEAAXIAEBVmtx34@@@Z",
+          "ordinal": 31863,
+          "rva": "0x50DB80",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshAttributes@CoSkinnedMesh@@QEAAXIPEIBVvec4@@I@Z",
+          "ordinal": 31865,
+          "rva": "0x50DC10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshColor@CModelObject@@QEAAXIAEBVvec4@@@Z",
+          "ordinal": 31869,
+          "rva": "0x6C9EB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshElementsMatrices@CModelObject@@QEAA_NAEBV?$vector@Vmtx34@@V?$heap_allocator@Vmtx34@@@vector_allocators@ttl@@$0A@@ttl@@@Z",
+          "ordinal": 31876,
+          "rva": "0x6CA060",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshElementsState@CModelObject@@QEAAXPEBEPEBII_N2@Z",
+          "ordinal": 31878,
+          "rva": "0x6CA250",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshFlags@CModelObject@@QEAAXI@Z",
+          "ordinal": 31882,
+          "rva": "0x6CA790",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshFlagsAll@CModelObject@@QEAAXI@Z",
+          "ordinal": 31884,
+          "rva": "0x6CA7E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshFlagsEditor@CModelObject@@QEAAXI@Z",
+          "ordinal": 31885,
+          "rva": "0x6CA790",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshName@CModelObject@@UEAAXV?$string_const@D@ttl@@@Z",
+          "ordinal": 31890,
+          "rva": "0x6CA960",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?setMeshName@CModelSlot@MED@@QEAA_NAEBV?$string_base@D@ttl@@_N1PEBVCMeshResource@2@@Z",
+          "ordinal": 38342,
+          "rva": "0xC164C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshTexture@CModelObject@@QEAAXIPEAVCTexture@@@Z",
+          "ordinal": 31899,
+          "rva": "0x6CAA40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshTexture@CoSkinnedMesh@@QEAAXIPEAVCTexture@@@Z",
+          "ordinal": 31900,
+          "rva": "0x50DD20",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMeshVisibleOnModelSlot@CoSkinnedMesh@@UEAA_NPEAVCModelSlot@MED@@_N@Z",
+          "ordinal": 31902,
+          "rva": "0x50DD90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetModel@CoSkinnedMesh@@UEAA_NPEBD@Z",
+          "ordinal": 31921,
+          "rva": "0x50DE00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?setModel@ModelItem@DebugPanel@MED@@QEAAXV?$CPointer@VCoSkinnedMesh@@@cbs@@V?$optional@Vvec3@@@std@@@Z",
+          "ordinal": 38349,
+          "rva": "0xBD9760",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetModelCustomMaterial@CoSkinnedMesh@@QEAA_NIIPEBD@Z",
+          "ordinal": 31922,
+          "rva": "0x50DEE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetModelHuman@CoSkinnedMesh@@UEAAX_N@Z",
+          "ordinal": 31923,
+          "rva": "0x50E050",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetModelIfChanged@CoSkinnedMesh@@AEAA_NV?$string_const@D@ttl@@@Z",
+          "ordinal": 31924,
+          "rva": "0x50E080",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetModelMaterial@CoSkinnedMesh@@QEAA_NIPEAVCMaterialResource@MED@@I@Z",
+          "ordinal": 31925,
+          "rva": "0x50E100",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetModelSlotsFilter@CoSkinnedMesh@@UEAAXAEBUSCodeList@SlotName@MED@@@Z",
+          "ordinal": 31926,
+          "rva": "0x50E250",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetModelStatus@CoSkinnedMesh@@AEAAXW4ModelStatus@MED@@PEBD1@Z",
+          "ordinal": 31927,
+          "rva": "0x50E290",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMOFlag@CModelObject@@QEAAXE_N@Z",
+          "ordinal": 31792,
+          "rva": "0x6C9CF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMustHaveTags@CModelObject@@QEAAX_J@Z",
+          "ordinal": 31944,
+          "rva": "0x187FD0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetMustNotHaveTags@CModelObject@@QEAAX_J@Z",
+          "ordinal": 31946,
+          "rva": "0x187FF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?setPresetType@CModelSlot@MED@@QEAAXW4ModelSlotPresetType@2@@Z",
+          "ordinal": 38364,
+          "rva": "0x189430",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetRenderElementBoxes@CModelObject@@QEAAX_NHH@Z",
+          "ordinal": 32203,
+          "rva": "0x6CAE60",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetSeed@CModelObject@@QEAAXH@Z",
+          "ordinal": 32258,
+          "rva": "0x1886E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetShadowMapFlags@CoSkinnedMesh@@QEAAXII@Z",
+          "ordinal": 32281,
+          "rva": "0x50E820",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetSkeleton@CoSkinnedMesh@@QEAAXV?$CPointer@VCoSkeleton@@@cbs@@@Z",
+          "ordinal": 32293,
+          "rva": "0x50E880",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetSkin@CModelObject@@QEAA_NPEBD_J1I_N2@Z",
+          "ordinal": 32297,
+          "rva": "0x6CAEF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetSkin@CoSkinnedMesh@@QEAA_NIPEBD_J1I@Z",
+          "ordinal": 32303,
+          "rva": "0x50EE30",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetSkinEditor@CModelObject@@QEAA_NPEBD_J1I@Z",
+          "ordinal": 32305,
+          "rva": "0x188740",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetSkinName@CModelObject@@QEAAXV?$string_const@D@ttl@@@Z",
+          "ordinal": 32308,
+          "rva": "0x6CB1B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetStatusMonitor@CoSkinnedMesh@@QEAAXPEAUIStatusMonitor@1@@Z",
+          "ordinal": 32380,
+          "rva": "0x4B6180",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetSupportsAsyncInit@CoSkinnedMesh@@QEAAX_N@Z",
+          "ordinal": 32414,
+          "rva": "0x189400",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetTraceCollisionType@CModelObject@@QEAAXE@Z",
+          "ordinal": 32496,
+          "rva": "0x189730",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetupConsts@CoSkinnedMesh@@EEAAHPEAUIHLContext@@@Z",
+          "ordinal": 32846,
+          "rva": "0x50F770",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetupInstancing@CoSkinnedMesh@@EEAAHPEAUIHLRenderContext@@PEBUSRenderItemSort@@H@Z",
+          "ordinal": 32858,
+          "rva": "0x5103A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?setupModelSlot@SModelSlotPreset@MED@@QEAAXPEAVCModelSlot@2@@Z",
+          "ordinal": 38483,
+          "rva": "0xBDA700",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetupRendering@CoSkinnedMesh@@EEAAHPEAUIHLRenderContext@@PEBUSRenderItemSort@@H@Z",
+          "ordinal": 32869,
+          "rva": "0x510E00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetUserData@CoSkinnedMesh@@UEAAXAEBUuint4@@W4FUserDataFlags@mesh@@I@Z",
+          "ordinal": 32534,
+          "rva": "0x50F3C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SetXformComponent@CoSkinnedMesh@@UEAAXV?$CPointer@VICoWorldXform@@@cbs@@@Z",
+          "ordinal": 32811,
+          "rva": "0x107030",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ShouldApplyAnim@CModelObject@@QEBA_NXZ",
+          "ordinal": 32887,
+          "rva": "0x6CC150",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ShouldInitializeMesh@CModelObject@@QEBA_NXZ",
+          "ordinal": 32895,
+          "rva": "0x6CC180",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Shutdown@CoSkinnedMesh@@UEAAXXZ",
+          "ordinal": 32939,
+          "rva": "0x5118E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ShutdownModel@CoSkinnedMesh@@AEAAXXZ",
+          "ordinal": 32947,
+          "rva": "0x511970",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?SkinExists@CModelObject@@QEBA_NAEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 32963,
+          "rva": "0x6CC3D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?slot@CSystemSlots@MED@@QEAAAEAVCModelSlot@2@AEBUEnumItemType@2@@Z",
+          "ordinal": 38558,
+          "rva": "0xC178D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?slotIndex@CModelSlot@MED@@QEBAIXZ",
+          "ordinal": 38563,
+          "rva": "0xC179C0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?slotName@CModelSlot@MED@@QEBA?AV?$string_const@D@ttl@@XZ",
+          "ordinal": 38566,
+          "rva": "0xC179F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?slotTags@CModelSlot@MED@@QEAAAEAVCModelTags@2@XZ",
+          "ordinal": 38570,
+          "rva": "0x158680",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?slotTags@CModelSlot@MED@@QEBAAEBVCModelTags@2@XZ",
+          "ordinal": 38571,
+          "rva": "0x158680",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?slotUid@CModelSlot@MED@@QEBAHXZ",
+          "ordinal": 38572,
+          "rva": "0x39DBE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?slotWithIndex@CSystemSlots@MED@@QEAAAEAVCModelSlot@2@I@Z",
+          "ordinal": 38573,
+          "rva": "0xC17B10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?sm_aMessageBuffer@CModelObject@@1PAEA",
+          "ordinal": 38577,
+          "rva": "0x298CC40",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?sm_AnimLoadBlocked@CModelObject@@2_NA",
+          "ordinal": 38576,
+          "rva": "0x298CC24",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?sm_nMessageBufferContent@CModelObject@@1HA",
+          "ordinal": 38578,
+          "rva": "0x298CC3C",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?statusText@CModelSlot@MED@@QEBA?AV?$string_base@D@ttl@@XZ",
+          "ordinal": 38597,
+          "rva": "0xC18290",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?StopAnimAction@CModelObject@@QEAAXHUTAnimId@@PEBXM@Z",
+          "ordinal": 33078,
+          "rva": "0x6CC550",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?StoreElementsLayout@CModelObject@@UEAAXPEAUmultielement_model_layout@@@Z",
+          "ordinal": 33112,
+          "rva": "0x6CC690",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?StoreElementsLayoutModelSpace@CModelObject@@UEAAXPEAUmultielement_model_layout@@@Z",
+          "ordinal": 33114,
+          "rva": "0x6CCAA0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?Sync@CoSkinnedMeshSystem@@QEAA?AVSyncTasksHandle@1@XZ",
+          "ordinal": 33170,
+          "rva": "0x513AF0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ToCModelObject@IModelObject@@QEAAPEAVCModelObject@@XZ",
+          "ordinal": 33444,
+          "rva": "0x2370",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ToCModelObject@IModelObject@@QEBAPEBVCModelObject@@XZ",
+          "ordinal": 33445,
+          "rva": "0x2370",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?toDebugText@CModelSlot@MED@@QEBA?AV?$string_base@D@ttl@@XZ",
+          "ordinal": 38673,
+          "rva": "0xC1C170",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ToIModelObject@CModelObject@@QEAAPEAVIModelObject@@XZ",
+          "ordinal": 33482,
+          "rva": "0x18C490",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ToIModelObject@CModelObject@@QEBAPEBVIModelObject@@XZ",
+          "ordinal": 33483,
+          "rva": "0x18C490",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?typeinfo@CModelObject@@SAAEAVType@rtti@@XZ",
+          "ordinal": 38782,
+          "rva": "0x1AEB00",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?typeinfo@CoSkinnedMesh@@SAAEAVType@rtti@@XZ",
+          "ordinal": 38880,
+          "rva": "0x1AEC10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?UnhideElement@CModelObject@@QEAA_NI@Z",
+          "ordinal": 33763,
+          "rva": "0x6CDB10",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?uninitializePreset@CModelSlot@MED@@QEAAXXZ",
+          "ordinal": 39120,
+          "rva": "0xC1F8E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?uniqueGroupName@CModelOutfitManager@MED@@QEBA?AV?$string_base@D@ttl@@AEBV34@_N@Z",
+          "ordinal": 39124,
+          "rva": "0xBE69B0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?uniqueItemName@CModelOutfitManager@MED@@QEBA?AV?$string_base@D@ttl@@AEBV34@_N@Z",
+          "ordinal": 39126,
+          "rva": "0xBE6BB0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?unloadMaterials@CModelSlot@MED@@QEAAXXZ",
+          "ordinal": 39138,
+          "rva": "0xC1FFC0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?UnlockAnimationUpdateAbility@CModelObject@@QEAAXAEA_NAEAV?$vector@_NV?$heap_allocator@_N@vector_allocators@ttl@@$07@ttl@@@Z",
+          "ordinal": 33786,
+          "rva": "0x6CDC60",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?UpdateFaceWrinkles@CoSkinnedMesh@@QEAAXAEBUSWrinkleData@face@@@Z",
+          "ordinal": 33940,
+          "rva": "0x5168F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?updateGroup@CModelOutfitManager@MED@@QEAA_NPEBUSModelOutfitGroup@2@AEBV?$string_base@D@ttl@@1@Z",
+          "ordinal": 39152,
+          "rva": "0xBE7B90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?updateItem@CModelOutfitManager@MED@@QEAA_NPEBUSModelOutfitItem@2@AEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 39154,
+          "rva": "0xBE8130",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?updateItemGroup@CModelOutfitManager@MED@@QEAA_NPEBUSModelOutfitItem@2@AEBV?$string_base@D@ttl@@@Z",
+          "ordinal": 39155,
+          "rva": "0xBE8230",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?UpdateModelSlot@CoSkinnedMesh@@UEAA?AW4MeshLoadStatus@MED@@PEAVCModelSlot@3@_N@Z",
+          "ordinal": 33958,
+          "rva": "0x518360",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?updateNameTags@CModelOutfitManager@MED@@AEAAXXZ",
+          "ordinal": 39158,
+          "rva": "0xBE8C20",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?updatePresetMeshUserData@CModelSlot@MED@@QEAAXXZ",
+          "ordinal": 39160,
+          "rva": "0xC20280",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?UpdateSkinningXformPreviousFrame@CoSkinnedMesh@@AEAAXXZ",
+          "ordinal": 34005,
+          "rva": "0x518D90",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?userDataLayoutId@CModelSlot@MED@@QEAAEXZ",
+          "ordinal": 39176,
+          "rva": "0xC20750",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?UsesMaterial@CoSkinnedMesh@@UEBA_NI@Z",
+          "ordinal": 34041,
+          "rva": "0x519FE0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?ValidateModelName@CoSkinnedMesh@@AEBAXXZ",
+          "ordinal": 34080,
+          "rva": "0x107030",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?WaitForAllPendingAsyncTasks@CoSkinnedMesh@@AEBAXXZ",
+          "ordinal": 34190,
+          "rva": "0x51A0F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?WaitForProcessedAsyncTasks@CoSkinnedMesh@@AEBAXXZ",
+          "ordinal": 34192,
+          "rva": "0x51A1E0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?WaitUntilModelIsLoaded@CoSkinnedMesh@@QEAAXXZ",
+          "ordinal": 34194,
+          "rva": "0x51A240",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?WaitUntilModelSlotIsLoaded@CoSkinnedMesh@@QEBAXAEBVCModelSlot@MED@@@Z",
+          "ordinal": 34195,
+          "rva": "0x51A2A0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?WaitUntilModelSlotIsLoaded@CoSkinnedMesh@@QEBAXI@Z",
+          "ordinal": 34196,
+          "rva": "0x51A310",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?WasRegistered@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEBA_NXZ",
+          "ordinal": 34223,
+          "rva": "0x3F34F0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?withIndex@CSystemSlots@MED@@QEBAPEAVCModelSlot@2@I@Z",
+          "ordinal": 39217,
+          "rva": "0xC21760",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?withSCode@CSystemSlots@MED@@QEBAPEAVCModelSlot@2@USCode@SlotName@2@@Z",
+          "ordinal": 39219,
+          "rva": "0xC21790",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?withUid@CSystemSlots@MED@@QEBAPEAVCModelSlot@2@H@Z",
+          "ordinal": 39220,
+          "rva": "0xC217D0",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?WorldCreated@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAAXAEAVCWorldBase@2@@Z",
+          "ordinal": 34243,
+          "rva": "0x3F3500",
+          "forwarded": false,
+          "no_hook_claim": true
+        },
+        {
+          "name": "?WorldDestroyed@?$CAbstractSystem@VCoSkinnedMesh@@V?$CSystemWorldData@VCoSkinnedMesh@@@cbs@@@cbs@@UEAAXAEAVCWorldBase@2@@Z",
+          "ordinal": 34254,
+          "rva": "0x3F3570",
+          "forwarded": false,
+          "no_hook_claim": true
+        }
+      ],
+      "no_hook_claim": true,
+      "safety": {
+        "read_bytes_only": true,
+        "no_module_load": true,
+        "no_process_access": true,
+        "no_memory_write": true
+      }
+    }
+  ],
+  "no_hook_claim": true
+}

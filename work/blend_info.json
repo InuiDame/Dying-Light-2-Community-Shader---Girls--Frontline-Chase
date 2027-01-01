@@ -1,0 +1,7131 @@
+{
+ "file": "C:\\Users\\Admin\\WorkBuddy\\2026-12-31-04-04-48\\work\\blend\\芙铃 少前2渲染还原.blend",
+ "version": "5.3.1",
+ "scenes": [
+  {
+   "name": "Scene",
+   "render_engine": "BLENDER_EEVEE",
+   "resolution": [
+    1920,
+    1080
+   ]
+  }
+ ],
+ "objects": [
+  {
+   "name": "000_Face",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 1795,
+   "polys": 2061,
+   "materials": [
+    "Face"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 320
+  },
+  {
+   "name": "000_J.Bracelace2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "000_上半身2A",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "001_J.Bracelace3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "001_上半身2B",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "002_J.Bracelace5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "002_上半身A",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "003_J.Bracelace6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "003_上半身B",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "004_J.Bracelace7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "004_上半身C",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "005_J.Tag1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "005_下半身A",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "006_J.Tag2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "006_下半身B",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "007_J.Tag3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "007_下半身C",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "008_Eyes.blue",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 98,
+   "polys": 144,
+   "materials": [
+    "Eyes"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 319
+  },
+  {
+   "name": "008_Eyes.lash",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 522,
+   "polys": 680,
+   "materials": [
+    "Eyes"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 320
+  },
+  {
+   "name": "008_Eyes.red",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 49,
+   "polys": 72,
+   "materials": [
+    "Eyes"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 319
+  },
+  {
+   "name": "008_J.Tag4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "008_左足",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "009_Eyes+",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 164,
+   "polys": 224,
+   "materials": [
+    "Eyes+"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 320
+  },
+  {
+   "name": "009_J.Tag5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "009_左ひざ",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00A_BodySkin.001",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 12109,
+   "polys": 21157,
+   "materials": [
+    "身体",
+    "P1-上身",
+    "Cth-手套发饰"
+   ],
+   "vgroups": [
+    "全ての親",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "肩.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "肩.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "中指１.L",
+    "中指２.L",
+    "中指３.L",
+    "親指０.L",
+    "親指１.L",
+    "親指２.L",
+    "人指１.L",
+    "人指２.L",
+    "人指３.L",
+    "小指１.L",
+    "小指２.L",
+    "小指３.L",
+    "薬指１.L",
+    "薬指２.L",
+    "薬指３.L",
+    "中指１.R",
+    "中指２.R",
+    "中指３.R",
+    "親指０.R",
+    "親指１.R",
+    "親指２.R",
+    "人指１.R",
+    "人指２.R",
+    "人指３.R",
+    "小指１.R",
+    "小指２.R",
+    "小指３.R",
+    "薬指１.R",
+    "薬指２.R",
+    "薬指３.R"
+   ],
+   "vgroup_count": 181
+  },
+  {
+   "name": "00A_J.Tag6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00A_左足首",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00B_J.Tag8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00B_右足",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00C_J.Tag9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00C_右ひざ",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00D_J.Ear_L01",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00D_右足首",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00E_J.Ear_L02",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00E_上半身2C",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00F_J.Ear_R01",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00F_上半身2D",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00G_J.Ear_R02",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00G_上半身2E",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00H_J.HairA1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00H_左肩",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_1"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00I_J.HairA2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00I_左腕",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_1"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00J_Cth-HairBand",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 892,
+   "polys": 951,
+   "materials": [
+    "Cth-手套发饰"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 321
+  },
+  {
+   "name": "00J_J.HairA3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00J_左ひじ",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_1"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00K_J.HairA4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00K_左手首",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_1"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00L_J.HairA5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00L_右肩",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_1"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00M_HairA",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 1763,
+   "polys": 3466,
+   "materials": [
+    "HairA"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 320
+  },
+  {
+   "name": "00M_HairB",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 5888,
+   "polys": 11624,
+   "materials": [
+    "HairB"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 320
+  },
+  {
+   "name": "00M_J.HairA6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00M_右腕",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_1"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00N_J.HairA7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00N_右ひじ",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_1"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00O_Emotions(Blush)",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 447,
+   "polys": 740,
+   "materials": [
+    "Emotions(Blush)"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 319
+  },
+  {
+   "name": "00O_J.HairA8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00O_右手首",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_1"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00P_Bracelace1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00P_Emotions",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 625,
+   "polys": 529,
+   "materials": [
+    "Emotions"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 319
+  },
+  {
+   "name": "00P_J.HairA9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00Q_Bracelace2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00Q_J.HairA10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00R_Bracelace3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00R_J.HairA11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00S_Bracelace5",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00S_J.HairA12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00T_Bracelace6",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00T_J.HairA13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00U_Bracelace7",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00U_J.HairA14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00V_J.HairA15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00V_Tag1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00W_J.HairA16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00W_Tag2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00X_J.HairA17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00X_Tag3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00Y_J.HairA18",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00Y_Tag4",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "00Z_J.HairA19",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "00Z_Tag5",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "010_J.HairA20",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "010_Tag6",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "011_J.HairB1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "011_Tag8",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "012_J.HairB2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "012_Tag9",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "013_J.HairB3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "013_首",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_0"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "014_J.HairB4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "014_頭A",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_1"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "015_J.HairB5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "015_頭B",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_0"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "016_Ear_L01",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "016_J.HairB6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "017_Ear_L02",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "017_J.HairB7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "018_Ear_R01",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "018_J.HairB8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "019_Ear_R02",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "019_J.HairB9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01A_HairA1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01A_J.HairB10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01B_HairA2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01B_J.HairB11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01C_HairA3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01C_J.HairB12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01D_HairA4",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01D_J.HairB13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01E_HairA5",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01E_J.HairB14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01F_HairA6",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01F_J.HairB15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01G_HairA7",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01G_J.HairB16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01H_HairA8",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01H_J.HairB17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01I_HairA9",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01I_J.HairB18",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01J_HairA10",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01J_J.HairB19",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01K_HairA11",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01K_J.HairB20",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01L_HairA12",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01L_J.HairC1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01M_HairA13",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01M_J.HairC2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01N_HairA14",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01N_J.HairC3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01O_HairA15",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01O_J.HairD1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01P_HairA16",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01P_J.HairD2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01Q_HairA17",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01Q_J.HairD3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01R_HairA18",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01R_J.HairG1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01S_HairA19",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01S_J.HairG2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01T_HairA20",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01T_J.HairG3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01U_HairB1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01U_J.Chest_L",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01V_HairB2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01V_J.Chest_R",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01W_HairB3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01W_J.Butt_L_Back01",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01X_HairB4",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01X_J.Butt_R_Back01",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01Y_HairB5",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01Y_J.Shirt_0_0",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "01Z_HairB6",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "01Z_J.Shirt_0_1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "020_HairB7",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "020_J.Shirt_0_2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "021_HairB8",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "021_J.Shirt_0_3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "022_HairB9",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "022_J.Shirt_0_4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "023_HairB10",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "023_J.Shirt_0_5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "024_HairB11",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "024_J.Shirt_0_6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "025_HairB12",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "025_J.Shirt_0_7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "026_HairB13",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "026_J.Shirt_0_8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "027_HairB14",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "027_J.Shirt_0_9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "028_HairB15",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "028_J.Shirt_0_10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "029_HairB16",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "029_J.Shirt_0_11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02A_HairB17",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02A_J.Shirt_0_12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02B_HairB18",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02B_J.Shirt_0_13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02C_HairB19",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02C_J.Shirt_0_14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02D_HairB20",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02D_J.Shirt_0_15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02E_HairC1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02E_J.Shirt_0_16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02F_HairC2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02F_J.Shirt_0_17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02G_HairC3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02G_J.Shirt_1_0",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02H_HairD1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02H_J.Shirt_1_1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02I_HairD2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02I_J.Shirt_1_2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02J_HairD3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02J_J.Shirt_1_3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02K_HairG1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02K_J.Shirt_1_4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02L_HairG2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02L_J.Shirt_1_5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02M_HairG3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_4"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02M_J.Shirt_1_6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02N_Chest_L",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02N_J.Shirt_1_7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02O_Chest_R",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02O_J.Shirt_1_8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02P_Butt_L_Back01",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02P_J.Shirt_1_9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02Q_Butt_R_Back01",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 34,
+   "polys": 40,
+   "materials": [
+    "mmd_tools_rigid_7"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02Q_J.Shirt_1_10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02R_J.Shirt_1_11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02R_Shirt_0_0",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02S_J.Shirt_1_12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02S_Shirt_0_1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02T_J.Shirt_1_13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02T_Shirt_0_2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02U_J.Shirt_1_14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02U_Shirt_0_3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02V_J.Shirt_1_15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02V_Shirt_0_4",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02W_J.Shirt_1_16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02W_Shirt_0_5",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02X_J.Shirt_1_17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02X_Shirt_0_6",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02Y_J.Shirt_2_0",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02Y_Shirt_0_7",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "02Z_J.Shirt_2_1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "02Z_Shirt_0_8",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "030_J.Shirt_2_2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "030_Shirt_0_9",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "031_J.Shirt_2_3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "031_Shirt_0_10",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "032_J.Shirt_2_4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "032_Shirt_0_11",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "033_J.Shirt_2_5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "033_Shirt_0_12",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "034_J.Shirt_2_6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "034_Shirt_0_13",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "035_J.Shirt_2_7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "035_Shirt_0_14",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "036_J.Shirt_2_8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "036_Shirt_0_15",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "037_J.Shirt_2_9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "037_Shirt_0_16",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "038_J.Shirt_2_10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "038_Shirt_0_17",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "039_J.Shirt_2_11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "039_Shirt_1_0",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03A_J.Shirt_2_12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03A_Shirt_1_1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03B_J.Shirt_2_13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03B_Shirt_1_2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03C_J.Shirt_2_14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03C_Shirt_1_3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03D_J.Shirt_2_15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03D_Shirt_1_4",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03E_J.Shirt_2_16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03E_Shirt_1_5",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03F_J.Shirt_2_17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03F_Shirt_1_6",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03G_J.Shirt_3_0",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03G_Shirt_1_7",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03H_J.Shirt_3_1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03H_Shirt_1_8",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03I_J.Shirt_3_2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03I_Shirt_1_9",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03J_J.Shirt_3_3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03J_Shirt_1_10",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03K_J.Shirt_3_4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03K_Shirt_1_11",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03L_J.Shirt_3_5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03L_Shirt_1_12",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03M_J.Shirt_3_6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03M_Shirt_1_13",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03N_J.Shirt_3_7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03N_Shirt_1_14",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03O_J.Shirt_3_8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03O_Shirt_1_15",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03P_J.Shirt_3_9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03P_Shirt_1_16",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03Q_J.Shirt_3_10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03Q_Shirt_1_17",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03R_J.Shirt_3_11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03R_Shirt_2_0",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03S_J.Shirt_3_12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03S_Shirt_2_1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03T_J.Shirt_3_13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03T_Shirt_2_2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03U_J.Shirt_3_14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03U_Shirt_2_3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03V_J.Shirt_3_15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03V_Shirt_2_4",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03W_J.Shirt_3_16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03W_Shirt_2_5",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03X_J.Shirt_3_17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03X_Shirt_2_6",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03Y_J.Shirt_4_0",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03Y_Shirt_2_7",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "03Z_J.Shirt_4_1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "03Z_Shirt_2_8",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "040_J.Shirt_4_2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "040_Shirt_2_9",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "041_J.Shirt_4_3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "041_Shirt_2_10",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "042_J.Shirt_4_4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "042_Shirt_2_11",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "043_J.Shirt_4_5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "043_Shirt_2_12",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "044_J.Shirt_4_6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "044_Shirt_2_13",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "045_J.Shirt_4_7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "045_Shirt_2_14",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "046_J.Shirt_4_8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "046_Shirt_2_15",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "047_J.Shirt_4_9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "047_Shirt_2_16",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "048_J.Shirt_4_10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "048_Shirt_2_17",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "049_J.Shirt_4_11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "049_Shirt_3_0",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04A_J.Shirt_4_12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04A_Shirt_3_1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04B_J.Shirt_4_13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04B_Shirt_3_2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04C_J.Shirt_4_14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04C_Shirt_3_3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04D_J.Shirt_4_15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04D_Shirt_3_4",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04E_J.Shirt_4_16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04E_Shirt_3_5",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04F_J.Shirt_4_17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04F_Shirt_3_6",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04G_J.Shirt_5_0",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04G_Shirt_3_7",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04H_J.Shirt_5_1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04H_Shirt_3_8",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04I_J.Shirt_5_2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04I_Shirt_3_9",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04J_J.Shirt_5_3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04J_Shirt_3_10",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04K_J.Shirt_5_4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04K_Shirt_3_11",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04L_J.Shirt_5_5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04L_Shirt_3_12",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04M_J.Shirt_5_6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04M_Shirt_3_13",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04N_J.Shirt_5_7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04N_Shirt_3_14",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04O_J.Shirt_5_8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04O_Shirt_3_15",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04P_J.Shirt_5_9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04P_Shirt_3_16",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04Q_J.Shirt_5_10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04Q_Shirt_3_17",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04R_J.Shirt_5_11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04R_Shirt_4_0",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04S_J.Shirt_5_12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04S_Shirt_4_1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04T_J.Shirt_5_13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04T_Shirt_4_2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04U_J.Shirt_5_14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04U_Shirt_4_3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04V_J.Shirt_5_15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04V_Shirt_4_4",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04W_J.Shirt_5_16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04W_Shirt_4_5",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04X_J.Shirt_5_17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04X_Shirt_4_6",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04Y_J.Shirt横_0_0",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04Y_Shirt_4_7",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "04Z_J.Shirt横_0_1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "04Z_Shirt_4_8",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "050_J.Shirt横_0_2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "050_Shirt_4_9",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "051_J.Shirt横_0_3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "051_Shirt_4_10",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "052_J.Shirt横_0_4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "052_Shirt_4_11",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "053_J.Shirt横_0_5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "053_Shirt_4_12",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "054_J.Shirt横_0_6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "054_Shirt_4_13",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "055_J.Shirt横_0_7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "055_Shirt_4_14",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "056_J.Shirt横_0_8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "056_Shirt_4_15",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "057_J.Shirt横_0_9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "057_Shirt_4_16",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "058_J.Shirt横_0_10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "058_Shirt_4_17",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "059_J.Shirt横_0_11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "059_Shirt_5_0",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05A_J.Shirt横_0_12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05A_Shirt_5_1",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05B_J.Shirt横_0_13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05B_Shirt_5_2",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05C_J.Shirt横_0_14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05C_Shirt_5_3",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05D_J.Shirt横_0_15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05D_Shirt_5_4",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05E_J.Shirt横_0_16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05E_Shirt_5_5",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05F_J.Shirt横_0_17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05F_Shirt_5_6",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05G_J.Shirt横_1_0",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05G_Shirt_5_7",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05H_J.Shirt横_1_1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05H_Shirt_5_8",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05I_J.Shirt横_1_2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05I_Shirt_5_9",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05J_J.Shirt横_1_3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05J_Shirt_5_10",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05K_J.Shirt横_1_4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05K_Shirt_5_11",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05L_J.Shirt横_1_5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05L_Shirt_5_12",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05M_J.Shirt横_1_6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05M_Shirt_5_13",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05N_J.Shirt横_1_7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05N_Shirt_5_14",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05O_J.Shirt横_1_8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05O_Shirt_5_15",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05P_J.Shirt横_1_9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05P_Shirt_5_16",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05Q_J.Shirt横_1_10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05Q_Shirt_5_17",
+   "type": "MESH",
+   "parent": "rigidbodies",
+   "verts": 8,
+   "polys": 6,
+   "materials": [
+    "mmd_tools_rigid_2"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "05R_J.Shirt横_1_11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05S_J.Shirt横_1_12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05T_J.Shirt横_1_13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05U_J.Shirt横_1_14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05V_J.Shirt横_1_15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05W_J.Shirt横_1_16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05X_J.Shirt横_1_17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05Y_J.Shirt横_2_0",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "05Z_J.Shirt横_2_1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "060_J.Shirt横_2_2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "061_J.Shirt横_2_3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "062_J.Shirt横_2_4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "063_J.Shirt横_2_5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "064_J.Shirt横_2_6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "065_J.Shirt横_2_7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "066_J.Shirt横_2_8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "067_J.Shirt横_2_9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "068_J.Shirt横_2_10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "069_J.Shirt横_2_11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06A_J.Shirt横_2_12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06B_J.Shirt横_2_13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06C_J.Shirt横_2_14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06D_J.Shirt横_2_15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06E_J.Shirt横_2_16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06F_J.Shirt横_2_17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06G_J.Shirt横_3_0",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06H_J.Shirt横_3_1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06I_J.Shirt横_3_2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06J_J.Shirt横_3_3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06K_J.Shirt横_3_4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06L_J.Shirt横_3_5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06M_J.Shirt横_3_6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06N_J.Shirt横_3_7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06O_J.Shirt横_3_8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06P_J.Shirt横_3_9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06Q_J.Shirt横_3_10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06R_J.Shirt横_3_11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06S_J.Shirt横_3_12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06T_J.Shirt横_3_13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06U_J.Shirt横_3_14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06V_J.Shirt横_3_15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06W_J.Shirt横_3_16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06X_J.Shirt横_3_17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06Y_J.Shirt横_4_0",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "06Z_J.Shirt横_4_1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "070_J.Shirt横_4_2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "071_J.Shirt横_4_3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "072_J.Shirt横_4_4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "073_J.Shirt横_4_5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "074_J.Shirt横_4_6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "075_J.Shirt横_4_7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "076_J.Shirt横_4_8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "077_J.Shirt横_4_9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "078_J.Shirt横_4_10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "079_J.Shirt横_4_11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07A_J.Shirt横_4_12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07B_J.Shirt横_4_13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07C_J.Shirt横_4_14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07D_J.Shirt横_4_15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07E_J.Shirt横_4_16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07F_J.Shirt横_4_17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07G_J.Shirt横_5_0",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07H_J.Shirt横_5_1",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07I_J.Shirt横_5_2",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07J_J.Shirt横_5_3",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07K_J.Shirt横_5_4",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07L_J.Shirt横_5_5",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07M_J.Shirt横_5_6",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07N_J.Shirt横_5_7",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07O_J.Shirt横_5_8",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07P_J.Shirt横_5_9",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07Q_J.Shirt横_5_10",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07R_J.Shirt横_5_11",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07S_J.Shirt横_5_12",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07T_J.Shirt横_5_13",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07U_J.Shirt横_5_14",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07V_J.Shirt横_5_15",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07W_J.Shirt横_5_16",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "07X_J.Shirt横_5_17",
+   "type": "EMPTY",
+   "parent": "joints"
+  },
+  {
+   "name": "Camera",
+   "type": "CAMERA",
+   "parent": null
+  },
+  {
+   "name": "Camera.001",
+   "type": "CAMERA",
+   "parent": null
+  },
+  {
+   "name": "Empty",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.001",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.002",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.003",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.004",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.005",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.006",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.007",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.008",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.009",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.010",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.011",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.012",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.013",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.014",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.015",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.016",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.017",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.018",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.019",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.020",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.021",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.022",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.023",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.024",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.025",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.026",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.027",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.028",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.029",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.030",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.031",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.032",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.033",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.034",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.035",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.036",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.037",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.038",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.039",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.040",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.041",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.042",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.043",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.044",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.045",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.046",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.047",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.048",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.049",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "Empty.050",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "GirlsFrontline FaelynnSSR0101",
+   "type": "EMPTY",
+   "parent": null
+  },
+  {
+   "name": "GirlsFrontline FaelynnSSR0101_arm",
+   "type": "ARMATURE",
+   "parent": "GirlsFrontline FaelynnSSR0101",
+   "bones": [
+    "操作中心",
+    "Props",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "_dummy_足首D.L",
+    "_dummy_ひざD.L",
+    "_shadow_足首D.L",
+    "Butt_L_Front",
+    "Butt_L_Side",
+    "_dummy_足D.L",
+    "_shadow_ひざD.L",
+    "足D.L",
+    "ひざD.L",
+    "足首D.L",
+    "足先EX.L",
+    "_shadow_足D.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "_dummy_足首D.R",
+    "_dummy_ひざD.R",
+    "_shadow_足首D.R",
+    "Butt_R_Front",
+    "Butt_R_Side",
+    "_dummy_足D.R",
+    "_shadow_ひざD.R",
+    "足D.R",
+    "ひざD.R",
+    "足首D.R",
+    "足先EX.R",
+    "_shadow_足D.R",
+    "Butt_L_Back01",
+    "Butt_R_Back01",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "_dummy_目.L",
+    "_dummy_目.R",
+    "目.L",
+    "目.R",
+    "Ear_L01",
+    "Ear_L02",
+    "Ear_L03",
+    "Ear_R01",
+    "Ear_R02",
+    "Ear_R03",
+    "HairA1",
+    "HairA2",
+    "HairA3",
+    "HairA4",
+    "HairA5",
+    "HairA6",
+    "HairA7",
+    "HairA8",
+    "HairA9",
+    "HairA10",
+    "HairA11",
+    "HairA12",
+    "HairA13",
+    "HairA14",
+    "HairA15",
+    "HairA16",
+    "HairA17",
+    "HairA18",
+    "HairA19",
+    "HairA20",
+    "HairA21",
+    "HairB1",
+    "HairB2",
+    "HairB3",
+    "HairB4",
+    "HairB5",
+    "HairB6",
+    "HairB7",
+    "HairB8",
+    "HairB9",
+    "HairB10",
+    "HairB11",
+    "HairB12",
+    "HairB13",
+    "HairB14",
+    "HairB15",
+    "HairB16",
+    "HairB17",
+    "HairB18",
+    "HairB19",
+    "HairB20",
+    "HairB21",
+    "HairC1",
+    "HairC2",
+    "HairC3",
+    "HairC4",
+    "HairD1",
+    "HairD2",
+    "HairD3",
+    "HairD4",
+    "HairE1",
+    "HairE2",
+    "HairE3",
+    "HairF1",
+    "HairF2",
+    "HairF3",
+    "HairG1",
+    "HairG2",
+    "HairG3",
+    "HairG4",
+    "_shadow_目.L",
+    "_shadow_目.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "ひじ.L",
+    "手捩.L",
+    "手首.L",
+    "ダミー.L",
+    "中指１.L",
+    "中指２.L",
+    "中指３.L",
+    "親指０.L",
+    "親指１.L",
+    "親指２.L",
+    "人指１.L",
+    "人指２.L",
+    "人指３.L",
+    "小指１.L",
+    "小指２.L",
+    "小指３.L",
+    "薬指１.L",
+    "薬指２.L",
+    "薬指３.L",
+    "Bracelace1",
+    "Bracelace2",
+    "Bracelace3",
+    "Bracelace4",
+    "Bracelace5",
+    "Bracelace6",
+    "Bracelace7",
+    "Bracelace8",
+    "_dummy_手捩1.L",
+    "_dummy_手捩2.L",
+    "_dummy_手捩3.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "_shadow_手捩1.L",
+    "_shadow_手捩2.L",
+    "_shadow_手捩3.L",
+    "_dummy_腕捩1.L",
+    "_dummy_腕捩2.L",
+    "_dummy_腕捩3.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "_shadow_腕捩1.L",
+    "_shadow_腕捩2.L",
+    "_shadow_腕捩3.L",
+    "Tape_L020",
+    "_dummy_肩C.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "ひじ.R",
+    "手捩.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.R",
+    "中指２.R",
+    "中指３.R",
+    "親指０.R",
+    "親指１.R",
+    "親指２.R",
+    "人指１.R",
+    "人指２.R",
+    "人指３.R",
+    "小指１.R",
+    "小指２.R",
+    "小指３.R",
+    "薬指１.R",
+    "薬指２.R",
+    "薬指３.R",
+    "_dummy_手捩1.R",
+    "_dummy_手捩2.R",
+    "_dummy_手捩3.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "_shadow_手捩1.R",
+    "_shadow_手捩2.R",
+    "_shadow_手捩3.R",
+    "_dummy_腕捩1.R",
+    "_dummy_腕捩2.R",
+    "_dummy_腕捩3.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "_shadow_腕捩1.R",
+    "_shadow_腕捩2.R",
+    "_shadow_腕捩3.R",
+    "Tape_R020",
+    "_dummy_肩C.R",
+    "Chest_L",
+    "Chest_R",
+    "Tag1",
+    "Tag2",
+    "Tag3",
+    "Tag4",
+    "Tag5",
+    "Tag6",
+    "Tag7",
+    "Tag8",
+    "Tag9",
+    "Tag10",
+    "Shirt_0_0",
+    "Shirt_1_0",
+    "Shirt_2_0",
+    "Shirt_3_0",
+    "Shirt_4_0",
+    "Shirt_5_0",
+    "Shirt_6_0",
+    "Shirt_0_1",
+    "Shirt_1_1",
+    "Shirt_2_1",
+    "Shirt_3_1",
+    "Shirt_4_1",
+    "Shirt_5_1",
+    "Shirt_6_1",
+    "Shirt_0_2",
+    "Shirt_1_2",
+    "Shirt_2_2",
+    "Shirt_3_2",
+    "Shirt_4_2",
+    "Shirt_5_2",
+    "Shirt_6_2",
+    "Shirt_0_3",
+    "Shirt_1_3",
+    "Shirt_2_3",
+    "Shirt_3_3",
+    "Shirt_4_3",
+    "Shirt_5_3",
+    "Shirt_6_3",
+    "Shirt_0_4",
+    "Shirt_1_4",
+    "Shirt_2_4",
+    "Shirt_3_4",
+    "Shirt_4_4",
+    "Shirt_5_4",
+    "Shirt_6_4",
+    "Shirt_0_5",
+    "Shirt_1_5",
+    "Shirt_2_5",
+    "Shirt_3_5",
+    "Shirt_4_5",
+    "Shirt_5_5",
+    "Shirt_6_5",
+    "Shirt_0_6",
+    "Shirt_1_6",
+    "Shirt_2_6",
+    "Shirt_3_6",
+    "Shirt_4_6",
+    "Shirt_5_6",
+    "Shirt_6_6",
+    "Shirt_0_7",
+    "Shirt_1_7",
+    "Shirt_2_7",
+    "Shirt_3_7",
+    "Shirt_4_7",
+    "Shirt_5_7",
+    "Shirt_6_7",
+    "Shirt_0_8",
+    "Shirt_1_8",
+    "Shirt_2_8",
+    "Shirt_3_8",
+    "Shirt_4_8",
+    "Shirt_5_8",
+    "Shirt_6_8",
+    "Shirt_0_9",
+    "Shirt_1_9",
+    "Shirt_2_9",
+    "Shirt_3_9",
+    "Shirt_4_9",
+    "Shirt_5_9",
+    "Shirt_6_9",
+    "Shirt_0_10",
+    "Shirt_1_10",
+    "Shirt_2_10",
+    "Shirt_3_10",
+    "Shirt_4_10",
+    "Shirt_5_10",
+    "Shirt_6_10",
+    "Shirt_0_11",
+    "Shirt_1_11",
+    "Shirt_2_11",
+    "Shirt_3_11",
+    "Shirt_4_11",
+    "Shirt_5_11",
+    "Shirt_6_11",
+    "Shirt_0_12",
+    "Shirt_1_12",
+    "Shirt_2_12",
+    "Shirt_3_12",
+    "Shirt_4_12",
+    "Shirt_5_12",
+    "Shirt_6_12",
+    "Shirt_0_13",
+    "Shirt_1_13",
+    "Shirt_2_13",
+    "Shirt_3_13",
+    "Shirt_4_13",
+    "Shirt_5_13",
+    "Shirt_6_13",
+    "Shirt_0_14",
+    "Shirt_1_14",
+    "Shirt_2_14",
+    "Shirt_3_14",
+    "Shirt_4_14",
+    "Shirt_5_14",
+    "Shirt_6_14",
+    "Shirt_0_15",
+    "Shirt_1_15",
+    "Shirt_2_15",
+    "Shirt_3_15",
+    "Shirt_4_15",
+    "Shirt_5_15",
+    "Shirt_6_15",
+    "Shirt_0_16",
+    "Shirt_1_16",
+    "Shirt_2_16",
+    "Shirt_3_16",
+    "Shirt_4_16",
+    "Shirt_5_16",
+    "Shirt_6_16",
+    "Shirt_0_17",
+    "Shirt_1_17",
+    "Shirt_2_17",
+    "Shirt_3_17",
+    "Shirt_4_17",
+    "Shirt_5_17",
+    "Shirt_6_17",
+    "_shadow_肩C.L",
+    "_shadow_肩C.R",
+    "_dummy_腰キャンセル.L",
+    "_dummy_腰キャンセル.R",
+    "_shadow_腰キャンセル.L",
+    "_shadow_腰キャンセル.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "つま先ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.R"
+   ],
+   "bone_count": 366
+  },
+  {
+   "name": "joints",
+   "type": "EMPTY",
+   "parent": "GirlsFrontline FaelynnSSR0101"
+  },
+  {
+   "name": "O",
+   "type": "EMPTY",
+   "parent": "Sun"
+  },
+  {
+   "name": "P0_上身下身",
+   "type": "MESH",
+   "parent": null,
+   "verts": 32628,
+   "polys": 44811,
+   "materials": [
+    "P0-上身下身"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 239
+  },
+  {
+   "name": "P0_半透明",
+   "type": "MESH",
+   "parent": null,
+   "verts": 1318,
+   "polys": 2144,
+   "materials": [
+    "P0-半透明"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 238
+  },
+  {
+   "name": "P0_腰/脖",
+   "type": "MESH",
+   "parent": null,
+   "verts": 7785,
+   "polys": 12052,
+   "materials": [
+    "P0-腰/脖"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 239
+  },
+  {
+   "name": "P0_荧光",
+   "type": "MESH",
+   "parent": null,
+   "verts": 121,
+   "polys": 158,
+   "materials": [
+    "P0-荧光"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 239
+  },
+  {
+   "name": "P0_身体",
+   "type": "MESH",
+   "parent": null,
+   "verts": 3049,
+   "polys": 4958,
+   "materials": [
+    "身体"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 238
+  },
+  {
+   "name": "P1-上身",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 6738,
+   "polys": 10604,
+   "materials": [
+    "P1-上身"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 400
+  },
+  {
+   "name": "P1-下身",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 4074,
+   "polys": 7646,
+   "materials": [
+    "P1-下身"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 320
+  },
+  {
+   "name": "P1-腰",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 1069,
+   "polys": 1962,
+   "materials": [
+    "P1P2-腰"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 320
+  },
+  {
+   "name": "P1-身体",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 6585,
+   "polys": 12448,
+   "materials": [
+    "身体"
+   ],
+   "vgroups": [
+    "操作中心",
+    "全ての親",
+    "センター",
+    "グルーブ",
+    "腰",
+    "下半身",
+    "上半身",
+    "上半身2",
+    "首",
+    "頭",
+    "両目",
+    "目.L",
+    "目.R",
+    "腰キャンセル.L",
+    "足.L",
+    "ひざ.L",
+    "足首.L",
+    "足首先.L",
+    "腰キャンセル.R",
+    "足.R",
+    "ひざ.R",
+    "足首.R",
+    "足首先.R",
+    "足IK親.L",
+    "足ＩＫ.L",
+    "足IK親.R",
+    "足ＩＫ.R",
+    "つま先ＩＫ.L",
+    "つま先ＩＫ.R",
+    "肩P.L",
+    "肩.L",
+    "肩C.L",
+    "腕.L",
+    "腕捩.L",
+    "腕捩1.L",
+    "腕捩2.L",
+    "腕捩3.L",
+    "ひじ.L",
+    "手捩.L",
+    "手捩1.L",
+    "手捩2.L",
+    "手捩3.L",
+    "手首.L",
+    "ダミー.L",
+    "肩P.R",
+    "肩.R",
+    "肩C.R",
+    "腕.R",
+    "腕捩.R",
+    "腕捩1.R",
+    "腕捩2.R",
+    "腕捩3.R",
+    "ひじ.R",
+    "手捩.R",
+    "手捩1.R",
+    "手捩2.R",
+    "手捩3.R",
+    "手首.R",
+    "ダミー.R",
+    "中指１.L"
+   ],
+   "vgroup_count": 400
+  },
+  {
+   "name": "P1P2-指甲",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 682,
+   "polys": 984,
+   "materials": [
+    "脚趾甲"
+   ],
+   "vgroups": [
+    "全ての親",
+    "下半身",
+    "Butt_L_Front",
+    "Butt_L_Side",
+    "Butt_R_Front",
+    "Butt_R_Side",
+    "Butt_L_Back01",
+    "Butt_R_Back01",
+    "足D.R",
+    "ひざD.R",
+    "足首D.R",
+    "足先EX.R",
+    "足D.L",
+    "ひざD.L",
+    "足首D.L",
+    "足先EX.L",
+    "mmd_edge_scale",
+    "mmd_vertex_order",
+    "L"
+   ],
+   "vgroup_count": 19
+  },
+  {
+   "name": "P2-上身",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 4043,
+   "polys": 6388,
+   "materials": [
+    "P2-上身"
+   ],
+   "vgroups": [
+    "Root_M",
+    "Spine1_M",
+    "Spine2_M",
+    "Chest_M",
+    "Neck_M",
+    "Scapula_R",
+    "Shoulder_R",
+    "ShoulderPart1_R",
+    "ShoulderPart1_R_Fix",
+    "Shoulder_R_Fix",
+    "Scapula_L",
+    "Shoulder_L",
+    "ShoulderPart1_L",
+    "ShoulderPart1_L_Fix",
+    "Shoulder_L_Fix",
+    "Chest_L",
+    "Chest_L_Middle",
+    "Chest_L_Upper",
+    "Chest_L_Down",
+    "Chest_R",
+    "Chest_R_Middle",
+    "Chest_R_Upper",
+    "Chest_R_Down",
+    "Hip_R",
+    "Hip_L",
+    "Butt_L_Front",
+    "Butt_L_Side",
+    "Butt_L_Back01",
+    "Butt_L_Back02",
+    "Butt_R_Front",
+    "Butt_R_Back01",
+    "Butt_R_Back02",
+    "Butt_R_Side",
+    "Head_M",
+    "Elbow_R",
+    "Elbow_L",
+    "ElbowPart1_R",
+    "ElbowPart2_R",
+    "ElbowPart3_R",
+    "Wrist_R",
+    "ThumbFinger1_R",
+    "ThumbFinger2_R",
+    "Cup_R",
+    "Arm_R_Fix",
+    "Elbow_R_Fix",
+    "Elbow_R_Shrink",
+    "ElbowPart1_L",
+    "ElbowPart2_L",
+    "ElbowPart3_L",
+    "Wrist_L",
+    "ThumbFinger1_L",
+    "ThumbFinger2_L",
+    "Cup_L",
+    "Arm_L_Fix",
+    "Elbow_L_Fix",
+    "Elbow_L_Shrink",
+    "MiddleFinger1_R",
+    "MiddleFinger2_R",
+    "MiddleFinger3_R",
+    "ThumbFinger3_R"
+   ],
+   "vgroup_count": 274
+  },
+  {
+   "name": "P2-下身",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 2088,
+   "polys": 3570,
+   "materials": [
+    "P2_下身"
+   ],
+   "vgroups": [
+    "下半身",
+    "Butt_L_Front",
+    "Butt_L_Side",
+    "Butt_R_Front",
+    "Butt_R_Side",
+    "Butt_L_Back01",
+    "Butt_R_Back01",
+    "足D.R",
+    "ひざD.R",
+    "足首D.R",
+    "足先EX.R",
+    "足D.L",
+    "ひざD.L",
+    "足首D.L",
+    "足先EX.L",
+    "L"
+   ],
+   "vgroup_count": 16
+  },
+  {
+   "name": "P2-腰",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 950,
+   "polys": 1674,
+   "materials": [
+    "P1P2-腰"
+   ],
+   "vgroups": [
+    "下半身",
+    "上半身",
+    "Butt_L_Front",
+    "Butt_L_Side",
+    "Butt_R_Front",
+    "Butt_R_Side",
+    "Butt_L_Back01",
+    "Butt_R_Back01",
+    "足D.R",
+    "足D.L",
+    "L"
+   ],
+   "vgroup_count": 11
+  },
+  {
+   "name": "P2-身体",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 6998,
+   "polys": 11983,
+   "materials": [
+    "身体"
+   ],
+   "vgroups": [
+    "Root_M",
+    "Spine1_M",
+    "Spine2_M",
+    "Chest_M",
+    "Neck_M",
+    "Scapula_R",
+    "Shoulder_R",
+    "ShoulderPart1_R",
+    "ShoulderPart1_R_Fix",
+    "Shoulder_R_Fix",
+    "Scapula_L",
+    "Shoulder_L",
+    "ShoulderPart1_L",
+    "ShoulderPart1_L_Fix",
+    "Shoulder_L_Fix",
+    "Chest_L",
+    "Chest_L_Middle",
+    "Chest_L_Upper",
+    "Chest_L_Down",
+    "Chest_R",
+    "Chest_R_Middle",
+    "Chest_R_Upper",
+    "Chest_R_Down",
+    "Hip_R",
+    "Hip_L",
+    "Butt_L_Front",
+    "Butt_L_Side",
+    "Butt_L_Back01",
+    "Butt_L_Back02",
+    "Butt_R_Front",
+    "Butt_R_Back01",
+    "Butt_R_Back02",
+    "Butt_R_Side",
+    "Head_M",
+    "Elbow_R",
+    "Elbow_L",
+    "ElbowPart1_R",
+    "ElbowPart2_R",
+    "ElbowPart3_R",
+    "Wrist_R",
+    "ThumbFinger1_R",
+    "ThumbFinger2_R",
+    "Cup_R",
+    "Arm_R_Fix",
+    "Elbow_R_Fix",
+    "Elbow_R_Shrink",
+    "ElbowPart1_L",
+    "ElbowPart2_L",
+    "ElbowPart3_L",
+    "Wrist_L",
+    "ThumbFinger1_L",
+    "ThumbFinger2_L",
+    "Cup_L",
+    "Arm_L_Fix",
+    "Elbow_L_Fix",
+    "Elbow_L_Shrink",
+    "MiddleFinger1_R",
+    "MiddleFinger2_R",
+    "MiddleFinger3_R",
+    "ThumbFinger3_R"
+   ],
+   "vgroup_count": 400
+  },
+  {
+   "name": "P3-上身",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 4813,
+   "polys": 8057,
+   "materials": [
+    "P3_上身"
+   ],
+   "vgroups": [
+    "Spine2_M",
+    "Chest_M",
+    "Neck_M",
+    "Scapula_R",
+    "Cloth_RF03",
+    "Cloth_RF04",
+    "Shoulder_R_Fix",
+    "Cloth_RF05",
+    "Cloth_RB07",
+    "Scapula_L",
+    "Cloth_LF03",
+    "Cloth_LF04",
+    "Shoulder_L_Fix",
+    "Cloth_LF05",
+    "Cloth_LB07",
+    "Chest_L",
+    "Chest_L_Middle",
+    "Chest_L_Upper",
+    "Chest_L_Down",
+    "Chest_R",
+    "Chest_R_Middle",
+    "Chest_R_Upper",
+    "Chest_R_Down",
+    "Cloth_MB07",
+    "Tape_MF010",
+    "Tape_MF011",
+    "Tape_MF012",
+    "Tape_MF013",
+    "Tape_MF014",
+    "Tape_MF016",
+    "Tape_MF017",
+    "Tape_MF018",
+    "Cloth_MF01",
+    "Cloth_LF01",
+    "Cloth_RF01",
+    "Cloth_LB01",
+    "Cloth_RB01",
+    "Cloth_MB01",
+    "Root_M",
+    "Spine1_M",
+    "Head_M",
+    "Shoulder_R",
+    "ShoulderPart1_R",
+    "Elbow_R",
+    "ShoulderPart1_R_Fix",
+    "Shoulder_L",
+    "ShoulderPart1_L",
+    "Elbow_L",
+    "ShoulderPart1_L_Fix",
+    "Hip_R",
+    "Hip_L",
+    "Butt_L_Front",
+    "Butt_L_Side",
+    "Butt_L_Back01",
+    "Butt_L_Back02",
+    "Butt_R_Front",
+    "Butt_R_Back01",
+    "Butt_R_Back02",
+    "Butt_R_Side",
+    "ElbowPart1_R"
+   ],
+   "vgroup_count": 423
+  },
+  {
+   "name": "P3-下身",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 6482,
+   "polys": 11120,
+   "materials": [
+    "P3_下身"
+   ],
+   "vgroups": [
+    "下半身",
+    "Butt_L_Front",
+    "Butt_L_Side",
+    "Butt_R_Front",
+    "Butt_R_Side",
+    "Butt_L_Back01",
+    "Butt_R_Back01",
+    "足D.R",
+    "ひざD.R",
+    "足首D.R",
+    "足先EX.R",
+    "足D.L",
+    "ひざD.L",
+    "足首D.L",
+    "足先EX.L",
+    "L"
+   ],
+   "vgroup_count": 16
+  },
+  {
+   "name": "P3-腰",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 2747,
+   "polys": 3250,
+   "materials": [
+    "P3_腰"
+   ],
+   "vgroups": [
+    "下半身",
+    "上半身",
+    "Butt_L_Front",
+    "Butt_L_Side",
+    "Butt_R_Front",
+    "Butt_R_Side",
+    "Butt_L_Back01",
+    "Butt_R_Back01",
+    "足D.R",
+    "足D.L",
+    "L"
+   ],
+   "vgroup_count": 11
+  },
+  {
+   "name": "P3-身体",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 4272,
+   "polys": 6938,
+   "materials": [
+    "身体"
+   ],
+   "vgroups": [
+    "Spine2_M",
+    "Chest_M",
+    "Neck_M",
+    "Scapula_R",
+    "Cloth_RF03",
+    "Cloth_RF04",
+    "Shoulder_R_Fix",
+    "Cloth_RF05",
+    "Cloth_RB07",
+    "Scapula_L",
+    "Cloth_LF03",
+    "Cloth_LF04",
+    "Shoulder_L_Fix",
+    "Cloth_LF05",
+    "Cloth_LB07",
+    "Chest_L",
+    "Chest_L_Middle",
+    "Chest_L_Upper",
+    "Chest_L_Down",
+    "Chest_R",
+    "Chest_R_Middle",
+    "Chest_R_Upper",
+    "Chest_R_Down",
+    "Cloth_MB07",
+    "Tape_MF010",
+    "Tape_MF011",
+    "Tape_MF012",
+    "Tape_MF013",
+    "Tape_MF014",
+    "Tape_MF016",
+    "Tape_MF017",
+    "Tape_MF018",
+    "Cloth_MF01",
+    "Cloth_LF01",
+    "Cloth_RF01",
+    "Cloth_LB01",
+    "Cloth_RB01",
+    "Cloth_MB01",
+    "Root_M",
+    "Spine1_M",
+    "Head_M",
+    "Shoulder_R",
+    "ShoulderPart1_R",
+    "Elbow_R",
+    "ShoulderPart1_R_Fix",
+    "Shoulder_L",
+    "ShoulderPart1_L",
+    "Elbow_L",
+    "ShoulderPart1_L_Fix",
+    "Hip_R",
+    "Hip_L",
+    "Butt_L_Front",
+    "Butt_L_Side",
+    "Butt_L_Back01",
+    "Butt_L_Back02",
+    "Butt_R_Front",
+    "Butt_R_Back01",
+    "Butt_R_Back02",
+    "Butt_R_Side",
+    "ElbowPart1_R"
+   ],
+   "vgroup_count": 423
+  },
+  {
+   "name": "rigidbodies",
+   "type": "EMPTY",
+   "parent": "GirlsFrontline FaelynnSSR0101"
+  },
+  {
+   "name": "Sun",
+   "type": "LIGHT",
+   "parent": null
+  },
+  {
+   "name": "Z",
+   "type": "EMPTY",
+   "parent": "Sun"
+  },
+  {
+   "name": "手套",
+   "type": "MESH",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm",
+   "verts": 3691,
+   "polys": 3826,
+   "materials": [
+    "Cth-手套发饰"
+   ],
+   "vgroups": [
+    "Root_M",
+    "Spine1_M",
+    "Spine2_M",
+    "Chest_M",
+    "Neck_M",
+    "Scapula_R",
+    "Shoulder_R",
+    "ShoulderPart1_R",
+    "ShoulderPart1_R_Fix",
+    "Shoulder_R_Fix",
+    "Scapula_L",
+    "Shoulder_L",
+    "ShoulderPart1_L",
+    "ShoulderPart1_L_Fix",
+    "Shoulder_L_Fix",
+    "Chest_L",
+    "Chest_L_Middle",
+    "Chest_L_Upper",
+    "Chest_L_Down",
+    "Chest_R",
+    "Chest_R_Middle",
+    "Chest_R_Upper",
+    "Chest_R_Down",
+    "Hip_R",
+    "Hip_L",
+    "Butt_L_Front",
+    "Butt_L_Side",
+    "Butt_L_Back01",
+    "Butt_L_Back02",
+    "Butt_R_Front",
+    "Butt_R_Back01",
+    "Butt_R_Back02",
+    "Butt_R_Side",
+    "Head_M",
+    "Elbow_R",
+    "Elbow_L",
+    "ElbowPart1_R",
+    "ElbowPart2_R",
+    "ElbowPart3_R",
+    "Wrist_R",
+    "ThumbFinger1_R",
+    "ThumbFinger2_R",
+    "Cup_R",
+    "Arm_R_Fix",
+    "Elbow_R_Fix",
+    "Elbow_R_Shrink",
+    "ElbowPart1_L",
+    "ElbowPart2_L",
+    "ElbowPart3_L",
+    "Wrist_L",
+    "ThumbFinger1_L",
+    "ThumbFinger2_L",
+    "Cup_L",
+    "Arm_L_Fix",
+    "Elbow_L_Fix",
+    "Elbow_L_Shrink",
+    "MiddleFinger1_R",
+    "MiddleFinger2_R",
+    "MiddleFinger3_R",
+    "ThumbFinger3_R"
+   ],
+   "vgroup_count": 400
+  },
+  {
+   "name": "描边",
+   "type": "MESH",
+   "parent": null,
+   "verts": 0,
+   "polys": 0,
+   "materials": [
+    "描边"
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "渐变贴图",
+   "type": "MESH",
+   "parent": null,
+   "verts": 4,
+   "polys": 1,
+   "materials": [
+    null
+   ],
+   "vgroups": [],
+   "vgroup_count": 0
+  },
+  {
+   "name": "面部朝向O",
+   "type": "EMPTY",
+   "parent": "GirlsFrontline FaelynnSSR0101_arm"
+  },
+  {
+   "name": "面部朝向X",
+   "type": "EMPTY",
+   "parent": "面部朝向O"
+  },
+  {
+   "name": "面部朝向Y",
+   "type": "EMPTY",
+   "parent": "面部朝向O"
+  },
+  {
+   "name": "面部朝向Z",
+   "type": "EMPTY",
+   "parent": "面部朝向O"
+  }
+ ],
+ "armatures": [
+  "GirlsFrontline FaelynnSSR0101_arm"
+ ],
+ "materials": [
+  "Cth-手套发饰",
+  "Emotions",
+  "Emotions(Blush)",
+  "Eyes",
+  "Eyes+",
+  "Face",
+  "HairA",
+  "HairB",
+  "mmd_tools_rigid_0",
+  "mmd_tools_rigid_1",
+  "mmd_tools_rigid_2",
+  "mmd_tools_rigid_4",
+  "mmd_tools_rigid_7",
+  "P0-上身下身",
+  "P0-半透明",
+  "P0-腰/脖",
+  "P0-荧光",
+  "P1-上身",
+  "P1-下身",
+  "P1P2-腰",
+  "P2-上身",
+  "P2_下身",
+  "P3_上身",
+  "P3_下身",
+  "P3_腰",
+  "描边",
+  "脚趾甲",
+  "身体"
+ ],
+ "images": [
+  {
+   "name": "body_d.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\Textures\\body_d.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "body_n.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\body_n.tga",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "body_rmo.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\body_rmo.tga",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_Faelynn_slg_eyeblend.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\Textures\\c_Faelynn_slg_eyeblend.png",
+   "size": [
+    256,
+    256
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_Faelynn_slg_face_d.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\Textures\\c_Faelynn_slg_face_d.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_Faelynn_slg_L_eye_d.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\Textures\\c_Faelynn_slg_L_eye_d.png",
+   "size": [
+    512,
+    512
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_Faelynn_slg_R_eye_d.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\Textures\\c_Faelynn_slg_R_eye_d.png",
+   "size": [
+    512,
+    512
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_Faelynn_slg_saihong_da.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\Textures\\c_Faelynn_slg_saihong_da.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P1_body_da.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\Textures\\c_FaelynnSSR0101_slg_P1_body_da.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P1_body_n.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\normalmap\\c_FaelynnSSR0101_slg_P1_body_n.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_faelynnssr0101_slg_p1_body_rmo_05_21_2026.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\normalmap\\c_faelynnssr0101_slg_p1_body_rmo_05_21_2026.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P1_cloth_d.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\Textures\\c_FaelynnSSR0101_slg_P1_cloth_d.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P1_cloth_n.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\normalmap\\c_FaelynnSSR0101_slg_P1_cloth_n.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_faelynnssr0101_slg_p1_cloth_rmo_05_21_2026.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\normalmap\\c_faelynnssr0101_slg_p1_cloth_rmo_05_21_2026.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P1_hip_d.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\Textures\\c_FaelynnSSR0101_slg_P1_hip_d.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P1_hip_n.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\normalmap\\c_FaelynnSSR0101_slg_P1_hip_n.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_faelynnssr0101_slg_p1_hip_rmo_05_21_2026.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\normalmap\\c_faelynnssr0101_slg_p1_hip_rmo_05_21_2026.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_p2_body1_d.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p2\\tex\\c_FaelynnSSR0101_slg_p2_body1_d.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_p2_body1_n.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p2\\tex\\c_FaelynnSSR0101_slg_p2_body1_n.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_p2_body1_rmo.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p2\\tex\\c_FaelynnSSR0101_slg_p2_body1_rmo.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_p2_cloth1_da.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p2\\tex\\c_FaelynnSSR0101_slg_p2_cloth1_da.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_p2_cloth1_n.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p2\\tex\\c_FaelynnSSR0101_slg_p2_cloth1_n.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_p2_cloth1_rmo.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p2\\tex\\c_FaelynnSSR0101_slg_p2_cloth1_rmo.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P3_body1_da.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p3\\tex\\c_FaelynnSSR0101_slg_P3_body1_da.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P3_body1_n.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p3\\tex\\c_FaelynnSSR0101_slg_P3_body1_n.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P3_body1_rmo.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p3\\tex\\c_FaelynnSSR0101_slg_P3_body1_rmo.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P3_cloth1_d.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p3\\tex\\c_FaelynnSSR0101_slg_P3_cloth1_d.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P3_cloth1_n.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p3\\tex\\c_FaelynnSSR0101_slg_P3_cloth1_n.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P3_cloth1_rmo.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p3\\tex\\c_FaelynnSSR0101_slg_P3_cloth1_rmo.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P3_hip1_d.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p3\\tex\\c_FaelynnSSR0101_slg_P3_hip1_d.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P3_hip1_n.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p3\\tex\\c_FaelynnSSR0101_slg_P3_hip1_n.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR0101_slg_P3_hip1_rmo.png",
+   "filepath": "C:\\Users\\28226\\Desktop\\fuling\\Animator\\Mesh\\p3\\tex\\c_FaelynnSSR0101_slg_P3_hip1_rmo.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_cloth_d.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\Textures\\c_FaelynnSSR01_slg_cloth_d.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_cloth_n.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\normalmap\\c_FaelynnSSR01_slg_cloth_n.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_faelynnssr01_slg_cloth_rmo_05_21_2026.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\normalmap\\c_faelynnssr01_slg_cloth_rmo_05_21_2026.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_hair_d.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\Textures\\c_FaelynnSSR01_slg_hair_d.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_hair_spc.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\normalmap\\c_FaelynnSSR01_slg_hair_spc.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_p0_cloth1_d.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\c_FaelynnSSR01_slg_cloth1_d.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_p0_cloth1_n.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\c_FaelynnSSR01_slg_cloth1_n.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_p0_cloth1_rmo.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\c_FaelynnSSR01_slg_cloth1_rmo.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_p0_cloth2_d.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\c_FaelynnSSR01_slg_cloth2_d.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_p0_cloth2_n.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\c_FaelynnSSR01_slg_cloth2_n.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_p0_cloth2_rmo.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\c_FaelynnSSR01_slg_cloth2_rmo.tga",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_p0_cloth3_da.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\c_FaelynnSSR01_slg_cloth3_da.tga",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_p0_cloth3_n.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\c_FaelynnSSR01_slg_cloth3_n.tga",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_p0_cloth3_rmo.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\c_FaelynnSSR01_slg_cloth3_rmo.tga",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_p0_cloth4_d.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\c_FaelynnSSR01_slg_cloth4_d.tga",
+   "size": [
+    256,
+    256
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_p0_cloth4_n.tga",
+   "filepath": "//..\\..\\收集项目\\角色\\BLEND格式\\少女前线2：追放-芙铃\\Texture2D\\c_FaelynnSSR01_slg_cloth4_n.tga",
+   "size": [
+    256,
+    256
+   ],
+   "packed": true
+  },
+  {
+   "name": "c_FaelynnSSR01_slg_zhijia_d.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\Textures\\c_FaelynnSSR01_slg_zhijia_d.png",
+   "size": [
+    256,
+    256
+   ],
+   "packed": true
+  },
+  {
+   "name": "extra.png",
+   "filepath": "D:\\官方模型\\少前\\AR33\\textures\\extra.png",
+   "size": [
+    2048,
+    2048
+   ],
+   "packed": true
+  },
+  {
+   "name": "Render Result",
+   "filepath": "",
+   "size": [
+    0,
+    0
+   ],
+   "packed": false
+  },
+  {
+   "name": "SDF合成.png",
+   "filepath": "//SDF合成.png",
+   "size": [
+    1024,
+    1024
+   ],
+   "packed": true
+  }
+ ],
+ "collections": [
+  "Armature",
+  "Character",
+  "Main",
+  "P0",
+  "P1",
+  "P2",
+  "P3",
+  "RigidBodyConstraints",
+  "RigidBodyWorld",
+  "Shared",
+  "场景配置",
+  "描边",
+  "贴图",
+  "贴图 1",
+  "贴图 2",
+  "贴图 3",
+  "贴图 共享",
+  "贴图 原始"
+ ]
+}

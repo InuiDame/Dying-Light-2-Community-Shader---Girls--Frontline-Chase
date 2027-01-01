@@ -1,0 +1,1952 @@
+{
+ "materials": {
+  "Cth-手套发饰": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_FaelynnSSR01_slg_cloth_d.png"
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "分离颜色",
+     "label": ""
+    },
+    {
+     "type": "NORMAL_MAP",
+     "name": "法线贴图",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_faelynnssr01_slg_cloth_rmo_05_21_2026.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.001",
+     "label": "",
+     "image": "c_FaelynnSSR01_slg_cloth_n.png"
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.003",
+     "label": ""
+    },
+    {
+     "type": "INVERT",
+     "name": "Invert Color",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.Color -> 分离颜色.Color",
+    "图像纹理.001.Color -> 法线贴图.Color",
+    "基础PBR_头发.003.Shader -> 材质输出.Surface",
+    "mmd_base_tex.Color -> 基础PBR_头发.003.Base Color",
+    "Invert Color.Color -> 基础PBR_头发.003.Roughness",
+    "分离颜色.Green -> 基础PBR_头发.003.Metallic",
+    "分离颜色.Blue -> 基础PBR_头发.003.AO",
+    "法线贴图.Normal -> 基础PBR_头发.003.Normal",
+    "分离颜色.Red -> Invert Color.Color"
+   ]
+  },
+  "Emotions": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "extra.png"
+    },
+    {
+     "type": "BSDF_PRINCIPLED",
+     "name": "原理化 BSDF",
+     "label": "",
+     "inputs": {
+      "Metallic": 0.0,
+      "Roughness": 0.5,
+      "IOR": 1.0,
+      "Thin Wall": false,
+      "Weight": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0010000000474974513,
+      "Subsurface Scale": 0.05000000074505806,
+      "Subsurface IOR": 1.399999976158142,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.5,
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.029999999329447746,
+      "Coat IOR": 1.5,
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.3300000429153442
+     }
+    }
+   ],
+   "links": [
+    "mmd_base_tex.Color -> 原理化 BSDF.Base Color",
+    "mmd_base_tex.Alpha -> 原理化 BSDF.Alpha",
+    "原理化 BSDF.BSDF -> 材质输出.Surface"
+   ]
+  },
+  "Emotions(Blush)": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": true,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_Faelynn_slg_saihong_da.png"
+    },
+    {
+     "type": "BSDF_PRINCIPLED",
+     "name": "原理化 BSDF",
+     "label": "",
+     "inputs": {
+      "Metallic": 0.0,
+      "Roughness": 0.5,
+      "IOR": 1.0,
+      "Thin Wall": false,
+      "Weight": 0.0,
+      "Diffuse Roughness": 0.0,
+      "Subsurface Weight": 0.0010000000474974513,
+      "Subsurface Scale": 0.05000000074505806,
+      "Subsurface IOR": 1.399999976158142,
+      "Subsurface Anisotropy": 0.0,
+      "Specular IOR Level": 0.5,
+      "Anisotropic": 0.0,
+      "Anisotropic Rotation": 0.0,
+      "Transmission Weight": 0.0,
+      "Transmission Dispersion Scale": 0.0,
+      "Transmission Dispersion Abbe Number": 20.0,
+      "Coat Weight": 0.0,
+      "Coat Roughness": 0.029999999329447746,
+      "Coat IOR": 1.5,
+      "Sheen Weight": 0.0,
+      "Sheen Roughness": 0.5,
+      "Emission Strength": 0.0,
+      "Thin Film Thickness": 0.0,
+      "Thin Film IOR": 1.3300000429153442
+     }
+    }
+   ],
+   "links": [
+    "mmd_base_tex.Color -> 原理化 BSDF.Base Color",
+    "mmd_base_tex.Alpha -> 原理化 BSDF.Alpha",
+    "原理化 BSDF.BSDF -> 材质输出.Surface"
+   ]
+  },
+  "Eyes": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_Faelynn_slg_R_eye_d.png"
+    },
+    {
+     "type": "NEW_GEOMETRY",
+     "name": "Geometry",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_AOV",
+     "name": "AOV Output",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_AOV",
+     "name": "AOV Output.001",
+     "label": ""
+    },
+    {
+     "type": "VECT_MATH",
+     "name": "Vector Math",
+     "label": ""
+    },
+    {
+     "type": "VECT_MATH",
+     "name": "Vector Math.001",
+     "label": ""
+    },
+    {
+     "type": "MAP_RANGE",
+     "name": "Map Range",
+     "label": ""
+    },
+    {
+     "type": "VERTEX_COLOR",
+     "name": "Color Attribute",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex.001",
+     "label": "Mmd Base Tex",
+     "image": "c_Faelynn_slg_face_d.png"
+    },
+    {
+     "type": "MIX",
+     "name": "Mix",
+     "label": ""
+    },
+    {
+     "type": "HUE_SAT",
+     "name": "Hue/Saturation/Value",
+     "label": ""
+    },
+    {
+     "type": "VERTEX_COLOR",
+     "name": "Color Attribute.001",
+     "label": ""
+    },
+    {
+     "type": "MIX",
+     "name": "Mix.001",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex.002",
+     "label": "Mmd Base Tex",
+     "image": "c_Faelynn_slg_L_eye_d.png"
+    },
+    {
+     "type": "MIX",
+     "name": "Mix.002",
+     "label": ""
+    },
+    {
+     "type": "MIX",
+     "name": "Mix.003",
+     "label": ""
+    },
+    {
+     "type": "VALUE",
+     "name": "Value",
+     "label": "眼睛自发光强度"
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出.001",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.002",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "运算_脸部朝向",
+     "label": ""
+    }
+   ],
+   "links": [
+    "Geometry.Incoming -> Vector Math.Vector",
+    "Vector Math.001.Vector -> Vector Math.Vector",
+    "Vector Math.Value -> Map Range.Value",
+    "Map Range.Result -> AOV Output.001.Color",
+    "mmd_base_tex.001.Color -> Hue/Saturation/Value.Color",
+    "mmd_base_tex.002.Color -> Mix.001.B",
+    "Hue/Saturation/Value.Color -> Mix.A",
+    "Color Attribute.001.Color -> Mix.Factor",
+    "mmd_base_tex.Color -> Mix.B",
+    "Mix.Result -> Mix.001.A",
+    "Color Attribute.Color -> Mix.001.Factor",
+    "Color Attribute.001.Color -> Mix.003.B",
+    "Color Attribute.Color -> Mix.003.A",
+    "Mix.003.Result -> Mix.002.Factor",
+    "Value.Value -> Mix.002.B",
+    "Mix.001.Result -> 基础PBR_头发.002.Base Color",
+    "Mix.001.Result -> 基础PBR_头发.002.Emission Color",
+    "Mix.002.Result -> 基础PBR_头发.002.Emission Strength",
+    "Geometry.Normal -> 基础PBR_头发.002.Normal",
+    "基础PBR_头发.002.Socket -> AOV Output.Color",
+    "运算_脸部朝向.Y -> Vector Math.001.Vector",
+    "基础PBR_头发.002.Shader -> 材质输出.001.Surface"
+   ]
+  },
+  "Eyes+": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": true,
+   "nodes": [
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_Faelynn_slg_eyeblend.png"
+    },
+    {
+     "type": "NEW_GEOMETRY",
+     "name": "Geometry",
+     "label": ""
+    },
+    {
+     "type": "VERTEX_COLOR",
+     "name": "Color Attribute",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_AOV",
+     "name": "AOV Output",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_AOV",
+     "name": "AOV Output.001",
+     "label": ""
+    },
+    {
+     "type": "MIX",
+     "name": "Mix.001",
+     "label": ""
+    },
+    {
+     "type": "MIX",
+     "name": "Mix.002",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出.001",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.002",
+     "label": ""
+    },
+    {
+     "type": "VECT_MATH",
+     "name": "Vector Math",
+     "label": ""
+    },
+    {
+     "type": "VECT_MATH",
+     "name": "Vector Math.001",
+     "label": ""
+    },
+    {
+     "type": "MAP_RANGE",
+     "name": "Map Range",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "运算_脸部朝向",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math",
+     "label": ""
+    }
+   ],
+   "links": [
+    "mmd_base_tex.Color -> Mix.001.B",
+    "Color Attribute.Color -> Mix.001.Factor",
+    "mmd_base_tex.Color -> Mix.002.A",
+    "Color Attribute.Color -> Mix.002.Factor",
+    "mmd_base_tex.Color -> 基础PBR_头发.002.Base Color",
+    "Mix.002.Result -> 基础PBR_头发.002.alpha",
+    "Geometry.Normal -> 基础PBR_头发.002.Normal",
+    "基础PBR_头发.002.Socket -> AOV Output.Color",
+    "mmd_base_tex.Color -> 基础PBR_头发.002.Emission Color",
+    "Vector Math.001.Vector -> Vector Math.Vector",
+    "Vector Math.Value -> Map Range.Value",
+    "运算_脸部朝向.Y -> Vector Math.001.Vector",
+    "Geometry.Incoming -> Vector Math.Vector",
+    "Mix.002.Result -> Math.Value",
+    "Map Range.Result -> Math.Value",
+    "Math.Value -> AOV Output.001.Color",
+    "基础PBR_头发.002.Shader -> 材质输出.001.Surface",
+    "Mix.001.Result -> 基础PBR_头发.002.透明着色器颜色"
+   ]
+  },
+  "Face": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_Faelynn_slg_face_d.png"
+    },
+    {
+     "type": "NEW_GEOMETRY",
+     "name": "Geometry",
+     "label": ""
+    },
+    {
+     "type": "VERTEX_COLOR",
+     "name": "Color Attribute",
+     "label": ""
+    },
+    {
+     "type": "UVMAP",
+     "name": "UV Map.001",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出.001",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.002",
+     "label": ""
+    },
+    {
+     "type": "UVMAP",
+     "name": "UV Map",
+     "label": ""
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "Separate Color",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.005",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture",
+     "label": "",
+     "image": "SDF合成.png"
+    },
+    {
+     "type": "MATH",
+     "name": "Math.006",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.007",
+     "label": ""
+    },
+    {
+     "type": "MIX",
+     "name": "Mix",
+     "label": ""
+    },
+    {
+     "type": "VECT_MATH",
+     "name": "Vector Math",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.008",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.009",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.010",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.011",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.012",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.013",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.014",
+     "label": ""
+    },
+    {
+     "type": "INVERT",
+     "name": "Invert Color",
+     "label": ""
+    },
+    {
+     "type": "INVERT",
+     "name": "Invert Color.001",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "Group",
+     "label": ""
+    },
+    {
+     "type": "VECT_MATH",
+     "name": "Vector Math.002",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "次级节点_渲染环境",
+     "label": ""
+    },
+    {
+     "type": "INVERT",
+     "name": "Invert Color.002",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.016",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.017",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture.001",
+     "label": "",
+     "image": "SDF合成.png"
+    },
+    {
+     "type": "MIX",
+     "name": "Mix.001",
+     "label": ""
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "Separate Color.001",
+     "label": ""
+    },
+    {
+     "type": "FRAME",
+     "name": "Frame",
+     "label": "面部SDF"
+    },
+    {
+     "type": "REROUTE",
+     "name": "Reroute.004",
+     "label": ""
+    },
+    {
+     "type": "MAP_RANGE",
+     "name": "Map Range",
+     "label": ""
+    },
+    {
+     "type": "REROUTE",
+     "name": "Reroute",
+     "label": ""
+    },
+    {
+     "type": "REROUTE",
+     "name": "Reroute.001",
+     "label": ""
+    },
+    {
+     "type": "REROUTE",
+     "name": "Reroute.002",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.018",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.019",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.015",
+     "label": ""
+    },
+    {
+     "type": "VECT_MATH",
+     "name": "Vector Math.003",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math",
+     "label": ""
+    }
+   ],
+   "links": [
+    "UV Map.001.UV -> mmd_base_tex.Vector",
+    "mmd_base_tex.Color -> 基础PBR_头发.002.Base Color",
+    "Geometry.Normal -> 基础PBR_头发.002.Normal",
+    "Color Attribute.Color -> 基础PBR_头发.002.投影区域",
+    "Color Attribute.Color -> 基础PBR_头发.002.阴影区域",
+    "Image Texture.Color -> Separate Color.Color",
+    "Reroute.001.Output -> Math.005.Value",
+    "Invert Color.002.Color -> Math.005.Value",
+    "Map Range.Result -> Math.007.Value",
+    "UV Map.UV -> Mix.A",
+    "UV Map.UV -> Vector Math.Vector",
+    "Vector Math.Vector -> Mix.B",
+    "Math.007.Value -> Mix.Factor",
+    "Mix.Result -> Image Texture.Vector",
+    "Reroute.001.Output -> Math.006.Value",
+    "Reroute.Output -> Math.006.Value",
+    "Math.005.Value -> Math.008.Value",
+    "Math.006.Value -> Math.008.Value",
+    "Math.008.Value -> Math.009.Value",
+    "Math.010.Value -> Math.011.Value",
+    "Math.017.Value -> Math.011.Value",
+    "Invert Color.001.Color -> Math.012.Value",
+    "Math.012.Value -> Math.013.Value",
+    "Math.016.Value -> Math.013.Value",
+    "Math.011.Value -> Math.014.Value",
+    "Math.013.Value -> Math.014.Value",
+    "Invert Color.002.Color -> Invert Color.Color",
+    "Reroute.004.Output -> Invert Color.001.Color",
+    "Math.007.Value -> Invert Color.Factor",
+    "Math.007.Value -> Invert Color.001.Factor",
+    "Reroute.002.Output -> Math.009.Value",
+    "Group.X -> Vector Math.002.Vector",
+    "次级节点_渲染环境.L -> Vector Math.002.Vector",
+    "Reroute.004.Output -> Invert Color.002.Color",
+    "Reroute.Output -> Math.016.Value",
+    "Invert Color.002.Color -> Math.017.Value",
+    "Vector Math.Vector -> Mix.001.A",
+    "UV Map.UV -> Mix.001.B",
+    "Math.007.Value -> Mix.001.Factor",
+    "Mix.001.Result -> Image Texture.001.Vector",
+    "Image Texture.001.Color -> Separate Color.001.Color",
+    "Separate Color.001.Green -> Math.010.Value",
+    "Separate Color.001.Blue -> Math.012.Value",
+    "Math.014.Value -> 基础PBR_头发.002.Emission Strength",
+    "Invert Color.Color -> Math.010.Value",
+    "Vector Math.002.Value -> Map Range.Value",
+    "Map Range.Result -> Reroute.004.Input",
+    "Reroute.004.Output -> Reroute.Input",
+    "Math.018.Value -> Reroute.001.Input",
+    "Image Texture.Alpha -> Reroute.002.Input",
+    "Math.019.Value -> Math.018.Value",
+    "Separate Color.Red -> Math.019.Value",
+    "Math.009.Value -> Math.015.Value",
+    "Group.Y -> Vector Math.003.Vector",
+    "次级节点_渲染环境.L -> Vector Math.003.Vector",
+    "Vector Math.003.Value -> Math.Value",
+    "Math.Value -> Math.015.Value",
+    "Math.015.Value -> 基础PBR_头发.002.ilm贴图AO",
+    "基础PBR_头发.002.Shader -> 材质输出.001.Surface"
+   ]
+  },
+  "HairA": {
+   "use_nodes": true,
+   "blend_method": "BLEND",
+   "surface_render_method": "BLENDED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_FaelynnSSR01_slg_hair_d.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR01_slg_hair_spc.png"
+    },
+    {
+     "type": "UVMAP",
+     "name": "UV 贴图",
+     "label": ""
+    },
+    {
+     "type": "NEW_GEOMETRY",
+     "name": "Geometry",
+     "label": ""
+    },
+    {
+     "type": "SEPXYZ",
+     "name": "Separate XYZ.001",
+     "label": ""
+    },
+    {
+     "type": "COMBXYZ",
+     "name": "Combine XYZ.001",
+     "label": ""
+    },
+    {
+     "type": "VECT_MATH",
+     "name": "Vector Math.001",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math",
+     "label": ""
+    },
+    {
+     "type": "NEW_GEOMETRY",
+     "name": "Geometry.001",
+     "label": ""
+    },
+    {
+     "type": "CURVE_RGB",
+     "name": "RGB Curves",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.003",
+     "label": ""
+    }
+   ],
+   "links": [
+    "Geometry.Incoming -> Separate XYZ.001.Vector",
+    "Vector Math.001.Vector -> 图像纹理.Vector",
+    "Math.Value -> Combine XYZ.001.Y",
+    "UV 贴图.UV -> Vector Math.001.Vector",
+    "Combine XYZ.001.Vector -> Vector Math.001.Vector",
+    "Separate XYZ.001.Z -> Math.Value",
+    "mmd_base_tex.Color -> RGB Curves.Color",
+    "RGB Curves.Color -> 基础PBR_头发.003.Base Color",
+    "Geometry.001.Normal -> 基础PBR_头发.003.Normal",
+    "图像纹理.Color -> 基础PBR_头发.003.ilm贴图高光",
+    "图像纹理.Color -> 基础PBR_头发.003.Emission Color",
+    "基础PBR_头发.003.Shader -> 材质输出.Surface"
+   ]
+  },
+  "HairB": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_FaelynnSSR01_slg_hair_d.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR01_slg_hair_spc.png"
+    },
+    {
+     "type": "UVMAP",
+     "name": "UV 贴图",
+     "label": ""
+    },
+    {
+     "type": "NEW_GEOMETRY",
+     "name": "Geometry",
+     "label": ""
+    },
+    {
+     "type": "SEPXYZ",
+     "name": "Separate XYZ.001",
+     "label": ""
+    },
+    {
+     "type": "COMBXYZ",
+     "name": "Combine XYZ.001",
+     "label": ""
+    },
+    {
+     "type": "VECT_MATH",
+     "name": "Vector Math.001",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math",
+     "label": ""
+    },
+    {
+     "type": "NEW_GEOMETRY",
+     "name": "Geometry.001",
+     "label": ""
+    },
+    {
+     "type": "CURVE_RGB",
+     "name": "RGB Curves",
+     "label": ""
+    },
+    {
+     "type": "MATH",
+     "name": "Math.001",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.003",
+     "label": ""
+    }
+   ],
+   "links": [
+    "Geometry.Incoming -> Separate XYZ.001.Vector",
+    "Vector Math.001.Vector -> 图像纹理.Vector",
+    "Math.Value -> Combine XYZ.001.Y",
+    "UV 贴图.UV -> Vector Math.001.Vector",
+    "Combine XYZ.001.Vector -> Vector Math.001.Vector",
+    "Separate XYZ.001.Z -> Math.Value",
+    "mmd_base_tex.Color -> RGB Curves.Color",
+    "图像纹理.Color -> Math.001.Value",
+    "RGB Curves.Color -> 基础PBR_头发.003.Base Color",
+    "Geometry.001.Normal -> 基础PBR_头发.003.Normal",
+    "Math.001.Value -> 基础PBR_头发.003.ilm贴图高光",
+    "图像纹理.Color -> 基础PBR_头发.003.Emission Color",
+    "基础PBR_头发.003.Shader -> 材质输出.Surface"
+   ]
+  },
+  "mmd_tools_rigid_0": {
+   "use_nodes": true,
+   "blend_method": "BLEND",
+   "surface_render_method": "BLENDED",
+   "use_backface_culling": true,
+   "nodes": [
+    {
+     "type": "BACKGROUND",
+     "name": "背景",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    }
+   ],
+   "links": [
+    "背景.Background -> 材质输出.Surface"
+   ]
+  },
+  "mmd_tools_rigid_1": {
+   "use_nodes": true,
+   "blend_method": "BLEND",
+   "surface_render_method": "BLENDED",
+   "use_backface_culling": true,
+   "nodes": [
+    {
+     "type": "BACKGROUND",
+     "name": "背景",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    }
+   ],
+   "links": [
+    "背景.Background -> 材质输出.Surface"
+   ]
+  },
+  "mmd_tools_rigid_2": {
+   "use_nodes": true,
+   "blend_method": "BLEND",
+   "surface_render_method": "BLENDED",
+   "use_backface_culling": true,
+   "nodes": [
+    {
+     "type": "BACKGROUND",
+     "name": "背景",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    }
+   ],
+   "links": [
+    "背景.Background -> 材质输出.Surface"
+   ]
+  },
+  "mmd_tools_rigid_4": {
+   "use_nodes": true,
+   "blend_method": "BLEND",
+   "surface_render_method": "BLENDED",
+   "use_backface_culling": true,
+   "nodes": [
+    {
+     "type": "BACKGROUND",
+     "name": "背景",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    }
+   ],
+   "links": [
+    "背景.Background -> 材质输出.Surface"
+   ]
+  },
+  "mmd_tools_rigid_7": {
+   "use_nodes": true,
+   "blend_method": "BLEND",
+   "surface_render_method": "BLENDED",
+   "use_backface_culling": true,
+   "nodes": [
+    {
+     "type": "BACKGROUND",
+     "name": "背景",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    }
+   ],
+   "links": [
+    "背景.Background -> 材质输出.Surface"
+   ]
+  },
+  "P0-上身下身": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR01_slg_p0_cloth1_n.tga"
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "分离颜色",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.001",
+     "label": "",
+     "image": "c_FaelynnSSR01_slg_p0_cloth1_rmo.tga"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex.001",
+     "label": "Mmd Base Tex",
+     "image": "c_FaelynnSSR01_slg_p0_cloth1_d.tga"
+    },
+    {
+     "type": "GROUP",
+     "name": "计算_切向法线贴图补全",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.002",
+     "label": ""
+    },
+    {
+     "type": "ATTRIBUTE",
+     "name": "Attribute",
+     "label": ""
+    },
+    {
+     "type": "CURVE_RGB",
+     "name": "RGB Curves",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.001.Color -> 分离颜色.Color",
+    "图像纹理.Color -> 计算_切向法线贴图补全.Color",
+    "图像纹理.Alpha -> 计算_切向法线贴图补全.alpha",
+    "分离颜色.Red -> 基础PBR_头发.002.Roughness",
+    "分离颜色.Green -> 基础PBR_头发.002.Metallic",
+    "分离颜色.Blue -> 基础PBR_头发.002.AO",
+    "计算_切向法线贴图补全.Normal -> 基础PBR_头发.002.Normal",
+    "mmd_base_tex.001.Color -> RGB Curves.Color",
+    "RGB Curves.Color -> 基础PBR_头发.002.Base Color",
+    "Attribute.Color -> RGB Curves.Factor",
+    "基础PBR_头发.002.Shader -> 材质输出.Surface"
+   ]
+  },
+  "P0-半透明": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "GROUP",
+     "name": "mmd_tex_uv",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_FaelynnSSR01_slg_p0_cloth3_da.tga"
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "分离颜色",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR01_slg_p0_cloth3_n.tga"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.001",
+     "label": "",
+     "image": "c_FaelynnSSR01_slg_p0_cloth3_rmo.tga"
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.001",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "计算_切向法线贴图补全",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.001.Color -> 分离颜色.Color",
+    "mmd_base_tex.Color -> 基础PBR_头发.001.Base Color",
+    "mmd_base_tex.Alpha -> 基础PBR_头发.001.alpha",
+    "分离颜色.Red -> 基础PBR_头发.001.Roughness",
+    "分离颜色.Green -> 基础PBR_头发.001.Metallic",
+    "分离颜色.Blue -> 基础PBR_头发.001.AO",
+    "图像纹理.Color -> 计算_切向法线贴图补全.Color",
+    "图像纹理.Alpha -> 计算_切向法线贴图补全.alpha",
+    "计算_切向法线贴图补全.Normal -> 基础PBR_头发.001.Normal",
+    "基础PBR_头发.001.Shader -> 材质输出.Surface"
+   ]
+  },
+  "P0-腰/脖": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_FaelynnSSR01_slg_p0_cloth2_d.tga"
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "分离颜色",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR01_slg_p0_cloth2_n.tga"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.001",
+     "label": "",
+     "image": "c_FaelynnSSR01_slg_p0_cloth2_rmo.tga"
+    },
+    {
+     "type": "GROUP",
+     "name": "计算_切向法线贴图补全",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.002",
+     "label": ""
+    },
+    {
+     "type": "ATTRIBUTE",
+     "name": "Attribute",
+     "label": ""
+    },
+    {
+     "type": "ATTRIBUTE",
+     "name": "Attribute.001",
+     "label": ""
+    },
+    {
+     "type": "CURVE_RGB",
+     "name": "RGB Curves",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.001.Color -> 分离颜色.Color",
+    "图像纹理.Color -> 计算_切向法线贴图补全.Color",
+    "图像纹理.Alpha -> 计算_切向法线贴图补全.alpha",
+    "RGB Curves.Color -> 基础PBR_头发.002.Base Color",
+    "分离颜色.Red -> 基础PBR_头发.002.Roughness",
+    "分离颜色.Blue -> 基础PBR_头发.002.AO",
+    "计算_切向法线贴图补全.Normal -> 基础PBR_头发.002.Normal",
+    "分离颜色.Green -> 基础PBR_头发.002.Metallic",
+    "基础PBR_头发.002.Shader -> 材质输出.Surface",
+    "mmd_base_tex.Color -> RGB Curves.Color",
+    "Attribute.001.Color -> RGB Curves.Factor"
+   ]
+  },
+  "P0-荧光": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR01_slg_p0_cloth4_n.tga"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex.003",
+     "label": "Mmd Base Tex",
+     "image": "c_FaelynnSSR01_slg_p0_cloth4_d.tga"
+    },
+    {
+     "type": "GROUP",
+     "name": "计算_切向法线贴图补全",
+     "label": ""
+    },
+    {
+     "type": "HUE_SAT",
+     "name": "Hue/Saturation/Value",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.002",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.Color -> 计算_切向法线贴图补全.Color",
+    "图像纹理.Alpha -> 计算_切向法线贴图补全.alpha",
+    "mmd_base_tex.003.Color -> Hue/Saturation/Value.Color",
+    "mmd_base_tex.003.Color -> 基础PBR_头发.002.Base Color",
+    "计算_切向法线贴图补全.Normal -> 基础PBR_头发.002.Normal",
+    "Hue/Saturation/Value.Color -> 基础PBR_头发.002.Emission Color",
+    "基础PBR_头发.002.Shader -> 材质输出.Surface"
+   ]
+  },
+  "P1-上身": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "GROUP",
+     "name": "mmd_tex_uv",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_FaelynnSSR0101_slg_P1_cloth_d.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_P1_cloth_n.png"
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "分离颜色",
+     "label": ""
+    },
+    {
+     "type": "NORMAL_MAP",
+     "name": "法线贴图",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.001",
+     "label": "",
+     "image": "c_faelynnssr0101_slg_p1_cloth_rmo_05_21_2026.png"
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.003",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.Color -> 法线贴图.Color",
+    "图像纹理.001.Color -> 分离颜色.Color",
+    "基础PBR_头发.003.Shader -> 材质输出.Surface",
+    "mmd_base_tex.Color -> 基础PBR_头发.003.Base Color",
+    "法线贴图.Normal -> 基础PBR_头发.003.Normal",
+    "分离颜色.Red -> 基础PBR_头发.003.Roughness",
+    "分离颜色.Green -> 基础PBR_头发.003.Metallic",
+    "分离颜色.Blue -> 基础PBR_头发.003.AO"
+   ]
+  },
+  "P1-下身": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "GROUP",
+     "name": "mmd_tex_uv",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_FaelynnSSR0101_slg_P1_body_da.png"
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "分离颜色",
+     "label": ""
+    },
+    {
+     "type": "NORMAL_MAP",
+     "name": "法线贴图",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_P1_body_n.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.001",
+     "label": "",
+     "image": "c_faelynnssr0101_slg_p1_body_rmo_05_21_2026.png"
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.003",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.001.Color -> 分离颜色.Color",
+    "图像纹理.Color -> 法线贴图.Color",
+    "基础PBR_头发.003.Shader -> 材质输出.Surface",
+    "mmd_base_tex.Color -> 基础PBR_头发.003.Base Color",
+    "mmd_base_tex.Alpha -> 基础PBR_头发.003.alpha",
+    "分离颜色.Red -> 基础PBR_头发.003.Roughness",
+    "分离颜色.Green -> 基础PBR_头发.003.Metallic",
+    "分离颜色.Blue -> 基础PBR_头发.003.AO",
+    "法线贴图.Normal -> 基础PBR_头发.003.Normal"
+   ]
+  },
+  "P1P2-腰": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "GROUP",
+     "name": "mmd_tex_uv",
+     "label": ""
+    },
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_FaelynnSSR0101_slg_P1_hip_d.png"
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "分离颜色",
+     "label": ""
+    },
+    {
+     "type": "NORMAL_MAP",
+     "name": "法线贴图",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_P1_hip_n.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.001",
+     "label": "",
+     "image": "c_faelynnssr0101_slg_p1_hip_rmo_05_21_2026.png"
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.003",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.001.Color -> 分离颜色.Color",
+    "图像纹理.Color -> 法线贴图.Color",
+    "基础PBR_头发.003.Shader -> 材质输出.Surface",
+    "mmd_base_tex.Color -> 基础PBR_头发.003.Base Color",
+    "分离颜色.Red -> 基础PBR_头发.003.Roughness",
+    "分离颜色.Green -> 基础PBR_头发.003.Metallic",
+    "分离颜色.Blue -> 基础PBR_头发.003.AO",
+    "法线贴图.Normal -> 基础PBR_头发.003.Normal"
+   ]
+  },
+  "P2-上身": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "分离颜色",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_p2_cloth1_da.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.001",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_p2_cloth1_n.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.002",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_p2_cloth1_rmo.png"
+    },
+    {
+     "type": "GROUP",
+     "name": "Group",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.003",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.002.Color -> 分离颜色.Color",
+    "图像纹理.001.Color -> Group.Color",
+    "图像纹理.001.Alpha -> Group.alpha",
+    "基础PBR_头发.003.Shader -> 材质输出.Surface",
+    "图像纹理.Color -> 基础PBR_头发.003.Base Color",
+    "分离颜色.Red -> 基础PBR_头发.003.Roughness",
+    "分离颜色.Green -> 基础PBR_头发.003.Metallic",
+    "分离颜色.Blue -> 基础PBR_头发.003.AO",
+    "Group.Normal -> 基础PBR_头发.003.Normal"
+   ]
+  },
+  "P2_下身": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_p2_body1_d.png"
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "分离颜色",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.001",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_p2_body1_n.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.002",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_p2_body1_rmo.png"
+    },
+    {
+     "type": "GROUP",
+     "name": "切向法线贴图补全",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.003",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.002.Color -> 分离颜色.Color",
+    "图像纹理.001.Color -> 切向法线贴图补全.Color",
+    "图像纹理.001.Alpha -> 切向法线贴图补全.alpha",
+    "图像纹理.Color -> 基础PBR_头发.003.Base Color",
+    "分离颜色.Red -> 基础PBR_头发.003.Roughness",
+    "分离颜色.Green -> 基础PBR_头发.003.Metallic",
+    "分离颜色.Blue -> 基础PBR_头发.003.AO",
+    "切向法线贴图补全.Normal -> 基础PBR_头发.003.Normal",
+    "基础PBR_头发.003.Shader -> 材质输出.Surface"
+   ]
+  },
+  "P3_上身": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "分离颜色",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_P3_cloth1_d.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.001",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_P3_cloth1_n.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.002",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_P3_cloth1_rmo.png"
+    },
+    {
+     "type": "GROUP",
+     "name": "次级节点_切向法线贴图补全",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.003",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.002.Color -> 分离颜色.Color",
+    "图像纹理.001.Color -> 次级节点_切向法线贴图补全.Color",
+    "图像纹理.001.Alpha -> 次级节点_切向法线贴图补全.alpha",
+    "基础PBR_头发.003.Shader -> 材质输出.Surface",
+    "图像纹理.Color -> 基础PBR_头发.003.Base Color",
+    "分离颜色.Red -> 基础PBR_头发.003.Roughness",
+    "分离颜色.Green -> 基础PBR_头发.003.Metallic",
+    "分离颜色.Blue -> 基础PBR_头发.003.AO",
+    "次级节点_切向法线贴图补全.Normal -> 基础PBR_头发.003.Normal"
+   ]
+  },
+  "P3_下身": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "分离颜色",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_P3_body1_da.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.001",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_P3_body1_n.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.002",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_P3_body1_rmo.png"
+    },
+    {
+     "type": "GROUP",
+     "name": "次级节点_切向法线贴图补全",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.003",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.002.Color -> 分离颜色.Color",
+    "图像纹理.001.Color -> 次级节点_切向法线贴图补全.Color",
+    "图像纹理.001.Alpha -> 次级节点_切向法线贴图补全.alpha",
+    "基础PBR_头发.003.Shader -> 材质输出.Surface",
+    "图像纹理.Color -> 基础PBR_头发.003.Base Color",
+    "分离颜色.Red -> 基础PBR_头发.003.Roughness",
+    "分离颜色.Green -> 基础PBR_头发.003.Metallic",
+    "分离颜色.Blue -> 基础PBR_头发.003.AO",
+    "次级节点_切向法线贴图补全.Normal -> 基础PBR_头发.003.Normal"
+   ]
+  },
+  "P3_腰": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "SEPARATE_COLOR",
+     "name": "分离颜色",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_P3_hip1_d.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.001",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_P3_hip1_n.png"
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "图像纹理.002",
+     "label": "",
+     "image": "c_FaelynnSSR0101_slg_P3_hip1_rmo.png"
+    },
+    {
+     "type": "GROUP",
+     "name": "次级节点_切向法线贴图补全",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.003",
+     "label": ""
+    }
+   ],
+   "links": [
+    "图像纹理.002.Color -> 分离颜色.Color",
+    "图像纹理.001.Color -> 次级节点_切向法线贴图补全.Color",
+    "图像纹理.001.Alpha -> 次级节点_切向法线贴图补全.alpha",
+    "基础PBR_头发.003.Shader -> 材质输出.Surface",
+    "图像纹理.Color -> 基础PBR_头发.003.Base Color",
+    "分离颜色.Red -> 基础PBR_头发.003.Roughness",
+    "分离颜色.Green -> 基础PBR_头发.003.Metallic",
+    "分离颜色.Blue -> 基础PBR_头发.003.AO",
+    "次级节点_切向法线贴图补全.Normal -> 基础PBR_头发.003.Normal"
+   ]
+  },
+  "描边": {
+   "use_nodes": true,
+   "blend_method": "BLEND",
+   "surface_render_method": "BLENDED",
+   "use_backface_culling": true,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "Material Output",
+     "label": ""
+    },
+    {
+     "type": "EMISSION",
+     "name": "Emission",
+     "label": ""
+    },
+    {
+     "type": "VERTEX_COLOR",
+     "name": "Color Attribute",
+     "label": ""
+    },
+    {
+     "type": "BSDF_TRANSPARENT",
+     "name": "Transparent BSDF",
+     "label": ""
+    },
+    {
+     "type": "MIX_SHADER",
+     "name": "Mix Shader",
+     "label": ""
+    }
+   ],
+   "links": [
+    "Mix Shader.Shader -> Material Output.Surface",
+    "Color Attribute.Color -> Emission.Color",
+    "Transparent BSDF.BSDF -> Mix Shader.Shader",
+    "Emission.Emission -> Mix Shader.Shader"
+   ]
+  },
+  "脚趾甲": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "c_FaelynnSSR01_slg_zhijia_d.png"
+    },
+    {
+     "type": "NEW_GEOMETRY",
+     "name": "Geometry",
+     "label": ""
+    },
+    {
+     "type": "HUE_SAT",
+     "name": "Hue/Saturation/Value",
+     "label": ""
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.003",
+     "label": ""
+    }
+   ],
+   "links": [
+    "mmd_base_tex.Color -> Hue/Saturation/Value.Color",
+    "基础PBR_头发.003.Shader -> 材质输出.Surface",
+    "Hue/Saturation/Value.Color -> 基础PBR_头发.003.Base Color",
+    "Geometry.Normal -> 基础PBR_头发.003.Normal"
+   ]
+  },
+  "身体": {
+   "use_nodes": true,
+   "blend_method": "HASHED",
+   "surface_render_method": "DITHERED",
+   "use_backface_culling": false,
+   "nodes": [
+    {
+     "type": "OUTPUT_MATERIAL",
+     "name": "材质输出",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "mmd_base_tex",
+     "label": "Mmd Base Tex",
+     "image": "body_d.png"
+    },
+    {
+     "type": "GROUP",
+     "name": "基础PBR_头发.001",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture",
+     "label": "",
+     "image": "body_n.tga"
+    },
+    {
+     "type": "GROUP",
+     "name": "计算_切向法线贴图补全",
+     "label": ""
+    },
+    {
+     "type": "TEX_IMAGE",
+     "name": "Image Texture.001",
+     "label": "",
+     "image": "body_rmo.tga"
+    },
+    {
+     "type": "SEPXYZ",
+     "name": "Separate XYZ",
+     "label": ""
+    }
+   ],
+   "links": [
+    "mmd_base_tex.Color -> 基础PBR_头发.001.Base Color",
+    "Image Texture.Color -> 计算_切向法线贴图补全.Color",
+    "计算_切向法线贴图补全.Normal -> 基础PBR_头发.001.Normal",
+    "Image Texture.Alpha -> 计算_切向法线贴图补全.alpha",
+    "Image Texture.001.Color -> Separate XYZ.Vector",
+    "Separate XYZ.X -> 基础PBR_头发.001.Roughness",
+    "Separate XYZ.Y -> 基础PBR_头发.001.Metallic",
+    "Separate XYZ.Z -> 基础PBR_头发.001.AO",
+    "基础PBR_头发.001.Shader -> 材质输出.Surface"
+   ]
+  }
+ },
+ "lights": [
+  {
+   "name": "Sun",
+   "type": "SUN",
+   "energy": 4.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "loc": [
+    0.0,
+    -1.017748236656189,
+    0.0
+   ],
+   "rot": [
+    1.2896349430084229,
+    0.0,
+    24.689395904541016
+   ]
+  }
+ ],
+ "cameras": [
+  {
+   "name": "Camera",
+   "loc": [
+    -0.33380693197250366,
+    -3.2646286487579346,
+    1.2386574745178223
+   ],
+   "rot": [
+    1.463546872138977,
+    9.94229026218818e-07,
+    -0.11954323947429657
+   ],
+   "lens": 50.0
+  },
+  {
+   "name": "Camera.001",
+   "loc": [
+    0.6142393350601196,
+    0.1803939938545227,
+    -2.99822735786438
+   ],
+   "rot": [
+    3.351646661758423,
+    -7.333050433544486e-08,
+    -1.1728628873825073
+   ],
+   "lens": 55.0
+  }
+ ],
+ "world": [
+  {
+   "type": "OUTPUT_WORLD",
+   "name": "World Output"
+  },
+  {
+   "type": "LIGHT_PATH",
+   "name": "Light Path"
+  },
+  {
+   "type": "MIX_SHADER",
+   "name": "Mix Shader"
+  },
+  {
+   "type": "EMISSION",
+   "name": "Emission"
+  },
+  {
+   "type": "EMISSION",
+   "name": "Emission.001"
+  }
+ ],
+ "compositor": false,
+ "render": {
+  "engine": "BLENDER_EEVEE",
+  "resolution": [
+   1920,
+   1080,
+   100
+  ],
+  "film_transparent": false,
+  "view_transform": "AgX",
+  "look": "AgX - Medium High Contrast",
+  "exposure": 0.0,
+  "gamma": 1.0,
+  "use_compositing": true
+ },
+ "collections": [],
+ "outline_objects": [
+  {
+   "name": "P0_上身下身",
+   "type": "MESH"
+  },
+  {
+   "name": "P0_半透明",
+   "type": "MESH"
+  },
+  {
+   "name": "P0_腰/脖",
+   "type": "MESH"
+  },
+  {
+   "name": "P0_荧光",
+   "type": "MESH"
+  },
+  {
+   "name": "P0_身体",
+   "type": "MESH"
+  },
+  {
+   "name": "描边",
+   "type": "MESH"
+  }
+ ]
+}
