@@ -1,0 +1,84 @@
+{
+  "schema": "dl2-model-first-skinned-preview/1.0",
+  "status": "offline_skinned_animation_preview_generated",
+  "source_blend": "D:\\workplace2\\DL2\\work\\output\\Mishty_DL2_Adapted.blend",
+  "previews": [
+    {
+      "view": "FPP",
+      "clip": "D:\\workplace2\\DL2\\work\\animation_exports\\player_fpp\\m_fpp_1hs_balancing_run_f.glb",
+      "output": "D:\\workplace2\\DL2\\work\\output\\model_first\\Mishty_native_bind_fpp_preview.blend",
+      "source_mesh_fingerprint": {
+        "vertices": 72023,
+        "polygons": 109066,
+        "vertex_sum": [
+          -43.2286035,
+          250.2485349,
+          76781.6337494
+        ]
+      },
+      "output_mesh_fingerprint": {
+        "vertices": 72023,
+        "polygons": 109066,
+        "vertex_sum": [
+          -43.2286035,
+          250.2485349,
+          76781.6337494
+        ]
+      },
+      "mesh_unchanged": true,
+      "fcurves_copied": 920,
+      "unmatched_channels": [],
+      "geometry_transform_applied": false,
+      "native_bind_preserved": true
+    },
+    {
+      "view": "TPP",
+      "clip": "D:\\workplace2\\DL2\\work\\animation_exports\\player_tpp\\m_tpp_1h_crouch_idle.glb",
+      "output": "D:\\workplace2\\DL2\\work\\output\\model_first\\Mishty_native_bind_tpp_preview.blend",
+      "source_mesh_fingerprint": {
+        "vertices": 72023,
+        "polygons": 109066,
+        "vertex_sum": [
+          -43.2286035,
+          250.2485349,
+          76781.6337494
+        ]
+      },
+      "output_mesh_fingerprint": {
+        "vertices": 72023,
+        "polygons": 109066,
+        "vertex_sum": [
+          -43.2286035,
+          250.2485349,
+          76781.6337494
+        ]
+      },
+      "mesh_unchanged": true,
+      "fcurves_copied": 920,
+      "unmatched_channels": [],
+      "geometry_transform_applied": false,
+      "native_bind_preserved": true
+    }
+  ],
+  "guards": {
+    "mesh_vertices_modified": false,
+    "rest_bones_modified": false,
+    "weapon_geometry_modified": false,
+    "handholder_scaled": false,
+    "package_allowed": false
+  },
+  "validation_gates": {
+    "channel_coverage": true,
+    "wrist_local_length_error_below_1e-7m": true,
+    "skinned_fpp_preview": true,
+    "skinned_tpp_preview": true,
+    "finger_tip_weapon_distance": false,
+    "palm_thumb_penetration_check": false,
+    "in_game_fpp_tpp_check": false
+  },
+  "limitations": [
+    "Preview uses decoded GLB channels matched by DL2 bone names.",
+    "No weapon geometry was imported; contact and penetration are not validated.",
+    "No game runtime validation was performed."
+  ]
+}
